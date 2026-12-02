@@ -164,6 +164,10 @@ class InvalidData(ValueError):
     pass
 
 
+class Missing9003CampusTime(InvalidData):
+    """A 9003 timetable cannot safely be converted to campus stop times."""
+
+
 class TransientSourceError(InvalidData):
     """TDX network/HTTP/auth trouble: retry the whole round later, never relax checks."""
 
@@ -280,6 +284,7 @@ def build_base(raw, calendar, today, origin_frequency_ready=False, skip_2011=Fal
         directions = []
         seen_subs = set()
         seen_services = set()
+        missing_9003_campus_time = None
         for schedule in sorted(bundle['schedules'], key=lambda x: (x['SubRouteUID'], str(x.get('OperatorID', '')))):
             sub = schedule['SubRouteUID']
             if sub not in allowed_subs:
@@ -323,7 +328,10 @@ def build_base(raw, calendar, today, origin_frequency_ready=False, skip_2011=Fal
                     elif len(official) == 1 and min(official) == full_stops[0]['StopSequence']:
                         origin_trips.append({'days': days, 'origin': next(iter(official.values()))[1]})
                     else:
-                        raise InvalidData(f'Trip missing campus time without origin-only semantics: {sub}')
+                        if route_id != '9003':
+                            raise InvalidData(f'Trip missing campus time without origin-only semantics: {sub}')
+                        # Finish validating the route, but never publish a partial schedule.
+                        missing_9003_campus_time = sub
                 origin_name = zh(full_stops[0]['StopName'])
                 origin_en = full_stops[0]['StopName'].get('En', origin_name)
                 if times_trips:
@@ -358,6 +366,9 @@ def build_base(raw, calendar, today, origin_frequency_ready=False, skip_2011=Fal
         operators = route.get('Operators', [])
         if not operators:
             raise InvalidData(f'Missing operator: {route_id}')
+        if missing_9003_campus_time:
+            raise Missing9003CampusTime(
+                f'Trip missing campus time without origin-only semantics: {missing_9003_campus_time}')
         output_routes.append({'id': route_id, 'number': expected_name, 'zh': expected_name,
                               'en': route.get('RouteName', {}).get('En', expected_name),
                               'operatorZh': '／'.join(sorted({zh(o['OperatorName']) for o in operators})),
@@ -907,8 +918,8 @@ def build_resilient(raw, calendar, today, previous, origin_frequency_ready=False
                     accept_drops=frozenset()):
     """Strict build per route; an absent or suddenly shrunken route keeps its last verified copy.
 
-    Only a proven central route-local stop review can use the fallback path.
-    Malformed, shared or otherwise unreviewed data still fails closed.
+    Reviewed central stop changes and the narrowly scoped 9003 campus-time gap
+    can use the fallback path. Other invalid data still fails closed.
     """
     absent = absent_routes(raw, skip_2011)
     prev_routes = {r['id']: r for r in (previous or {}).get('routes', [])}
@@ -920,7 +931,15 @@ def build_resilient(raw, calendar, today, previous, origin_frequency_ready=False
             raise SourceIncomplete(f'Missing required route {", ".join(lost)} with no verified copy to keep')
     held = {rid: 'SOURCE_MISSING' for rid in absent}
     review = set()
-    candidate = build(raw, calendar, today, origin_frequency_ready, skip_2011, frozenset(absent), review)
+    try:
+        candidate = build(raw, calendar, today, origin_frequency_ready, skip_2011, frozenset(absent), review)
+    except Missing9003CampusTime as error:
+        if not prev_routes.get('9003', {}).get('directions'):
+            raise
+        held['9003'] = 'CAMPUS_TIME_MISSING'
+        print(f'Route 9003 cannot use official schedule: {error}')
+        # The fallback still requires validation of all routes other than 9003.
+        candidate = build(raw, calendar, today, origin_frequency_ready, skip_2011, frozenset(held), review)
     if review - prev_routes.keys():
         raise InvalidData('Unreviewed Taichung destination without verified baseline: '
                           + ', '.join(sorted(review - prev_routes.keys())))
@@ -972,6 +991,8 @@ STATUS_NOTES = {
                          'Official data suddenly has no trips on some weekdays and is under review; showing the last verified timetable.'),
     'UNREVIEWED_STOP': ('官方站點有變動，尚待核對；舊班表及上車地點可能不適用，請先查業者公告。',
                         'An official stop change is under review. The previous timetable and boarding location may no longer apply; check the operator.'),
+    'CAMPUS_TIME_MISSING': ('官方 9003 班表缺少清大站時間；目前顯示上次驗證的班表，班次及上車地點請以業者公告為準。',
+                            'Official 9003 data is missing campus times. This is the last verified timetable; check the operator for departures and boarding locations.'),
     'FEED_STALE': ('校外公車資料已超過一天無法與官方同步，班表可能與實際營運不符。',
                    'Off-campus bus data has not synced with official sources for over a day and may be outdated.'),
 }
@@ -999,19 +1020,27 @@ def next_status(previous, held, diagnosis, stamp, data_as_of):
     for rid, reason in sorted(held.items()):
         old = previous['routes'].get(rid) or {}
         unreviewed_stop = reason == 'UNREVIEWED_STOP'
+        campus_time_missing = reason == 'CAMPUS_TIME_MISSING'
         # Keep the v1 reason enum compatible with deployed readers. The note explains
         # that this route's verified data is missing, not that the route disappeared.
-        public_reason = 'SOURCE_MISSING' if unreviewed_stop else reason
+        public_reason = 'SOURCE_MISSING' if unreviewed_stop or campus_time_missing else reason
+        old_diagnosis = old.get('diagnosis') or {}
         same = (old.get('reason') == public_reason and
-                bool((old.get('diagnosis') or {}).get('unreviewedStop')) == unreviewed_stop)
+                bool(old_diagnosis.get('unreviewedStop')) == unreviewed_stop and
+                bool(old_diagnosis.get('campusTimeMissing')) == campus_time_missing)
+        # A changed diagnosis is still the same uninterrupted 9003 outage.
+        since = old.get('since') if same or campus_time_missing else None
         zh_note, en_note = STATUS_NOTES[reason]
         entry = {'state': 'STALE_DATA', 'reason': public_reason,
-                 'since': old['since'] if same else stamp,
+                 'since': since or stamp,
                  'dataAsOf': old.get('dataAsOf') or data_as_of,
                  'noteZh': zh_note, 'noteEn': en_note}
         if unreviewed_stop:
             entry['diagnosis'] = {'missingEndpoint': 'STOP_OF_ROUTE', 'diagnosis': 'PARTIAL_RESPONSE',
                                   'unreviewedStop': True}
+        elif campus_time_missing:
+            entry['diagnosis'] = {'missingEndpoint': 'SCHEDULE', 'diagnosis': 'PARTIAL_RESPONSE',
+                                  'campusTimeMissing': True}
         elif rid in diagnosis:
             entry['diagnosis'] = diagnosis[rid]
         elif same and 'diagnosis' in old:

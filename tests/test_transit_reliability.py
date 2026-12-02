@@ -95,7 +95,69 @@ def changed_central_stop(raw, uid='THB1866', sub='THB186601', name='尚待核對
     return raw
 
 
+def missing_campus_time(raw, uid='THB9003'):
+    bundle = raw[uid]
+    row = bundle['stops'][0]
+    campus = row['Stops'][0]
+    # Two official times, neither at campus: this is not origin-only data.
+    extra = {'StopSequence': 3, 'StopUID': 'EXTRA', 'StopName': {'Zh_tw': '測試終點'}}
+    row['Stops'].append(extra)
+    trip = bundle['schedules'][0]['Timetables'][0]
+    trip['StopTimes'] = [s for s in trip['StopTimes'] if s['StopUID'] != campus['StopUID']]
+    trip['StopTimes'].append(dict(extra, DepartureTime='08:10'))
+    return raw
+
+
 class ReliabilityTests(unittest.TestCase):
+    def test_9003_missing_campus_time_holds_only_9003_and_preserves_its_age(self):
+        previous = full()
+        directory, root = workspace(previous)
+        with directory:
+            old_status = m.empty_status()
+            old_status['feed'] = {'state': 'STALE_DATA'}
+            since = '2026-10-24T19:20:00+08:00'
+            data_as_of = '2026-10-23T19:20:00+08:00'
+            old_status['routes']['9003'] = {'reason': 'SUDDEN_TRIP_DROP', 'since': since,
+                                            'dataAsOf': data_as_of}
+            status_path = root / 'docs/v1/transit-status.json'
+            status_path.write_text(json.dumps(old_status))
+            raw = missing_campus_time(central_fixture())
+            raw['THB2011']['schedules'][0]['Frequencys'][0]['MaxHeadwayMins'] = 20
+
+            result = m.run(args(root, raw, accept_trip_drop='9003'), NOW)
+            self.assertEqual(result['held'], {'9003': 'CAMPUS_TIME_MISSING'})
+            self.assertTrue(result['changed'])
+            doc = json.loads((root / 'docs/v1/transit.json').read_text())
+            routes = {r['id']: r for r in doc['routes']}
+            self.assertEqual(set(routes), {r['id'] for r in previous['routes']})
+            self.assertEqual(routes['9003'], next(r for r in previous['routes'] if r['id'] == '9003'))
+            self.assertIn(20, [f['maxHeadway'] for d in routes['2011']['directions']
+                               for f in d.get('frequencies', [])])
+            status = json.loads(status_path.read_text())
+            self.assertIsNone(status['feed'])
+            self.assertEqual(set(status['routes']), {'9003'})
+            entry = status['routes']['9003']
+            self.assertEqual((entry['reason'], entry['since'], entry['dataAsOf']),
+                             ('SOURCE_MISSING', since, data_as_of))
+            self.assertIs(entry['diagnosis']['campusTimeMissing'], True)
+            self.assertEqual(json.loads((root / 'docs/v1/manifest.json').read_text())
+                             ['files']['campus']['updatedAt'], 'keep')
+
+            m.run(args(root, central_fixture()), NOW + dt.timedelta(hours=12))
+            self.assertEqual(json.loads(status_path.read_text())['routes'], {})
+
+    def test_9003_campus_gap_does_not_bypass_baseline_or_other_errors(self):
+        raw = missing_campus_time(central_fixture())
+        with self.assertRaises(m.Missing9003CampusTime):
+            m.build_resilient(raw, CALENDAR, '2026-10-25', None, True)
+        raw['THB9003']['schedules'].pop()
+        with self.assertRaisesRegex(m.InvalidData, 'Missing required branch: 9003'):
+            m.build_resilient(raw, CALENDAR, '2026-10-25', full(), True)
+        raw = missing_campus_time(central_fixture())
+        missing_campus_time(raw, 'THB1728')
+        with self.assertRaisesRegex(m.InvalidData, 'Trip missing campus time.*THB172801'):
+            m.build_resilient(raw, CALENDAR, '2026-10-25', full(), True)
+
     def test_new_central_stop_retains_only_one_route_and_publishes_taipei(self):
         previous = full()
         directory, root = workspace(previous)
