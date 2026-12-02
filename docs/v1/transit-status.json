@@ -1,7 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T06:48:52+08:00",
-  "feed": null,
+  "updatedAt": "2026-12-02T15:10:07+08:00",
+  "feed": {
+    "state": "STALE_DATA",
+    "reason": "FEED_STALE",
+    "since": "2026-12-02T15:10:07+08:00",
+    "lastSuccessAt": "2026-11-30T22:55:46+00:00",
+    "dataAsOf": "2026-12-01T06:48:52+08:00",
+    "noteZh": "校外公車資料已超過一天無法與官方同步，班表可能與實際營運不符。",
+    "noteEn": "Off-campus bus data has not synced with official sources for over a day and may be outdated."
+  },
   "routes": {
     "9003": {
       "state": "STALE_DATA",
