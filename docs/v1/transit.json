@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "holidays": [
     "2026-01-01",
     "2026-02-15",
@@ -747,8 +747,8 @@
                 "RENAI_DUNHUA": "11:00",
                 "NTU": "11:09",
                 "GONGGUAN": "11:10",
-                "JINGMEI": "11:17",
-                "DAPINGLIN": "11:20",
+                "JINGMEI": "11:16",
+                "DAPINGLIN": "11:19",
                 "XIAOBITAN": "11:28",
                 "NTHU_NORTH_GATE": "12:43",
                 "HSINCHU_BUS_STATION": "12:53"
@@ -769,10 +769,10 @@
                 "NTU": "12:10",
                 "GONGGUAN": "12:12",
                 "JINGMEI": "12:19",
-                "DAPINGLIN": "12:22",
-                "XIAOBITAN": "12:31",
-                "NTHU_NORTH_GATE": "13:47",
-                "HSINCHU_BUS_STATION": "13:55"
+                "DAPINGLIN": "12:23",
+                "XIAOBITAN": "12:32",
+                "NTHU_NORTH_GATE": "13:48",
+                "HSINCHU_BUS_STATION": "13:56"
               }
             },
             {
@@ -855,8 +855,8 @@
                 "JINGMEI": "22:18",
                 "DAPINGLIN": "22:21",
                 "XIAOBITAN": "22:28",
-                "NTHU_NORTH_GATE": "23:33",
-                "HSINCHU_BUS_STATION": "23:39"
+                "NTHU_NORTH_GATE": "23:34",
+                "HSINCHU_BUS_STATION": "23:40"
               }
             },
             {
@@ -870,13 +870,13 @@
               ],
               "times": {
                 "RENAI_DUNHUA": "08:00",
-                "NTU": "08:10",
-                "GONGGUAN": "08:12",
-                "JINGMEI": "08:19",
-                "DAPINGLIN": "08:22",
-                "XIAOBITAN": "08:31",
-                "NTHU_NORTH_GATE": "09:59",
-                "HSINCHU_BUS_STATION": "10:08"
+                "NTU": "08:09",
+                "GONGGUAN": "08:11",
+                "JINGMEI": "08:18",
+                "DAPINGLIN": "08:21",
+                "XIAOBITAN": "08:30",
+                "NTHU_NORTH_GATE": "09:58",
+                "HSINCHU_BUS_STATION": "10:07"
               }
             },
             {
@@ -915,8 +915,8 @@
                 "JINGMEI": "21:19",
                 "DAPINGLIN": "21:22",
                 "XIAOBITAN": "21:30",
-                "NTHU_NORTH_GATE": "22:38",
-                "HSINCHU_BUS_STATION": "22:45"
+                "NTHU_NORTH_GATE": "22:39",
+                "HSINCHU_BUS_STATION": "22:46"
               }
             },
             {
@@ -991,8 +991,8 @@
                 "JINGMEI": "06:56",
                 "DAPINGLIN": "06:58",
                 "XIAOBITAN": "07:04",
-                "NTHU_NORTH_GATE": "08:43",
-                "HSINCHU_BUS_STATION": "08:52"
+                "NTHU_NORTH_GATE": "08:44",
+                "HSINCHU_BUS_STATION": "08:53"
               }
             },
             {
@@ -1010,8 +1010,8 @@
                 "JINGMEI": "07:25",
                 "DAPINGLIN": "07:28",
                 "XIAOBITAN": "07:36",
-                "NTHU_NORTH_GATE": "09:07",
-                "HSINCHU_BUS_STATION": "09:17"
+                "NTHU_NORTH_GATE": "09:08",
+                "HSINCHU_BUS_STATION": "09:18"
               }
             },
             {
@@ -1172,8 +1172,8 @@
                 "JINGMEI": "07:15",
                 "DAPINGLIN": "07:18",
                 "XIAOBITAN": "07:26",
-                "NTHU_NORTH_GATE": "08:58",
-                "HSINCHU_BUS_STATION": "09:08"
+                "NTHU_NORTH_GATE": "08:59",
+                "HSINCHU_BUS_STATION": "09:09"
               }
             },
             {
@@ -1202,8 +1202,8 @@
                 "JINGMEI": "07:45",
                 "DAPINGLIN": "07:48",
                 "XIAOBITAN": "07:56",
-                "NTHU_NORTH_GATE": "09:24",
-                "HSINCHU_BUS_STATION": "09:34"
+                "NTHU_NORTH_GATE": "09:25",
+                "HSINCHU_BUS_STATION": "09:35"
               }
             },
             {
@@ -1292,7 +1292,7 @@
                 "JINGMEI": "21:39",
                 "DAPINGLIN": "21:42",
                 "XIAOBITAN": "21:50",
-                "NTHU_NORTH_GATE": "22:58",
+                "NTHU_NORTH_GATE": "22:59",
                 "HSINCHU_BUS_STATION": "23:05"
               }
             }
@@ -1321,12 +1321,12 @@
               "times": {
                 "HSINCHU_BUS_STATION": "17:00",
                 "NTHU_NORTH_GATE": "17:10",
-                "XIAOBITAN": "18:45",
-                "DAPINGLIN": "18:56",
-                "JINGMEI": "18:59",
-                "GONGGUAN": "19:06",
-                "NTU": "19:09",
-                "RENAI_DUNHUA": "19:18"
+                "XIAOBITAN": "18:44",
+                "DAPINGLIN": "18:55",
+                "JINGMEI": "18:58",
+                "GONGGUAN": "19:05",
+                "NTU": "19:08",
+                "RENAI_DUNHUA": "19:17"
               }
             },
             {
@@ -1338,12 +1338,12 @@
               "times": {
                 "HSINCHU_BUS_STATION": "19:00",
                 "NTHU_NORTH_GATE": "19:10",
-                "XIAOBITAN": "20:32",
-                "DAPINGLIN": "20:40",
-                "JINGMEI": "20:42",
-                "GONGGUAN": "20:49",
-                "NTU": "20:52",
-                "RENAI_DUNHUA": "21:02"
+                "XIAOBITAN": "20:31",
+                "DAPINGLIN": "20:39",
+                "JINGMEI": "20:41",
+                "GONGGUAN": "20:48",
+                "NTU": "20:51",
+                "RENAI_DUNHUA": "21:01"
               }
             },
             {
@@ -1369,12 +1369,12 @@
               "times": {
                 "HSINCHU_BUS_STATION": "16:30",
                 "NTHU_NORTH_GATE": "16:40",
-                "XIAOBITAN": "18:15",
-                "DAPINGLIN": "18:26",
-                "JINGMEI": "18:29",
-                "GONGGUAN": "18:36",
-                "NTU": "18:39",
-                "RENAI_DUNHUA": "18:50"
+                "XIAOBITAN": "18:16",
+                "DAPINGLIN": "18:27",
+                "JINGMEI": "18:30",
+                "GONGGUAN": "18:37",
+                "NTU": "18:40",
+                "RENAI_DUNHUA": "18:51"
               }
             },
             {
@@ -1384,12 +1384,12 @@
               "times": {
                 "HSINCHU_BUS_STATION": "17:30",
                 "NTHU_NORTH_GATE": "17:40",
-                "XIAOBITAN": "19:15",
-                "DAPINGLIN": "19:24",
-                "JINGMEI": "19:27",
-                "GONGGUAN": "19:34",
-                "NTU": "19:37",
-                "RENAI_DUNHUA": "19:46"
+                "XIAOBITAN": "19:14",
+                "DAPINGLIN": "19:23",
+                "JINGMEI": "19:26",
+                "GONGGUAN": "19:33",
+                "NTU": "19:36",
+                "RENAI_DUNHUA": "19:45"
               }
             },
             {
@@ -1441,12 +1441,12 @@
               "times": {
                 "HSINCHU_BUS_STATION": "09:00",
                 "NTHU_NORTH_GATE": "09:09",
-                "XIAOBITAN": "10:32",
-                "DAPINGLIN": "10:40",
-                "JINGMEI": "10:43",
-                "GONGGUAN": "10:50",
-                "NTU": "10:54",
-                "RENAI_DUNHUA": "11:04"
+                "XIAOBITAN": "10:33",
+                "DAPINGLIN": "10:41",
+                "JINGMEI": "10:44",
+                "GONGGUAN": "10:51",
+                "NTU": "10:55",
+                "RENAI_DUNHUA": "11:05"
               }
             },
             {
@@ -1567,12 +1567,12 @@
               "times": {
                 "HSINCHU_BUS_STATION": "21:00",
                 "NTHU_NORTH_GATE": "21:10",
-                "XIAOBITAN": "22:26",
-                "DAPINGLIN": "22:33",
-                "JINGMEI": "22:36",
-                "GONGGUAN": "22:43",
-                "NTU": "22:46",
-                "RENAI_DUNHUA": "22:53"
+                "XIAOBITAN": "22:27",
+                "DAPINGLIN": "22:34",
+                "JINGMEI": "22:37",
+                "GONGGUAN": "22:44",
+                "NTU": "22:47",
+                "RENAI_DUNHUA": "22:54"
               }
             },
             {
@@ -1588,12 +1588,12 @@
               "times": {
                 "HSINCHU_BUS_STATION": "22:00",
                 "NTHU_NORTH_GATE": "22:08",
-                "XIAOBITAN": "23:24",
-                "DAPINGLIN": "23:31",
-                "JINGMEI": "23:33",
-                "GONGGUAN": "23:38",
-                "NTU": "23:41",
-                "RENAI_DUNHUA": "23:48"
+                "XIAOBITAN": "23:25",
+                "DAPINGLIN": "23:32",
+                "JINGMEI": "23:34",
+                "GONGGUAN": "23:40",
+                "NTU": "23:43",
+                "RENAI_DUNHUA": "23:50"
               }
             },
             {
@@ -1668,12 +1668,12 @@
               "times": {
                 "HSINCHU_BUS_STATION": "16:00",
                 "NTHU_NORTH_GATE": "16:10",
-                "XIAOBITAN": "17:45",
-                "DAPINGLIN": "17:56",
-                "JINGMEI": "17:59",
-                "GONGGUAN": "18:06",
-                "NTU": "18:09",
-                "RENAI_DUNHUA": "18:20"
+                "XIAOBITAN": "17:46",
+                "DAPINGLIN": "17:57",
+                "JINGMEI": "18:00",
+                "GONGGUAN": "18:07",
+                "NTU": "18:10",
+                "RENAI_DUNHUA": "18:21"
               }
             },
             {
@@ -1688,12 +1688,12 @@
               "times": {
                 "HSINCHU_BUS_STATION": "20:00",
                 "NTHU_NORTH_GATE": "20:09",
-                "XIAOBITAN": "21:28",
-                "DAPINGLIN": "21:35",
-                "JINGMEI": "21:38",
-                "GONGGUAN": "21:45",
-                "NTU": "21:48",
-                "RENAI_DUNHUA": "21:56"
+                "XIAOBITAN": "21:29",
+                "DAPINGLIN": "21:36",
+                "JINGMEI": "21:39",
+                "GONGGUAN": "21:46",
+                "NTU": "21:49",
+                "RENAI_DUNHUA": "21:57"
               }
             },
             {
@@ -1801,12 +1801,12 @@
               "times": {
                 "HSINCHU_BUS_STATION": "16:40",
                 "NTHU_NORTH_GATE": "16:50",
-                "XIAOBITAN": "18:25",
-                "DAPINGLIN": "18:36",
-                "JINGMEI": "18:39",
-                "GONGGUAN": "18:46",
-                "NTU": "18:49",
-                "RENAI_DUNHUA": "19:00"
+                "XIAOBITAN": "18:26",
+                "DAPINGLIN": "18:37",
+                "JINGMEI": "18:40",
+                "GONGGUAN": "18:47",
+                "NTU": "18:50",
+                "RENAI_DUNHUA": "19:01"
               }
             },
             {
@@ -1819,12 +1819,12 @@
               "times": {
                 "HSINCHU_BUS_STATION": "17:20",
                 "NTHU_NORTH_GATE": "17:30",
-                "XIAOBITAN": "19:05",
-                "DAPINGLIN": "19:14",
-                "JINGMEI": "19:17",
-                "GONGGUAN": "19:24",
-                "NTU": "19:27",
-                "RENAI_DUNHUA": "19:36"
+                "XIAOBITAN": "19:04",
+                "DAPINGLIN": "19:13",
+                "JINGMEI": "19:16",
+                "GONGGUAN": "19:23",
+                "NTU": "19:26",
+                "RENAI_DUNHUA": "19:35"
               }
             },
             {
@@ -1930,12 +1930,12 @@
               "times": {
                 "HSINCHU_BUS_STATION": "16:20",
                 "NTHU_NORTH_GATE": "16:30",
-                "XIAOBITAN": "18:05",
-                "DAPINGLIN": "18:16",
-                "JINGMEI": "18:19",
-                "GONGGUAN": "18:26",
-                "NTU": "18:29",
-                "RENAI_DUNHUA": "18:40"
+                "XIAOBITAN": "18:06",
+                "DAPINGLIN": "18:17",
+                "JINGMEI": "18:20",
+                "GONGGUAN": "18:27",
+                "NTU": "18:30",
+                "RENAI_DUNHUA": "18:41"
               }
             },
             {
@@ -1945,12 +1945,12 @@
               "times": {
                 "HSINCHU_BUS_STATION": "17:40",
                 "NTHU_NORTH_GATE": "17:50",
-                "XIAOBITAN": "19:22",
-                "DAPINGLIN": "19:31",
-                "JINGMEI": "19:34",
-                "GONGGUAN": "19:41",
-                "NTU": "19:44",
-                "RENAI_DUNHUA": "19:53"
+                "XIAOBITAN": "19:21",
+                "DAPINGLIN": "19:30",
+                "JINGMEI": "19:33",
+                "GONGGUAN": "19:40",
+                "NTU": "19:43",
+                "RENAI_DUNHUA": "19:52"
               }
             },
             {
@@ -2019,54 +2019,6 @@
           ],
           "timeKind": "STOP_TIME",
           "trips": [
-            {
-              "days": [
-                "MON",
-                "TUE",
-                "WED",
-                "THU",
-                "FRI",
-                "SAT",
-                "SUN"
-              ],
-              "times": {
-                "HSINCHU_TRA": "06:13",
-                "NTHU_NORTH_GATE": "06:20",
-                "HSR_HSINCHU": "06:39"
-              }
-            },
-            {
-              "days": [
-                "MON",
-                "TUE",
-                "WED",
-                "THU",
-                "FRI",
-                "SAT",
-                "SUN"
-              ],
-              "times": {
-                "HSINCHU_TRA": "06:53",
-                "NTHU_NORTH_GATE": "07:02",
-                "HSR_HSINCHU": "07:26"
-              }
-            },
-            {
-              "days": [
-                "MON",
-                "TUE",
-                "WED",
-                "THU",
-                "FRI",
-                "SAT",
-                "SUN"
-              ],
-              "times": {
-                "HSINCHU_TRA": "07:33",
-                "NTHU_NORTH_GATE": "07:44",
-                "HSR_HSINCHU": "08:08"
-              }
-            },
             {
               "days": [
                 "MON",
@@ -2223,8 +2175,8 @@
               ],
               "times": {
                 "HSINCHU_TRA": "14:13",
-                "NTHU_NORTH_GATE": "14:23",
-                "HSR_HSINCHU": "14:46"
+                "NTHU_NORTH_GATE": "14:22",
+                "HSR_HSINCHU": "14:45"
               }
             },
             {
@@ -2239,8 +2191,8 @@
               ],
               "times": {
                 "HSINCHU_TRA": "14:53",
-                "NTHU_NORTH_GATE": "15:04",
-                "HSR_HSINCHU": "15:30"
+                "NTHU_NORTH_GATE": "15:03",
+                "HSR_HSINCHU": "15:29"
               }
             },
             {
@@ -2393,54 +2345,6 @@
                 "SUN"
               ],
               "times": {
-                "HSR_HSINCHU": "07:15",
-                "NTHU_NORTH_GATE": "07:41",
-                "HSINCHU_TRA": "07:49"
-              }
-            },
-            {
-              "days": [
-                "MON",
-                "TUE",
-                "WED",
-                "THU",
-                "FRI",
-                "SAT",
-                "SUN"
-              ],
-              "times": {
-                "HSR_HSINCHU": "08:00",
-                "NTHU_NORTH_GATE": "08:24",
-                "HSINCHU_TRA": "08:32"
-              }
-            },
-            {
-              "days": [
-                "MON",
-                "TUE",
-                "WED",
-                "THU",
-                "FRI",
-                "SAT",
-                "SUN"
-              ],
-              "times": {
-                "HSR_HSINCHU": "08:45",
-                "NTHU_NORTH_GATE": "09:09",
-                "HSINCHU_TRA": "09:17"
-              }
-            },
-            {
-              "days": [
-                "MON",
-                "TUE",
-                "WED",
-                "THU",
-                "FRI",
-                "SAT",
-                "SUN"
-              ],
-              "times": {
                 "HSR_HSINCHU": "09:30",
                 "NTHU_NORTH_GATE": "09:53",
                 "HSINCHU_TRA": "10:01"
@@ -2475,7 +2379,7 @@
               "times": {
                 "HSR_HSINCHU": "10:40",
                 "NTHU_NORTH_GATE": "10:59",
-                "HSINCHU_TRA": "11:09"
+                "HSINCHU_TRA": "11:08"
               }
             },
             {
@@ -2491,7 +2395,7 @@
               "times": {
                 "HSR_HSINCHU": "11:30",
                 "NTHU_NORTH_GATE": "11:51",
-                "HSINCHU_TRA": "12:01"
+                "HSINCHU_TRA": "12:00"
               }
             },
             {
@@ -2667,7 +2571,7 @@
               "times": {
                 "HSR_HSINCHU": "18:50",
                 "NTHU_NORTH_GATE": "19:16",
-                "HSINCHU_TRA": "19:24"
+                "HSINCHU_TRA": "19:25"
               }
             },
             {
@@ -2683,7 +2587,7 @@
               "times": {
                 "HSR_HSINCHU": "19:40",
                 "NTHU_NORTH_GATE": "20:05",
-                "HSINCHU_TRA": "20:13"
+                "HSINCHU_TRA": "20:12"
               }
             },
             {
@@ -2699,7 +2603,7 @@
               "times": {
                 "HSR_HSINCHU": "20:30",
                 "NTHU_NORTH_GATE": "20:51",
-                "HSINCHU_TRA": "20:59"
+                "HSINCHU_TRA": "20:58"
               }
             },
             {
@@ -2831,8 +2735,8 @@
               ],
               "times": {
                 "TAIPEI_BUS_STATION": "13:55",
-                "NTHU_NORTH_GATE": "15:05",
-                "HSINCHU_BUS_STATION": "15:14"
+                "NTHU_NORTH_GATE": "15:04",
+                "HSINCHU_BUS_STATION": "15:13"
               }
             },
             {
@@ -3390,11 +3294,11 @@
                 "ZHONGQING_ZHONGMING": "21:03",
                 "ZHONGQING_JIANXING": "21:04",
                 "TAICHUNG_SECOND_HS": "21:06",
-                "WUQUAN_XUESHI": "21:09",
-                "JUGUANG_NEW_VILLAGE": "21:12",
-                "TAICHUNG_FIRST_HS": "21:14",
-                "TAICHUNG_PARK_SHUANGSHI": "21:16",
-                "TAICHUNG_TRANSFER_CENTER": "21:17"
+                "WUQUAN_XUESHI": "21:10",
+                "JUGUANG_NEW_VILLAGE": "21:13",
+                "TAICHUNG_FIRST_HS": "21:15",
+                "TAICHUNG_PARK_SHUANGSHI": "21:17",
+                "TAICHUNG_TRANSFER_CENTER": "21:18"
               }
             }
           ]
@@ -3418,11 +3322,11 @@
               ],
               "times": {
                 "TAICHUNG_TRANSFER_CENTER": "20:40",
-                "ZHONGSHAN_AGENCY": "20:47",
-                "SHUINAN_STATION": "21:00",
-                "SHUINAN_TRANSFER": "21:11",
-                "NTHU_NORTH_GATE": "22:16",
-                "HSINCHU_BUS_STATION": "22:25"
+                "ZHONGSHAN_AGENCY": "20:48",
+                "SHUINAN_STATION": "21:01",
+                "SHUINAN_TRANSFER": "21:12",
+                "NTHU_NORTH_GATE": "22:17",
+                "HSINCHU_BUS_STATION": "22:26"
               }
             },
             {
@@ -3440,8 +3344,8 @@
                 "ZHONGSHAN_AGENCY": "06:37",
                 "SHUINAN_STATION": "06:49",
                 "SHUINAN_TRANSFER": "07:02",
-                "NTHU_NORTH_GATE": "08:20",
-                "HSINCHU_BUS_STATION": "08:30"
+                "NTHU_NORTH_GATE": "08:21",
+                "HSINCHU_BUS_STATION": "08:31"
               }
             },
             {
@@ -3681,20 +3585,20 @@
                 "NTHU_NORTH_GATE": "11:07",
                 "ZHONGQING_INTERCHANGE": "12:10",
                 "SHUINAN_TRANSFER": "12:12",
-                "MAOYI_SAN_CUN": "12:18",
-                "DINGCHENPING": "12:20",
-                "CHENPING": "12:21",
-                "SHUINAN_DADE_JHS": "12:21",
-                "WENXIN_ZHONGQING_MRT": "12:24",
-                "XIAOMING_GIRLS_HS": "12:26",
-                "ZHONGQING_ZHONGMING": "12:29",
-                "ZHONGQING_JIANXING": "12:30",
-                "TAICHUNG_SECOND_HS": "12:31",
-                "WUQUAN_XUESHI": "12:34",
-                "JUGUANG_NEW_VILLAGE": "12:36",
-                "TAICHUNG_FIRST_HS": "12:39",
-                "TAICHUNG_PARK_SHUANGSHI": "12:41",
-                "TAICHUNG_TRANSFER_CENTER": "12:41"
+                "MAOYI_SAN_CUN": "12:17",
+                "DINGCHENPING": "12:19",
+                "CHENPING": "12:20",
+                "SHUINAN_DADE_JHS": "12:20",
+                "WENXIN_ZHONGQING_MRT": "12:23",
+                "XIAOMING_GIRLS_HS": "12:25",
+                "ZHONGQING_ZHONGMING": "12:28",
+                "ZHONGQING_JIANXING": "12:29",
+                "TAICHUNG_SECOND_HS": "12:30",
+                "WUQUAN_XUESHI": "12:33",
+                "JUGUANG_NEW_VILLAGE": "12:35",
+                "TAICHUNG_FIRST_HS": "12:38",
+                "TAICHUNG_PARK_SHUANGSHI": "12:40",
+                "TAICHUNG_TRANSFER_CENTER": "12:40"
               }
             },
             {
@@ -3927,15 +3831,15 @@
                 "HSINCHU_BUS_STATION": "08:30",
                 "NTHU_NORTH_GATE": "08:39",
                 "ZHONGQING_INTERCHANGE": "09:41",
-                "SHUINAN_TRANSFER": "09:44",
-                "MAOYI_SAN_CUN": "09:49",
-                "DINGCHENPING": "09:51",
-                "CHENPING": "09:52",
-                "SHUINAN_DADE_JHS": "09:52",
-                "WENXIN_ZHONGQING_MRT": "09:55",
-                "XIAOMING_GIRLS_HS": "09:56",
-                "ZHONGQING_ZHONGMING": "09:59",
-                "ZHONGQING_JIANXING": "10:00",
+                "SHUINAN_TRANSFER": "09:43",
+                "MAOYI_SAN_CUN": "09:48",
+                "DINGCHENPING": "09:50",
+                "CHENPING": "09:51",
+                "SHUINAN_DADE_JHS": "09:51",
+                "WENXIN_ZHONGQING_MRT": "09:54",
+                "XIAOMING_GIRLS_HS": "09:55",
+                "ZHONGQING_ZHONGMING": "09:58",
+                "ZHONGQING_JIANXING": "09:59",
                 "TAICHUNG_SECOND_HS": "10:01",
                 "WUQUAN_XUESHI": "10:04",
                 "JUGUANG_NEW_VILLAGE": "10:05",
@@ -3956,21 +3860,21 @@
                 "HSINCHU_BUS_STATION": "09:30",
                 "NTHU_NORTH_GATE": "09:39",
                 "ZHONGQING_INTERCHANGE": "10:42",
-                "SHUINAN_TRANSFER": "10:44",
-                "MAOYI_SAN_CUN": "10:49",
-                "DINGCHENPING": "10:51",
-                "CHENPING": "10:52",
-                "SHUINAN_DADE_JHS": "10:53",
-                "WENXIN_ZHONGQING_MRT": "10:56",
-                "XIAOMING_GIRLS_HS": "10:57",
-                "ZHONGQING_ZHONGMING": "11:00",
-                "ZHONGQING_JIANXING": "11:01",
-                "TAICHUNG_SECOND_HS": "11:02",
-                "WUQUAN_XUESHI": "11:05",
-                "JUGUANG_NEW_VILLAGE": "11:07",
-                "TAICHUNG_FIRST_HS": "11:10",
-                "TAICHUNG_PARK_SHUANGSHI": "11:12",
-                "TAICHUNG_TRANSFER_CENTER": "11:12"
+                "SHUINAN_TRANSFER": "10:45",
+                "MAOYI_SAN_CUN": "10:50",
+                "DINGCHENPING": "10:52",
+                "CHENPING": "10:53",
+                "SHUINAN_DADE_JHS": "10:54",
+                "WENXIN_ZHONGQING_MRT": "10:57",
+                "XIAOMING_GIRLS_HS": "10:58",
+                "ZHONGQING_ZHONGMING": "11:01",
+                "ZHONGQING_JIANXING": "11:02",
+                "TAICHUNG_SECOND_HS": "11:03",
+                "WUQUAN_XUESHI": "11:06",
+                "JUGUANG_NEW_VILLAGE": "11:08",
+                "TAICHUNG_FIRST_HS": "11:11",
+                "TAICHUNG_PARK_SHUANGSHI": "11:13",
+                "TAICHUNG_TRANSFER_CENTER": "11:13"
               }
             },
             {
@@ -4046,9 +3950,9 @@
                 "TAICHUNG_TRANSFER_CENTER": "17:30",
                 "ZHONGSHAN_AGENCY": "17:40",
                 "SHUINAN_STATION": "17:58",
-                "SHUINAN_TRANSFER": "18:08",
-                "NTHU_NORTH_GATE": "19:17",
-                "HSINCHU_BUS_STATION": "19:27"
+                "SHUINAN_TRANSFER": "18:09",
+                "NTHU_NORTH_GATE": "19:18",
+                "HSINCHU_BUS_STATION": "19:28"
               }
             },
             {
@@ -4134,11 +4038,11 @@
               ],
               "times": {
                 "TAICHUNG_TRANSFER_CENTER": "10:40",
-                "ZHONGSHAN_AGENCY": "10:45",
-                "SHUINAN_STATION": "10:59",
-                "SHUINAN_TRANSFER": "11:09",
-                "NTHU_NORTH_GATE": "12:13",
-                "HSINCHU_BUS_STATION": "12:22"
+                "ZHONGSHAN_AGENCY": "10:46",
+                "SHUINAN_STATION": "11:00",
+                "SHUINAN_TRANSFER": "11:12",
+                "NTHU_NORTH_GATE": "12:16",
+                "HSINCHU_BUS_STATION": "12:26"
               }
             },
             {
@@ -4685,7 +4589,7 @@
               "times": {
                 "TAIPEI_BUS_STATION": "20:30",
                 "NTHU_NORTH_GATE": "21:38",
-                "HSINCHU_BUS_STATION": "21:47"
+                "HSINCHU_BUS_STATION": "21:48"
               }
             },
             {
@@ -4812,7 +4716,7 @@
               "times": {
                 "TAIPEI_BUS_STATION": "20:15",
                 "NTHU_NORTH_GATE": "21:23",
-                "HSINCHU_BUS_STATION": "21:32"
+                "HSINCHU_BUS_STATION": "21:33"
               }
             },
             {
@@ -4848,7 +4752,7 @@
               "times": {
                 "TAIPEI_BUS_STATION": "20:10",
                 "NTHU_NORTH_GATE": "21:18",
-                "HSINCHU_BUS_STATION": "21:27"
+                "HSINCHU_BUS_STATION": "21:28"
               }
             },
             {
@@ -4858,7 +4762,7 @@
               "times": {
                 "TAIPEI_BUS_STATION": "20:20",
                 "NTHU_NORTH_GATE": "21:28",
-                "HSINCHU_BUS_STATION": "21:37"
+                "HSINCHU_BUS_STATION": "21:38"
               }
             },
             {
@@ -4868,7 +4772,7 @@
               "times": {
                 "TAIPEI_BUS_STATION": "20:40",
                 "NTHU_NORTH_GATE": "21:48",
-                "HSINCHU_BUS_STATION": "21:57"
+                "HSINCHU_BUS_STATION": "21:58"
               }
             },
             {
@@ -6159,7 +6063,7 @@
               ],
               "times": {
                 "NTHU_NORTH_GATE": "18:02",
-                "HSINCHU_TRA_ZHONGZHENG": "18:15"
+                "HSINCHU_TRA_ZHONGZHENG": "18:16"
               }
             },
             {
@@ -6330,7 +6234,7 @@
               ],
               "times": {
                 "NTHU_NORTH_GATE": "10:54",
-                "HSINCHU_TRA_ZHONGZHENG": "11:06"
+                "HSINCHU_TRA_ZHONGZHENG": "11:07"
               }
             },
             {
@@ -6538,7 +6442,7 @@
               ],
               "times": {
                 "NTHU_NORTH_GATE": "18:23",
-                "HSINCHU_TRA_ZHONGZHENG": "18:36"
+                "HSINCHU_TRA_ZHONGZHENG": "18:37"
               }
             },
             {
@@ -6551,7 +6455,7 @@
               ],
               "times": {
                 "NTHU_NORTH_GATE": "18:51",
-                "HSINCHU_TRA_ZHONGZHENG": "19:03"
+                "HSINCHU_TRA_ZHONGZHENG": "19:04"
               }
             },
             {
@@ -6803,7 +6707,7 @@
               ],
               "times": {
                 "NTHU_NORTH_GATE": "18:31",
-                "HSINCHU_TRA_ZHONGZHENG": "18:44"
+                "HSINCHU_TRA_ZHONGZHENG": "18:45"
               }
             },
             {
@@ -6956,7 +6860,7 @@
                 "TAINAN_HOHSIN": "19:46",
                 "YONGKANG_HOHSIN": "20:07",
                 "MADOU": "20:28",
-                "HOHSIN_HSINCHU": "22:48"
+                "HOHSIN_HSINCHU": "22:49"
               }
             },
             {
@@ -7037,9 +6941,9 @@
               ],
               "times": {
                 "TAINAN_HOHSIN": "10:36",
-                "YONGKANG_HOHSIN": "10:57",
-                "MADOU": "11:21",
-                "HOHSIN_HSINCHU": "13:48"
+                "YONGKANG_HOHSIN": "10:56",
+                "MADOU": "11:20",
+                "HOHSIN_HSINCHU": "13:47"
               }
             },
             {
@@ -7224,7 +7128,7 @@
                 "TAINAN_HOHSIN": "19:36",
                 "YONGKANG_HOHSIN": "19:57",
                 "MADOU": "20:19",
-                "HOHSIN_HSINCHU": "22:39"
+                "HOHSIN_HSINCHU": "22:40"
               }
             },
             {
@@ -7496,7 +7400,7 @@
                 "TAINAN_HOHSIN": "20:16",
                 "YONGKANG_HOHSIN": "20:36",
                 "MADOU": "20:57",
-                "HOHSIN_HSINCHU": "23:17"
+                "HOHSIN_HSINCHU": "23:18"
               }
             },
             {
@@ -7736,7 +7640,7 @@
               ],
               "times": {
                 "HOHSIN_HSINCHU": "04:56",
-                "MADOU": "07:08",
+                "MADOU": "07:09",
                 "YONGKANG_HOHSIN": "07:31",
                 "LIUJIADING_HOHSIN": "07:47",
                 "TAINAN_HOHSIN": "07:55"
@@ -7777,8 +7681,8 @@
                 "HOHSIN_HSINCHU": "07:42",
                 "MADOU": "10:06",
                 "YONGKANG_HOHSIN": "10:29",
-                "LIUJIADING_HOHSIN": "10:47",
-                "TAINAN_HOHSIN": "10:56"
+                "LIUJIADING_HOHSIN": "10:46",
+                "TAINAN_HOHSIN": "10:55"
               }
             },
             {
@@ -7826,10 +7730,10 @@
               ],
               "times": {
                 "HOHSIN_HSINCHU": "23:34",
-                "MADOU": "25:53",
-                "YONGKANG_HOHSIN": "26:12",
-                "LIUJIADING_HOHSIN": "26:26",
-                "TAINAN_HOHSIN": "26:32"
+                "MADOU": "25:57",
+                "YONGKANG_HOHSIN": "26:16",
+                "LIUJIADING_HOHSIN": "26:30",
+                "TAINAN_HOHSIN": "26:36"
               }
             },
             {
@@ -7894,10 +7798,10 @@
               ],
               "times": {
                 "HOHSIN_HSINCHU": "22:37",
-                "MADOU": "24:56",
-                "YONGKANG_HOHSIN": "25:15",
-                "LIUJIADING_HOHSIN": "25:30",
-                "TAINAN_HOHSIN": "25:37"
+                "MADOU": "25:00",
+                "YONGKANG_HOHSIN": "25:19",
+                "LIUJIADING_HOHSIN": "25:34",
+                "TAINAN_HOHSIN": "25:41"
               }
             },
             {
@@ -8063,10 +7967,10 @@
               ],
               "times": {
                 "HOHSIN_HSINCHU": "04:25",
-                "MADOU": "06:37",
-                "YONGKANG_HOHSIN": "06:57",
-                "LIUJIADING_HOHSIN": "07:12",
-                "TAINAN_HOHSIN": "07:20"
+                "MADOU": "06:38",
+                "YONGKANG_HOHSIN": "06:58",
+                "LIUJIADING_HOHSIN": "07:13",
+                "TAINAN_HOHSIN": "07:21"
               }
             },
             {
@@ -8076,9 +7980,9 @@
               "times": {
                 "HOHSIN_HSINCHU": "05:26",
                 "MADOU": "07:40",
-                "YONGKANG_HOHSIN": "08:03",
-                "LIUJIADING_HOHSIN": "08:18",
-                "TAINAN_HOHSIN": "08:26"
+                "YONGKANG_HOHSIN": "08:02",
+                "LIUJIADING_HOHSIN": "08:17",
+                "TAINAN_HOHSIN": "08:25"
               }
             },
             {
@@ -8123,10 +8027,10 @@
               ],
               "times": {
                 "HOHSIN_HSINCHU": "22:55",
-                "MADOU": "25:14",
-                "YONGKANG_HOHSIN": "25:33",
-                "LIUJIADING_HOHSIN": "25:48",
-                "TAINAN_HOHSIN": "25:55"
+                "MADOU": "25:18",
+                "YONGKANG_HOHSIN": "25:37",
+                "LIUJIADING_HOHSIN": "25:52",
+                "TAINAN_HOHSIN": "25:59"
               }
             },
             {
@@ -8159,10 +8063,10 @@
               ],
               "times": {
                 "HOHSIN_HSINCHU": "04:35",
-                "MADOU": "06:47",
-                "YONGKANG_HOHSIN": "07:07",
-                "LIUJIADING_HOHSIN": "07:23",
-                "TAINAN_HOHSIN": "07:31"
+                "MADOU": "06:48",
+                "YONGKANG_HOHSIN": "07:08",
+                "LIUJIADING_HOHSIN": "07:24",
+                "TAINAN_HOHSIN": "07:32"
               }
             },
             {
@@ -8173,8 +8077,8 @@
                 "HOHSIN_HSINCHU": "07:26",
                 "MADOU": "09:50",
                 "YONGKANG_HOHSIN": "10:12",
-                "LIUJIADING_HOHSIN": "10:30",
-                "TAINAN_HOHSIN": "10:39"
+                "LIUJIADING_HOHSIN": "10:29",
+                "TAINAN_HOHSIN": "10:38"
               }
             },
             {
@@ -8219,10 +8123,10 @@
               ],
               "times": {
                 "HOHSIN_HSINCHU": "22:47",
-                "MADOU": "25:06",
-                "YONGKANG_HOHSIN": "25:25",
-                "LIUJIADING_HOHSIN": "25:40",
-                "TAINAN_HOHSIN": "25:47"
+                "MADOU": "25:10",
+                "YONGKANG_HOHSIN": "25:29",
+                "LIUJIADING_HOHSIN": "25:44",
+                "TAINAN_HOHSIN": "25:51"
               }
             },
             {
@@ -8386,9 +8290,9 @@
               ],
               "times": {
                 "HOHSIN_HSINCHU": "18:38",
-                "YONGKANG_HOHSIN": "21:23",
-                "LIUJIADING_HOHSIN": "21:41",
-                "TAINAN_HOHSIN": "21:51"
+                "YONGKANG_HOHSIN": "21:22",
+                "LIUJIADING_HOHSIN": "21:40",
+                "TAINAN_HOHSIN": "21:50"
               }
             },
             {
@@ -8396,10 +8300,10 @@
                 "FRI"
               ],
               "times": {
-                "HOHSIN_HSINCHU": "19:42",
-                "YONGKANG_HOHSIN": "22:23",
-                "LIUJIADING_HOHSIN": "22:40",
-                "TAINAN_HOHSIN": "22:48"
+                "HOHSIN_HSINCHU": "19:43",
+                "YONGKANG_HOHSIN": "22:24",
+                "LIUJIADING_HOHSIN": "22:41",
+                "TAINAN_HOHSIN": "22:49"
               }
             },
             {
@@ -8481,10 +8385,10 @@
               ],
               "times": {
                 "HOHSIN_HSINCHU": "22:46",
-                "XINYING": "24:56",
-                "NANZI": "25:49",
-                "LINGYA_SPORTS_PARK": "25:59",
-                "KAOHSIUNG_HOHSIN": "26:10"
+                "XINYING": "25:00",
+                "NANZI": "25:56",
+                "LINGYA_SPORTS_PARK": "26:06",
+                "KAOHSIUNG_HOHSIN": "26:18"
               }
             },
             {
@@ -8542,9 +8446,9 @@
               "times": {
                 "HOHSIN_HSINCHU": "19:04",
                 "XINYING": "21:14",
-                "NANZI": "22:09",
-                "LINGYA_SPORTS_PARK": "22:19",
-                "KAOHSIUNG_HOHSIN": "22:31"
+                "NANZI": "22:10",
+                "LINGYA_SPORTS_PARK": "22:20",
+                "KAOHSIUNG_HOHSIN": "22:32"
               }
             },
             {
@@ -8608,10 +8512,10 @@
               ],
               "times": {
                 "HOHSIN_HSINCHU": "17:00",
-                "XINYING": "19:22",
-                "NANZI": "20:22",
-                "LINGYA_SPORTS_PARK": "20:33",
-                "KAOHSIUNG_HOHSIN": "20:45"
+                "XINYING": "19:23",
+                "NANZI": "20:23",
+                "LINGYA_SPORTS_PARK": "20:34",
+                "KAOHSIUNG_HOHSIN": "20:46"
               }
             },
             {
@@ -8652,10 +8556,10 @@
               ],
               "times": {
                 "HOHSIN_HSINCHU": "23:44",
-                "XINYING": "25:54",
-                "NANZI": "26:50",
-                "LINGYA_SPORTS_PARK": "27:00",
-                "KAOHSIUNG_HOHSIN": "27:12"
+                "XINYING": "25:58",
+                "NANZI": "26:54",
+                "LINGYA_SPORTS_PARK": "27:04",
+                "KAOHSIUNG_HOHSIN": "27:16"
               }
             },
             {
@@ -8841,9 +8745,9 @@
               "times": {
                 "HOHSIN_HSINCHU": "04:23",
                 "XINYING": "06:28",
-                "NANZI": "07:24",
-                "LINGYA_SPORTS_PARK": "07:35",
-                "KAOHSIUNG_HOHSIN": "07:46"
+                "NANZI": "07:25",
+                "LINGYA_SPORTS_PARK": "07:36",
+                "KAOHSIUNG_HOHSIN": "07:47"
               }
             },
             {
@@ -8879,9 +8783,9 @@
               "times": {
                 "HOHSIN_HSINCHU": "04:43",
                 "XINYING": "06:48",
-                "NANZI": "07:44",
-                "LINGYA_SPORTS_PARK": "07:55",
-                "KAOHSIUNG_HOHSIN": "08:06"
+                "NANZI": "07:45",
+                "LINGYA_SPORTS_PARK": "07:56",
+                "KAOHSIUNG_HOHSIN": "08:07"
               }
             },
             {
@@ -8916,8 +8820,8 @@
                 "HOHSIN_HSINCHU": "07:50",
                 "XINYING": "10:04",
                 "NANZI": "11:03",
-                "LINGYA_SPORTS_PARK": "11:17",
-                "KAOHSIUNG_HOHSIN": "11:31"
+                "LINGYA_SPORTS_PARK": "11:16",
+                "KAOHSIUNG_HOHSIN": "11:30"
               }
             },
             {
@@ -8975,9 +8879,9 @@
               "times": {
                 "HOHSIN_HSINCHU": "19:03",
                 "XINYING": "21:13",
-                "NANZI": "22:08",
-                "LINGYA_SPORTS_PARK": "22:18",
-                "KAOHSIUNG_HOHSIN": "22:30"
+                "NANZI": "22:09",
+                "LINGYA_SPORTS_PARK": "22:19",
+                "KAOHSIUNG_HOHSIN": "22:31"
               }
             },
             {
@@ -8998,10 +8902,10 @@
               ],
               "times": {
                 "HOHSIN_HSINCHU": "23:40",
-                "XINYING": "25:50",
-                "NANZI": "26:46",
-                "LINGYA_SPORTS_PARK": "26:56",
-                "KAOHSIUNG_HOHSIN": "27:08"
+                "XINYING": "25:54",
+                "NANZI": "26:50",
+                "LINGYA_SPORTS_PARK": "27:00",
+                "KAOHSIUNG_HOHSIN": "27:12"
               }
             },
             {
@@ -9022,10 +8926,10 @@
               ],
               "times": {
                 "HOHSIN_HSINCHU": "22:26",
-                "XINYING": "24:36",
-                "NANZI": "25:29",
-                "LINGYA_SPORTS_PARK": "25:39",
-                "KAOHSIUNG_HOHSIN": "25:50"
+                "XINYING": "24:40",
+                "NANZI": "25:33",
+                "LINGYA_SPORTS_PARK": "25:43",
+                "KAOHSIUNG_HOHSIN": "25:54"
               }
             },
             {
@@ -9054,9 +8958,9 @@
               "times": {
                 "HOHSIN_HSINCHU": "04:03",
                 "XINYING": "06:08",
-                "NANZI": "07:04",
-                "LINGYA_SPORTS_PARK": "07:15",
-                "KAOHSIUNG_HOHSIN": "07:26"
+                "NANZI": "07:05",
+                "LINGYA_SPORTS_PARK": "07:16",
+                "KAOHSIUNG_HOHSIN": "07:27"
               }
             },
             {
@@ -9095,9 +8999,9 @@
               "times": {
                 "HOHSIN_HSINCHU": "19:18",
                 "XINYING": "21:28",
-                "NANZI": "22:23",
-                "LINGYA_SPORTS_PARK": "22:33",
-                "KAOHSIUNG_HOHSIN": "22:45"
+                "NANZI": "22:24",
+                "LINGYA_SPORTS_PARK": "22:34",
+                "KAOHSIUNG_HOHSIN": "22:46"
               }
             },
             {
@@ -9120,10 +9024,10 @@
               ],
               "times": {
                 "HOHSIN_HSINCHU": "23:04",
-                "XINYING": "25:14",
-                "NANZI": "26:10",
-                "LINGYA_SPORTS_PARK": "26:20",
-                "KAOHSIUNG_HOHSIN": "26:32"
+                "XINYING": "25:18",
+                "NANZI": "26:14",
+                "LINGYA_SPORTS_PARK": "26:24",
+                "KAOHSIUNG_HOHSIN": "26:36"
               }
             },
             {
@@ -9178,8 +9082,8 @@
                 "ZHONGZHENG_HOHSIN": "06:55",
                 "JIURU_HOHSIN": "07:01",
                 "NANZI": "07:12",
-                "XINYING": "08:12",
-                "HOHSIN_HSINCHU": "10:28"
+                "XINYING": "08:13",
+                "HOHSIN_HSINCHU": "10:29"
               }
             },
             {
@@ -9276,7 +9180,7 @@
                 "JIURU_HOHSIN": "23:01",
                 "NANZI": "23:10",
                 "XINYING": "23:57",
-                "HOHSIN_HSINCHU": "26:09"
+                "HOHSIN_HSINCHU": "26:10"
               }
             },
             {
@@ -9331,11 +9235,11 @@
               ],
               "times": {
                 "KAOHSIUNG_HOHSIN": "21:25",
-                "ZHONGZHENG_HOHSIN": "21:35",
-                "JIURU_HOHSIN": "21:43",
-                "NANZI": "21:53",
-                "XINYING": "22:42",
-                "HOHSIN_HSINCHU": "24:40"
+                "ZHONGZHENG_HOHSIN": "21:36",
+                "JIURU_HOHSIN": "21:44",
+                "NANZI": "21:54",
+                "XINYING": "22:43",
+                "HOHSIN_HSINCHU": "24:41"
               }
             },
             {
@@ -9606,8 +9510,8 @@
                 "ZHONGZHENG_HOHSIN": "07:27",
                 "JIURU_HOHSIN": "07:35",
                 "NANZI": "07:46",
-                "XINYING": "08:46",
-                "HOHSIN_HSINCHU": "11:02"
+                "XINYING": "08:47",
+                "HOHSIN_HSINCHU": "11:03"
               }
             },
             {
@@ -9710,11 +9614,11 @@
               ],
               "times": {
                 "KAOHSIUNG_HOHSIN": "21:45",
-                "ZHONGZHENG_HOHSIN": "21:55",
-                "JIURU_HOHSIN": "22:03",
-                "NANZI": "22:13",
-                "XINYING": "23:04",
-                "HOHSIN_HSINCHU": "25:16"
+                "ZHONGZHENG_HOHSIN": "21:56",
+                "JIURU_HOHSIN": "22:04",
+                "NANZI": "22:14",
+                "XINYING": "23:05",
+                "HOHSIN_HSINCHU": "25:18"
               }
             },
             {
@@ -9914,7 +9818,7 @@
                 "JIURU_HOHSIN": "22:41",
                 "NANZI": "22:51",
                 "XINYING": "23:42",
-                "HOHSIN_HSINCHU": "25:54"
+                "HOHSIN_HSINCHU": "25:55"
               }
             }
           ]
@@ -10063,8 +9967,8 @@
                 "KAOHSIUNG_HOHSIN": "18:35",
                 "ZHONGZHENG_HOHSIN": "18:45",
                 "JIURU_HOHSIN": "18:58",
-                "XINYING": "20:01",
-                "HOHSIN_HSINCHU": "22:27"
+                "XINYING": "20:02",
+                "HOHSIN_HSINCHU": "22:28"
               }
             },
             {
@@ -10576,7 +10480,7 @@
                 "NTHU_GENERAL_BUILDING_II": "14:10",
                 "NTHU_LIFE_SCIENCES": "14:12",
                 "NTHU_TSMC_BUILDING": "14:12",
-                "HSINCHU_BUS_STATION": "14:18"
+                "HSINCHU_BUS_STATION": "14:19"
               }
             },
             {
@@ -12734,7 +12638,7 @@
                 "TAICHUNG_TRANSFER_CENTER": "09:15",
                 "CHAOMA": "09:37",
                 "NTHU_NORTH_GATE": "10:48",
-                "HSINCHU_BUS_STATION": "10:57"
+                "HSINCHU_BUS_STATION": "10:58"
               }
             },
             {
@@ -12755,8 +12659,8 @@
               "times": {
                 "TAICHUNG_TRANSFER_CENTER": "17:30",
                 "CHAOMA": "17:56",
-                "NTHU_NORTH_GATE": "19:09",
-                "HSINCHU_BUS_STATION": "19:20"
+                "NTHU_NORTH_GATE": "19:10",
+                "HSINCHU_BUS_STATION": "19:21"
               }
             },
             {
@@ -12796,7 +12700,7 @@
                 "TAICHUNG_TRANSFER_CENTER": "09:00",
                 "CHAOMA": "09:22",
                 "NTHU_NORTH_GATE": "10:33",
-                "HSINCHU_BUS_STATION": "10:42"
+                "HSINCHU_BUS_STATION": "10:43"
               }
             },
             {
@@ -12822,9 +12726,9 @@
               ],
               "times": {
                 "TAICHUNG_TRANSFER_CENTER": "18:35",
-                "CHAOMA": "18:58",
-                "NTHU_NORTH_GATE": "20:11",
-                "HSINCHU_BUS_STATION": "20:20"
+                "CHAOMA": "18:57",
+                "NTHU_NORTH_GATE": "20:10",
+                "HSINCHU_BUS_STATION": "20:19"
               }
             },
             {
@@ -12867,9 +12771,9 @@
               ],
               "times": {
                 "TAICHUNG_TRANSFER_CENTER": "18:05",
-                "CHAOMA": "18:28",
-                "NTHU_NORTH_GATE": "19:41",
-                "HSINCHU_BUS_STATION": "19:52"
+                "CHAOMA": "18:27",
+                "NTHU_NORTH_GATE": "19:40",
+                "HSINCHU_BUS_STATION": "19:51"
               }
             },
             {
@@ -12889,9 +12793,9 @@
               ],
               "times": {
                 "TAICHUNG_TRANSFER_CENTER": "18:15",
-                "CHAOMA": "18:38",
-                "NTHU_NORTH_GATE": "19:51",
-                "HSINCHU_BUS_STATION": "20:02"
+                "CHAOMA": "18:37",
+                "NTHU_NORTH_GATE": "19:50",
+                "HSINCHU_BUS_STATION": "20:01"
               }
             },
             {
@@ -13004,8 +12908,8 @@
               "times": {
                 "TAICHUNG_TRANSFER_CENTER": "16:55",
                 "CHAOMA": "17:17",
-                "NTHU_NORTH_GATE": "18:30",
-                "HSINCHU_BUS_STATION": "18:40"
+                "NTHU_NORTH_GATE": "18:31",
+                "HSINCHU_BUS_STATION": "18:41"
               }
             },
             {
@@ -13017,7 +12921,7 @@
                 "TAICHUNG_TRANSFER_CENTER": "08:35",
                 "CHAOMA": "08:57",
                 "NTHU_NORTH_GATE": "10:06",
-                "HSINCHU_BUS_STATION": "10:15"
+                "HSINCHU_BUS_STATION": "10:16"
               }
             },
             {
@@ -13087,9 +12991,9 @@
               ],
               "times": {
                 "TAICHUNG_TRANSFER_CENTER": "18:55",
-                "CHAOMA": "19:18",
-                "NTHU_NORTH_GATE": "20:28",
-                "HSINCHU_BUS_STATION": "20:37"
+                "CHAOMA": "19:17",
+                "NTHU_NORTH_GATE": "20:27",
+                "HSINCHU_BUS_STATION": "20:36"
               }
             },
             {
@@ -13120,9 +13024,9 @@
               ],
               "times": {
                 "TAICHUNG_TRANSFER_CENTER": "18:25",
-                "CHAOMA": "18:48",
-                "NTHU_NORTH_GATE": "20:01",
-                "HSINCHU_BUS_STATION": "20:10"
+                "CHAOMA": "18:47",
+                "NTHU_NORTH_GATE": "20:00",
+                "HSINCHU_BUS_STATION": "20:09"
               }
             },
             {
@@ -13201,8 +13105,8 @@
               "times": {
                 "TAICHUNG_TRANSFER_CENTER": "17:30",
                 "CHAOMA": "17:56",
-                "NTHU_NORTH_GATE": "19:09",
-                "HSINCHU_BUS_STATION": "19:20"
+                "NTHU_NORTH_GATE": "19:10",
+                "HSINCHU_BUS_STATION": "19:21"
               }
             },
             {
@@ -13368,7 +13272,7 @@
                 "TAICHUNG_TRANSFER_CENTER": "09:05",
                 "CHAOMA": "09:27",
                 "NTHU_NORTH_GATE": "10:38",
-                "HSINCHU_BUS_STATION": "10:47"
+                "HSINCHU_BUS_STATION": "10:48"
               }
             },
             {
@@ -13399,9 +13303,9 @@
               ],
               "times": {
                 "TAICHUNG_TRANSFER_CENTER": "18:30",
-                "CHAOMA": "18:53",
-                "NTHU_NORTH_GATE": "20:06",
-                "HSINCHU_BUS_STATION": "20:15"
+                "CHAOMA": "18:52",
+                "NTHU_NORTH_GATE": "20:05",
+                "HSINCHU_BUS_STATION": "20:14"
               }
             },
             {
@@ -13423,7 +13327,7 @@
                 "TAICHUNG_TRANSFER_CENTER": "09:15",
                 "CHAOMA": "09:37",
                 "NTHU_NORTH_GATE": "10:48",
-                "HSINCHU_BUS_STATION": "10:57"
+                "HSINCHU_BUS_STATION": "10:58"
               }
             },
             {
@@ -13444,8 +13348,8 @@
               "times": {
                 "TAICHUNG_TRANSFER_CENTER": "17:15",
                 "CHAOMA": "17:41",
-                "NTHU_NORTH_GATE": "18:54",
-                "HSINCHU_BUS_STATION": "19:05"
+                "NTHU_NORTH_GATE": "18:55",
+                "HSINCHU_BUS_STATION": "19:06"
               }
             },
             {
@@ -13454,9 +13358,9 @@
               ],
               "times": {
                 "TAICHUNG_TRANSFER_CENTER": "18:35",
-                "CHAOMA": "18:58",
-                "NTHU_NORTH_GATE": "20:11",
-                "HSINCHU_BUS_STATION": "20:20"
+                "CHAOMA": "18:57",
+                "NTHU_NORTH_GATE": "20:10",
+                "HSINCHU_BUS_STATION": "20:19"
               }
             }
           ]
@@ -13558,7 +13462,7 @@
                 "TAICHUNG_EDUCATION_UNIVERSITY": "19:08",
                 "TAICHUNG_PREFECTURAL_HALL": "19:11",
                 "TAICHUNG_STATION_MINZU": "19:13",
-                "TAICHUNG_TRANSFER_CENTER": "19:15"
+                "TAICHUNG_TRANSFER_CENTER": "19:16"
               }
             },
             {
@@ -13578,7 +13482,7 @@
                 "TAICHUNG_EDUCATION_UNIVERSITY": "19:44",
                 "TAICHUNG_PREFECTURAL_HALL": "19:47",
                 "TAICHUNG_STATION_MINZU": "19:49",
-                "TAICHUNG_TRANSFER_CENTER": "19:51"
+                "TAICHUNG_TRANSFER_CENTER": "19:52"
               }
             },
             {
@@ -13774,7 +13678,7 @@
                 "TAICHUNG_EDUCATION_UNIVERSITY": "19:34",
                 "TAICHUNG_PREFECTURAL_HALL": "19:37",
                 "TAICHUNG_STATION_MINZU": "19:39",
-                "TAICHUNG_TRANSFER_CENTER": "19:41"
+                "TAICHUNG_TRANSFER_CENTER": "19:42"
               }
             },
             {
@@ -13814,7 +13718,7 @@
                 "TAICHUNG_EDUCATION_UNIVERSITY": "19:13",
                 "TAICHUNG_PREFECTURAL_HALL": "19:16",
                 "TAICHUNG_STATION_MINZU": "19:18",
-                "TAICHUNG_TRANSFER_CENTER": "19:20"
+                "TAICHUNG_TRANSFER_CENTER": "19:21"
               }
             },
             {
@@ -13834,7 +13738,7 @@
                 "TAICHUNG_EDUCATION_UNIVERSITY": "19:39",
                 "TAICHUNG_PREFECTURAL_HALL": "19:42",
                 "TAICHUNG_STATION_MINZU": "19:44",
-                "TAICHUNG_TRANSFER_CENTER": "19:46"
+                "TAICHUNG_TRANSFER_CENTER": "19:47"
               }
             }
           ]
@@ -14085,7 +13989,7 @@
                 "TAICHUNG_EDUCATION_UNIVERSITY": "19:26",
                 "TAICHUNG_PREFECTURAL_HALL": "19:29",
                 "TAICHUNG_STATION_MINZU": "19:31",
-                "TAICHUNG_TRANSFER_CENTER": "19:33"
+                "TAICHUNG_TRANSFER_CENTER": "19:34"
               }
             },
             {
@@ -14125,7 +14029,7 @@
                 "TAICHUNG_EDUCATION_UNIVERSITY": "21:22",
                 "TAICHUNG_PREFECTURAL_HALL": "21:25",
                 "TAICHUNG_STATION_MINZU": "21:27",
-                "TAICHUNG_TRANSFER_CENTER": "21:29"
+                "TAICHUNG_TRANSFER_CENTER": "21:28"
               }
             },
             {
@@ -14299,7 +14203,7 @@
                 "TAICHUNG_EDUCATION_UNIVERSITY": "19:53",
                 "TAICHUNG_PREFECTURAL_HALL": "19:56",
                 "TAICHUNG_STATION_MINZU": "19:58",
-                "TAICHUNG_TRANSFER_CENTER": "20:00"
+                "TAICHUNG_TRANSFER_CENTER": "20:01"
               }
             },
             {
@@ -14417,7 +14321,7 @@
                 "TAICHUNG_EDUCATION_UNIVERSITY": "19:08",
                 "TAICHUNG_PREFECTURAL_HALL": "19:11",
                 "TAICHUNG_STATION_MINZU": "19:13",
-                "TAICHUNG_TRANSFER_CENTER": "19:15"
+                "TAICHUNG_TRANSFER_CENTER": "19:16"
               }
             },
             {
@@ -14440,7 +14344,7 @@
                 "TAICHUNG_EDUCATION_UNIVERSITY": "21:40",
                 "TAICHUNG_PREFECTURAL_HALL": "21:43",
                 "TAICHUNG_STATION_MINZU": "21:45",
-                "TAICHUNG_TRANSFER_CENTER": "21:47"
+                "TAICHUNG_TRANSFER_CENTER": "21:46"
               }
             },
             {
@@ -14580,7 +14484,7 @@
                 "TAICHUNG_EDUCATION_UNIVERSITY": "18:58",
                 "TAICHUNG_PREFECTURAL_HALL": "19:01",
                 "TAICHUNG_STATION_MINZU": "19:03",
-                "TAICHUNG_TRANSFER_CENTER": "19:05"
+                "TAICHUNG_TRANSFER_CENTER": "19:06"
               }
             },
             {
@@ -14640,7 +14544,7 @@
                 "TAICHUNG_EDUCATION_UNIVERSITY": "21:14",
                 "TAICHUNG_PREFECTURAL_HALL": "21:17",
                 "TAICHUNG_STATION_MINZU": "21:19",
-                "TAICHUNG_TRANSFER_CENTER": "21:21"
+                "TAICHUNG_TRANSFER_CENTER": "21:20"
               }
             },
             {
@@ -14660,7 +14564,7 @@
                 "TAICHUNG_EDUCATION_UNIVERSITY": "21:50",
                 "TAICHUNG_PREFECTURAL_HALL": "21:53",
                 "TAICHUNG_STATION_MINZU": "21:55",
-                "TAICHUNG_TRANSFER_CENTER": "21:57"
+                "TAICHUNG_TRANSFER_CENTER": "21:56"
               }
             },
             {
@@ -14800,7 +14704,7 @@
                 "TAICHUNG_EDUCATION_UNIVERSITY": "21:05",
                 "TAICHUNG_PREFECTURAL_HALL": "21:08",
                 "TAICHUNG_STATION_MINZU": "21:10",
-                "TAICHUNG_TRANSFER_CENTER": "21:12"
+                "TAICHUNG_TRANSFER_CENTER": "21:11"
               }
             },
             {
@@ -14820,7 +14724,7 @@
                 "TAICHUNG_EDUCATION_UNIVERSITY": "21:27",
                 "TAICHUNG_PREFECTURAL_HALL": "21:30",
                 "TAICHUNG_STATION_MINZU": "21:32",
-                "TAICHUNG_TRANSFER_CENTER": "21:34"
+                "TAICHUNG_TRANSFER_CENTER": "21:33"
               }
             },
             {
@@ -14840,7 +14744,7 @@
                 "TAICHUNG_EDUCATION_UNIVERSITY": "21:45",
                 "TAICHUNG_PREFECTURAL_HALL": "21:48",
                 "TAICHUNG_STATION_MINZU": "21:50",
-                "TAICHUNG_TRANSFER_CENTER": "21:52"
+                "TAICHUNG_TRANSFER_CENTER": "21:51"
               }
             },
             {
@@ -14955,7 +14859,7 @@
               ],
               "times": {
                 "NTHU_NORTH_GATE": "09:09",
-                "HSINCHU_TRA": "09:23"
+                "HSINCHU_TRA": "09:22"
               }
             },
             {
@@ -15192,7 +15096,7 @@
                 "FRI"
               ],
               "times": {
-                "NTHU_NORTH_GATE": "05:55",
+                "NTHU_NORTH_GATE": "05:54",
                 "HSINCHU_TRA": "06:08"
               }
             },
@@ -15284,7 +15188,7 @@
               ],
               "times": {
                 "NTHU_NORTH_GATE": "08:55",
-                "HSINCHU_TRA": "09:10"
+                "HSINCHU_TRA": "09:09"
               }
             },
             {
@@ -15297,7 +15201,7 @@
               ],
               "times": {
                 "NTHU_NORTH_GATE": "09:18",
-                "HSINCHU_TRA": "09:32"
+                "HSINCHU_TRA": "09:31"
               }
             },
             {
@@ -15310,7 +15214,7 @@
               ],
               "times": {
                 "NTHU_NORTH_GATE": "09:31",
-                "HSINCHU_TRA": "09:45"
+                "HSINCHU_TRA": "09:44"
               }
             },
             {
@@ -15623,7 +15527,7 @@
               ],
               "times": {
                 "NTHU_NORTH_GATE": "09:22",
-                "HSINCHU_TRA": "09:36"
+                "HSINCHU_TRA": "09:35"
               }
             },
             {
@@ -15633,7 +15537,7 @@
               ],
               "times": {
                 "NTHU_NORTH_GATE": "09:51",
-                "HSINCHU_TRA": "10:06"
+                "HSINCHU_TRA": "10:05"
               }
             },
             {
@@ -16736,7 +16640,7 @@
               ],
               "times": {
                 "NTHU_NORTH_GATE": "13:27",
-                "HSINCHU_TRA": "13:40"
+                "HSINCHU_TRA": "13:41"
               }
             },
             {
@@ -16750,8 +16654,8 @@
                 "SUN"
               ],
               "times": {
-                "NTHU_NORTH_GATE": "18:23",
-                "HSINCHU_TRA": "18:41"
+                "NTHU_NORTH_GATE": "18:24",
+                "HSINCHU_TRA": "18:42"
               }
             }
           ]
@@ -16857,7 +16761,7 @@
               "times": {
                 "HSINCHU_TRA_ZHONGZHENG": "05:51",
                 "NTHU_NORTH_GATE": "05:58",
-                "HSR_HSINCHU": "06:21"
+                "HSR_HSINCHU": "06:22"
               }
             },
             {
@@ -17150,8 +17054,8 @@
               ],
               "times": {
                 "HSINCHU_TRA_ZHONGZHENG": "19:53",
-                "NTHU_NORTH_GATE": "20:02",
-                "HSR_HSINCHU": "20:36"
+                "NTHU_NORTH_GATE": "20:03",
+                "HSR_HSINCHU": "20:37"
               }
             }
           ]
@@ -17288,7 +17192,7 @@
               "times": {
                 "HSR_HSINCHU": "12:29",
                 "NTHU_NORTH_GATE": "13:02",
-                "HSINCHU_TRA_ZHONGZHENG": "13:09"
+                "HSINCHU_TRA_ZHONGZHENG": "13:10"
               }
             },
             {
@@ -17302,7 +17206,7 @@
               "times": {
                 "HSR_HSINCHU": "12:49",
                 "NTHU_NORTH_GATE": "13:19",
-                "HSINCHU_TRA_ZHONGZHENG": "13:26"
+                "HSINCHU_TRA_ZHONGZHENG": "13:27"
               }
             },
             {
@@ -17316,7 +17220,7 @@
               "times": {
                 "HSR_HSINCHU": "13:09",
                 "NTHU_NORTH_GATE": "13:39",
-                "HSINCHU_TRA_ZHONGZHENG": "13:46"
+                "HSINCHU_TRA_ZHONGZHENG": "13:47"
               }
             },
             {
@@ -17484,61 +17388,6 @@
           ],
           "timeKind": "STOP_TIME",
           "trips": [
-            {
-              "days": [
-                "SAT",
-                "SUN"
-              ],
-              "times": {
-                "HSINCHU_TRA_ZHONGZHENG": "05:52",
-                "NTHU_NORTH_GATE": "05:58",
-                "HSR_HSINCHU": "06:19"
-              }
-            },
-            {
-              "days": [
-                "SAT",
-                "SUN"
-              ],
-              "times": {
-                "HSINCHU_TRA_ZHONGZHENG": "06:02",
-                "NTHU_NORTH_GATE": "06:09",
-                "HSR_HSINCHU": "06:30"
-              }
-            },
-            {
-              "days": [
-                "SAT",
-                "SUN"
-              ],
-              "times": {
-                "HSINCHU_TRA_ZHONGZHENG": "06:32",
-                "NTHU_NORTH_GATE": "06:39",
-                "HSR_HSINCHU": "07:00"
-              }
-            },
-            {
-              "days": [
-                "SAT",
-                "SUN"
-              ],
-              "times": {
-                "HSINCHU_TRA_ZHONGZHENG": "07:12",
-                "NTHU_NORTH_GATE": "07:19",
-                "HSR_HSINCHU": "07:40"
-              }
-            },
-            {
-              "days": [
-                "SAT",
-                "SUN"
-              ],
-              "times": {
-                "HSINCHU_TRA_ZHONGZHENG": "07:52",
-                "NTHU_NORTH_GATE": "07:59",
-                "HSR_HSINCHU": "08:20"
-              }
-            },
             {
               "days": [
                 "SAT",
@@ -17737,72 +17586,6 @@
           ],
           "timeKind": "STOP_TIME",
           "trips": [
-            {
-              "days": [
-                "SAT",
-                "SUN"
-              ],
-              "times": {
-                "HSR_HSINCHU": "07:00",
-                "NTHU_NORTH_GATE": "07:23",
-                "HSINCHU_TRA_ZHONGZHENG": "07:29"
-              }
-            },
-            {
-              "days": [
-                "SAT",
-                "SUN"
-              ],
-              "times": {
-                "HSR_HSINCHU": "07:40",
-                "NTHU_NORTH_GATE": "08:03",
-                "HSINCHU_TRA_ZHONGZHENG": "08:11"
-              }
-            },
-            {
-              "days": [
-                "SAT",
-                "SUN"
-              ],
-              "times": {
-                "HSR_HSINCHU": "08:20",
-                "NTHU_NORTH_GATE": "08:44",
-                "HSINCHU_TRA_ZHONGZHENG": "08:52"
-              }
-            },
-            {
-              "days": [
-                "SAT",
-                "SUN"
-              ],
-              "times": {
-                "HSR_HSINCHU": "09:10",
-                "NTHU_NORTH_GATE": "09:38",
-                "HSINCHU_TRA_ZHONGZHENG": "09:45"
-              }
-            },
-            {
-              "days": [
-                "SAT",
-                "SUN"
-              ],
-              "times": {
-                "HSR_HSINCHU": "09:50",
-                "NTHU_NORTH_GATE": "10:16",
-                "HSINCHU_TRA_ZHONGZHENG": "10:23"
-              }
-            },
-            {
-              "days": [
-                "SAT",
-                "SUN"
-              ],
-              "times": {
-                "HSR_HSINCHU": "10:50",
-                "NTHU_NORTH_GATE": "11:17",
-                "HSINCHU_TRA_ZHONGZHENG": "11:26"
-              }
-            },
             {
               "days": [
                 "SAT",
