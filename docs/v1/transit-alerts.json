@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T17:42:27+08:00",
-  "lastCheckedAt": "2026-12-06T05:55:12+08:00",
-  "validUntil": "2026-12-07T11:55:12+08:00",
+  "updatedAt": "2026-12-06T11:16:48+08:00",
+  "lastCheckedAt": "2026-12-06T11:16:48+08:00",
+  "validUntil": "2026-12-07T17:16:48+08:00",
   "sources": [
     {
       "id": "TDX_BUS_ALERT_INTERCITY",
       "url": "https://tdx.transportdata.tw/api/basic/v2/Bus/Alert/InterCity",
       "state": "OK",
-      "lastSuccessAt": "2026-12-06T05:55:12+08:00"
+      "lastSuccessAt": "2026-12-06T11:16:48+08:00"
     },
     {
       "id": "TDX_BUS_ALERT_HSINCHU",
       "url": "https://tdx.transportdata.tw/api/basic/v2/Bus/Alert/City/Hsinchu",
       "state": "OK",
-      "lastSuccessAt": "2026-12-06T05:55:12+08:00"
+      "lastSuccessAt": "2026-12-06T11:16:48+08:00"
     },
     {
       "id": "DGPA_CLOSURES",
       "url": "https://www.dgpa.gov.tw/typh/daily/nds.html",
       "state": "OK",
-      "lastSuccessAt": "2026-12-06T05:55:12+08:00"
+      "lastSuccessAt": "2026-12-06T11:16:48+08:00"
     }
   ],
   "alerts": [
@@ -107,64 +107,6 @@
           ]
         }
       }
-    },
-    {
-      "id": "TDX_BUS_ALERT_INTERCITY:37455",
-      "sourceId": "TDX_BUS_ALERT_INTERCITY",
-      "alertId": "37455",
-      "title": "【國光客運】因應「2026新竹市馬拉松路跑」活動，本公司【1804】、【1822】、【1865】、【1866】 (含支線)國道客運路線於活動期間進行改道動線及取消停靠站位",
-      "description": "因應「2026新竹市馬拉松路跑」活動，本公司【1804】、【1822】、【1865】、【1866】 (含支線)國道客運路線於活動期間取消「公園路」、「二分局」、「馬偕醫院」、「清華大學」、「陽明交大光復路」站點。\n\n※如需乘車旅客請至新竹轉運站搭乘。",
-      "department": "THB",
-      "status": 2,
-      "cause": 254,
-      "effect": 254,
-      "url": "https://www.kingbus.com.tw/page.html?seq=41440",
-      "publishTime": "2026-11-26T15:33:04+08:00",
-      "startTime": "2026-11-25T18:42:00+08:00",
-      "endTime": "2026-12-06T09:59:00+08:00",
-      "expiresAt": "2026-12-06T09:59:00+08:00",
-      "firstSeenAt": "2026-11-26T18:57:37+08:00",
-      "sourceUpdateTime": "2026-11-26T15:33:04+08:00",
-      "routes": {
-        "1822": {
-          "state": "SERVICE_ALERT",
-          "directions": [
-            0
-          ]
-        },
-        "1866": {
-          "state": "SERVICE_ALERT",
-          "directions": [
-            0
-          ]
-        }
-      }
-    },
-    {
-      "id": "TDX_BUS_ALERT_INTERCITY:37611",
-      "sourceId": "TDX_BUS_ALERT_INTERCITY",
-      "alertId": "37611",
-      "title": "【三重客運】9003線配合12/06新竹城市馬拉松活動調整行駛動線",
-      "description": "9003線配合2026新竹城市馬拉松調整行駛動線，8時前班次配合活動臨時更動，新竹轉運站—東南街一巷—公竹路—南大路—西大路—寶山路—新安路—國道，不停靠公園、二分局、馬偕醫院、清大、陽明交大等站，8時後恢復原路線行駛。\n影響時間：115年12月6日0時起至8時(視現場管制時間提前或延後)。\n造成不便之處，敬請見諒。\n三重汽車客運股份有限公司 敬啟",
-      "department": "THB",
-      "status": 2,
-      "cause": 254,
-      "effect": 254,
-      "url": "https://www.sanchung-bus.com.tw/newsfile/shownews.php?newsno=1879",
-      "publishTime": "2026-12-04T11:22:11+08:00",
-      "startTime": "2026-12-03T16:19:00+08:00",
-      "endTime": "2026-12-06T08:59:00+08:00",
-      "expiresAt": "2026-12-06T08:59:00+08:00",
-      "firstSeenAt": "2026-12-04T17:42:27+08:00",
-      "sourceUpdateTime": "2026-12-04T11:22:11+08:00",
-      "routes": {
-        "9003": {
-          "state": "SERVICE_ALERT",
-          "directions": [
-            0
-          ]
-        }
-      }
     }
   ],
   "closureHints": [],
@@ -183,34 +125,6 @@
         ]
       }
     ],
-    "1822": [
-      {
-        "state": "SERVICE_ALERT",
-        "startTime": "2026-11-25T18:42:00+08:00",
-        "endTime": "2026-12-06T09:59:00+08:00",
-        "expiresAt": "2026-12-06T09:59:00+08:00",
-        "alertIds": [
-          "TDX_BUS_ALERT_INTERCITY:37455"
-        ],
-        "directions": [
-          0
-        ]
-      }
-    ],
-    "1866": [
-      {
-        "state": "SERVICE_ALERT",
-        "startTime": "2026-11-25T18:42:00+08:00",
-        "endTime": "2026-12-06T09:59:00+08:00",
-        "expiresAt": "2026-12-06T09:59:00+08:00",
-        "alertIds": [
-          "TDX_BUS_ALERT_INTERCITY:37455"
-        ],
-        "directions": [
-          0
-        ]
-      }
-    ],
     "2": [
       {
         "state": "PARTIAL_SUSPENSION",
@@ -219,20 +133,6 @@
         "expiresAt": "2026-12-06T23:59:00+08:00",
         "alertIds": [
           "TDX_BUS_ALERT_HSINCHU:37580"
-        ],
-        "directions": [
-          0
-        ]
-      }
-    ],
-    "9003": [
-      {
-        "state": "SERVICE_ALERT",
-        "startTime": "2026-12-03T16:19:00+08:00",
-        "endTime": "2026-12-06T08:59:00+08:00",
-        "expiresAt": "2026-12-06T08:59:00+08:00",
-        "alertIds": [
-          "TDX_BUS_ALERT_INTERCITY:37611"
         ],
         "directions": [
           0
