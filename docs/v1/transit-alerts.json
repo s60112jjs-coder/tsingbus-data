@@ -1,91 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T21:34:45+08:00",
-  "lastCheckedAt": "2026-12-06T21:34:45+08:00",
-  "validUntil": "2026-12-08T03:34:45+08:00",
+  "updatedAt": "2026-12-07T05:54:21+08:00",
+  "lastCheckedAt": "2026-12-07T05:54:21+08:00",
+  "validUntil": "2026-12-08T11:54:21+08:00",
   "sources": [
     {
       "id": "TDX_BUS_ALERT_INTERCITY",
       "url": "https://tdx.transportdata.tw/api/basic/v2/Bus/Alert/InterCity",
       "state": "OK",
-      "lastSuccessAt": "2026-12-06T21:34:45+08:00"
+      "lastSuccessAt": "2026-12-07T05:54:21+08:00"
     },
     {
       "id": "TDX_BUS_ALERT_HSINCHU",
       "url": "https://tdx.transportdata.tw/api/basic/v2/Bus/Alert/City/Hsinchu",
       "state": "OK",
-      "lastSuccessAt": "2026-12-06T21:34:45+08:00"
+      "lastSuccessAt": "2026-12-07T05:54:21+08:00"
     },
     {
       "id": "DGPA_CLOSURES",
       "url": "https://www.dgpa.gov.tw/typh/daily/nds.html",
       "state": "OK",
-      "lastSuccessAt": "2026-12-06T21:34:45+08:00"
+      "lastSuccessAt": "2026-12-07T05:54:21+08:00"
     }
   ],
-  "alerts": [
-    {
-      "id": "TDX_BUS_ALERT_HSINCHU:37580",
-      "sourceId": "TDX_BUS_ALERT_HSINCHU",
-      "alertId": "37580",
-      "title": "配合115年12月6日新竹市城市馬拉松，新竹市區部分道路實施管制，本公司現行相關路線配合改道行駛詳如說明。",
-      "description": "一、依據　新竹市政府通知辦理。\n二、配合實施階段交通管制時間，本公司相關班、公車調整行駛路線如下(如有變更，依實際狀況改道)：\n(1)藍1區、2路：8時前班次停駛，藍1區8時35分班次、2路8時05分班次恢復行駛。\n(2)藍線、藍15區：9時10分前班次停駛，火車站發9時55分班次恢復行駛，南寮發9時20分班次恢復行駛。\n(3)10、11、11甲、16、20、23、27等7路線，8時前(含)班次停駛。\n(4)世博3號：8時10分前班次停駛，8時20分班次恢復行駛。\n(5)世博5號：8時20分前班次停駛，8時30分班次恢復行駛。\n(6)9003、9010國道路線8時前班次配合活動臨時更動，新竹轉運站—東南街一巷—公竹路—南大路—西大路—寶山路—新安路—國道，不停靠公園、二分局、馬偕醫院、清大、陽明交大等站，8時後恢復原路線行駛。",
-      "department": "新竹市政府交通處",
-      "status": 2,
-      "cause": 254,
-      "effect": 4,
-      "url": "https://tdx.transportdata.tw/api/basic/v2/Bus/Alert/City/Hsinchu",
-      "publishTime": "2026-12-03T10:51:38+08:00",
-      "startTime": "2026-12-03T00:00:00+08:00",
-      "endTime": "2026-12-06T23:59:00+08:00",
-      "expiresAt": "2026-12-06T23:59:00+08:00",
-      "firstSeenAt": "2026-12-04T02:14:40+08:00",
-      "sourceUpdateTime": "2026-12-03T10:51:38+08:00",
-      "routes": {
-        "2": {
-          "state": "PARTIAL_SUSPENSION",
-          "directions": [
-            0
-          ]
-        },
-        "BLUE1_LOCAL": {
-          "state": "PARTIAL_SUSPENSION",
-          "directions": [
-            0
-          ]
-        }
-      }
-    }
-  ],
+  "alerts": [],
   "closureHints": [],
-  "routes": {
-    "2": [
-      {
-        "state": "PARTIAL_SUSPENSION",
-        "startTime": "2026-12-03T00:00:00+08:00",
-        "endTime": "2026-12-06T23:59:00+08:00",
-        "expiresAt": "2026-12-06T23:59:00+08:00",
-        "alertIds": [
-          "TDX_BUS_ALERT_HSINCHU:37580"
-        ],
-        "directions": [
-          0
-        ]
-      }
-    ],
-    "BLUE1_LOCAL": [
-      {
-        "state": "PARTIAL_SUSPENSION",
-        "startTime": "2026-12-03T00:00:00+08:00",
-        "endTime": "2026-12-06T23:59:00+08:00",
-        "expiresAt": "2026-12-06T23:59:00+08:00",
-        "alertIds": [
-          "TDX_BUS_ALERT_HSINCHU:37580"
-        ],
-        "directions": [
-          0
-        ]
-      }
-    ]
-  }
+  "routes": {}
 }
