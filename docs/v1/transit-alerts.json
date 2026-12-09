@@ -1,29 +1,109 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T05:54:21+08:00",
-  "lastCheckedAt": "2026-12-09T02:35:04+08:00",
-  "validUntil": "2026-12-10T08:35:04+08:00",
+  "updatedAt": "2026-12-10T05:08:54+08:00",
+  "lastCheckedAt": "2026-12-10T05:08:54+08:00",
+  "validUntil": "2026-12-11T11:08:54+08:00",
   "sources": [
     {
       "id": "TDX_BUS_ALERT_INTERCITY",
       "url": "https://tdx.transportdata.tw/api/basic/v2/Bus/Alert/InterCity",
       "state": "OK",
-      "lastSuccessAt": "2026-12-09T02:35:04+08:00"
+      "lastSuccessAt": "2026-12-10T05:08:54+08:00"
     },
     {
       "id": "TDX_BUS_ALERT_HSINCHU",
       "url": "https://tdx.transportdata.tw/api/basic/v2/Bus/Alert/City/Hsinchu",
       "state": "OK",
-      "lastSuccessAt": "2026-12-09T02:35:04+08:00"
+      "lastSuccessAt": "2026-12-10T05:08:54+08:00"
     },
     {
       "id": "DGPA_CLOSURES",
       "url": "https://www.dgpa.gov.tw/typh/daily/nds.html",
       "state": "OK",
-      "lastSuccessAt": "2026-12-09T02:35:04+08:00"
+      "lastSuccessAt": "2026-12-10T05:08:54+08:00"
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "id": "TDX_BUS_ALERT_INTERCITY:37728",
+      "sourceId": "TDX_BUS_ALERT_INTERCITY",
+      "alertId": "37728",
+      "title": "【亞聯客運】1728路線115年12月19日(日) 配合「2026臺北馬拉松」改道",
+      "description": "為配合115年12月19日(日)「2026臺北馬拉松」活動，台北市仁愛路實施交通管制，\n上下站點有異動，不便之處敬請見諒。\n【台北往新竹】方向～\n影響時段－06：00、07:00(2班次)\n影響站點－不停靠【仁愛敦化路口站】、【仁愛復興路口站(福華飯店)】、【信義新生路口站】等三處站點，改由【金華新生路口站】臨時起站上車，之後恢復正常。\n【新竹往台北】方向～\n影響時段－06：00 (1班次)\n影響站點－不停靠【信義新生路口站】、【幸安國小】、【仁愛建國路口一站】、【仁愛建國路口二站】、【仁愛大安路口站】、【仁愛敦化路口站】等六處站點，改由【金華新生路口站】臨時終點站下車，之後恢復正常。",
+      "department": "THB",
+      "status": 2,
+      "cause": 254,
+      "effect": 254,
+      "url": "https://tdx.transportdata.tw/api/basic/v2/Bus/Alert/InterCity",
+      "publishTime": "2026-12-09T14:25:15+08:00",
+      "startTime": "2026-12-09T14:17:00+08:00",
+      "endTime": "2026-12-19T23:59:00+08:00",
+      "expiresAt": "2026-12-19T23:59:00+08:00",
+      "firstSeenAt": "2026-12-10T05:08:54+08:00",
+      "sourceUpdateTime": "2026-12-09T14:25:15+08:00",
+      "routes": {
+        "1728": {
+          "state": "SERVICE_ALERT",
+          "directions": [
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "TDX_BUS_ALERT_INTERCITY:37729",
+      "sourceId": "TDX_BUS_ALERT_INTERCITY",
+      "alertId": "37729",
+      "title": "【亞聯客運】1728路線115年12月20日(日) 配合「2026臺北馬拉松」改道",
+      "description": "為配合115年12月20日(日)「2026臺北馬拉松」活動，台北市仁愛路實施交通管制，\n上下站點有異動，不便之處敬請見諒。\n【台北往新竹】方向～\n影響時段－06：00、07:30(2班次)\n影響站點－不停靠【仁愛敦化路口站】、【仁愛復興路口站(福華飯店)】、【信義新生路口站】等三處站點，改由【金華新生路口站】臨時起站上車，之後恢復正常。\n【新竹往台北】方向～\n影響時段－06：00 (1班次)\n影響站點－不停靠【信義新生路口站】、【幸安國小】、【仁愛建國路口一站】、【仁愛建國路口二站】、【仁愛大安路口站】、【仁愛敦化路口站】等六處站點，改由【金華新生路口站】臨時終點站下車，之後恢復正常。",
+      "department": "THB",
+      "status": 2,
+      "cause": 254,
+      "effect": 254,
+      "url": "https://tdx.transportdata.tw/api/basic/v2/Bus/Alert/InterCity",
+      "publishTime": "2026-12-09T14:34:24+08:00",
+      "startTime": "2026-12-09T14:30:00+08:00",
+      "endTime": "2026-12-20T07:30:00+08:00",
+      "expiresAt": "2026-12-20T07:30:00+08:00",
+      "firstSeenAt": "2026-12-10T05:08:54+08:00",
+      "sourceUpdateTime": "2026-12-09T14:34:24+08:00",
+      "routes": {
+        "1728": {
+          "state": "SERVICE_ALERT",
+          "directions": [
+            0
+          ]
+        }
+      }
+    }
+  ],
   "closureHints": [],
-  "routes": {}
+  "routes": {
+    "1728": [
+      {
+        "state": "SERVICE_ALERT",
+        "startTime": "2026-12-09T14:17:00+08:00",
+        "endTime": "2026-12-19T23:59:00+08:00",
+        "expiresAt": "2026-12-19T23:59:00+08:00",
+        "alertIds": [
+          "TDX_BUS_ALERT_INTERCITY:37728"
+        ],
+        "directions": [
+          0
+        ]
+      },
+      {
+        "state": "SERVICE_ALERT",
+        "startTime": "2026-12-09T14:30:00+08:00",
+        "endTime": "2026-12-20T07:30:00+08:00",
+        "expiresAt": "2026-12-20T07:30:00+08:00",
+        "alertIds": [
+          "TDX_BUS_ALERT_INTERCITY:37729"
+        ],
+        "directions": [
+          0
+        ]
+      }
+    ]
+  }
 }
