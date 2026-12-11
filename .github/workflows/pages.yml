@@ -19,7 +19,8 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    # 15 分鐘：部署重試與「改看網站是否已更新」的等待需要時間（原本 10）
+    timeout-minutes: 15
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -29,12 +30,33 @@ jobs:
         with:
           ref: main
       - uses: actions/configure-pages@v5
+        id: pages
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs
+      # 推上 main 時 GitHub 也會跑自己的分支發布（pages build and deployment），
+      # 兩者幾秒內同時開始時，deploy-pages 偶爾會說找不到 github-pages 檔案（上面明明上傳成功）。
+      # 所以部署失敗不算定案：先重試一次，再以公開網站實際內容判斷。
       - uses: actions/deploy-pages@v4
         id: deployment
+        continue-on-error: true
+      - name: 部署失敗時等 30 秒再試一次
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+      - uses: actions/deploy-pages@v4
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
+        continue-on-error: true
       - name: 檢查網站與這次發布資料一致
         env:
-          PAGES_URL: ${{ steps.deployment.outputs.page_url }}
-        run: python scripts/verify_pages.py
+          PAGES_URL: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url || steps.pages.outputs.base_url }}
+          DEPLOYED: ${{ steps.deployment.outcome == 'success' || steps.deployment_retry.outcome == 'success' }}
+        run: |
+          if [ "$DEPLOYED" = "true" ]; then
+            python scripts/verify_pages.py
+          else
+            # 兩次部署都失敗：分支發布可能已經把同一版資料放上網站。
+            # 只有網站上每個登記檔案都和 main 逐位元組相同才算成功（最多等約 7 分鐘：先等 60 秒，再每 15 秒檢查、共 24 次）。
+            echo "::warning::deploy-pages failed twice; checking whether the site is already current"
+            python scripts/verify_pages.py --initial-delay 60 --attempts 24
+          fi
