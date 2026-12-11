@@ -1,23 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T14:04:59+08:00",
-  "feed": {
-    "state": "STALE_DATA",
-    "reason": "FEED_STALE",
-    "since": "2026-12-09T14:04:59+08:00",
-    "lastSuccessAt": "2026-12-07T23:16:21+00:00",
-    "dataAsOf": "2026-12-09T05:30:00+08:00",
-    "noteZh": "校外公車資料已超過一天無法與官方同步，班表可能與實際營運不符。",
-    "noteEn": "Off-campus bus data has not synced with official sources for over a day and may be outdated."
-  },
+  "updatedAt": "2026-12-12T06:56:53+08:00",
+  "feed": null,
   "routes": {
     "9003": {
       "state": "STALE_DATA",
-      "reason": "SUDDEN_TRIP_DROP",
-      "since": "2026-12-01T06:48:52+08:00",
+      "reason": "SOURCE_MISSING",
+      "since": "2026-12-12T06:56:53+08:00",
       "dataAsOf": "2026-11-30T10:50:51+08:00",
-      "noteZh": "官方班次數突然大幅減少，正在人工確認；顯示的是最後一次驗證成功的班表。",
-      "noteEn": "Official trip count dropped sharply and is under review; showing the last verified timetable."
+      "noteZh": "官方資料中這條路線的支線或業者有變動，正在人工確認；顯示的是最後一次驗證成功的班表，請以業者公告為準。",
+      "noteEn": "An official branch or operator of this route changed and is under review; showing the last verified timetable. Check the operator.",
+      "diagnosis": {
+        "missingEndpoint": "SCHEDULE",
+        "diagnosis": "PARTIAL_RESPONSE",
+        "structureChanged": true
+      }
     }
   }
 }
