@@ -168,6 +168,13 @@ class Missing9003CampusTime(InvalidData):
     """A 9003 timetable cannot safely be converted to campus stop times."""
 
 
+class RouteStructureChanged(InvalidData):
+    """#單一路線結構變動 //某條路線的支線或業者從官方資料消失；只擋這條路線，不擋整份資料。"""
+    def __init__(self, message, route_id):
+        super().__init__(message)
+        self.route_id = route_id
+
+
 class TransientSourceError(InvalidData):
     """TDX network/HTTP/auth trouble: retry the whole round later, never relax checks."""
 
@@ -358,11 +365,11 @@ def build_base(raw, calendar, today, origin_frequency_ready=False, skip_2011=Fal
                     directions.append({'id': prefix + '_FREQUENCY', 'stops': ids, 'timeKind': 'FREQUENCY',
                                        'originZh': origin_name, 'originEn': origin_en, 'frequencies': sorted_unique(values)})
         if seen_subs != set(allowed_subs):
-            raise InvalidData(f'Missing required branch: {route_id}')
+            raise RouteStructureChanged(f'Missing required branch: {route_id}', route_id)
         expected_services = {(s['SubRouteUID'], str(o)) for s in route.get('SubRoutes', [])
                              if s['SubRouteUID'] in allowed_subs for o in s.get('OperatorIDs', [])}
         if not expected_services or seen_services != expected_services:
-            raise InvalidData(f'Missing operator service: {route_id}')
+            raise RouteStructureChanged(f'Missing operator service: {route_id}', route_id)
         operators = route.get('Operators', [])
         if not operators:
             raise InvalidData(f'Missing operator: {route_id}')
@@ -930,16 +937,26 @@ def build_resilient(raw, calendar, today, previous, origin_frequency_ready=False
         if lost:
             raise SourceIncomplete(f'Missing required route {", ".join(lost)} with no verified copy to keep')
     held = {rid: 'SOURCE_MISSING' for rid in absent}
-    review = set()
-    try:
-        candidate = build(raw, calendar, today, origin_frequency_ready, skip_2011, frozenset(absent), review)
-    except Missing9003CampusTime as error:
-        if not prev_routes.get('9003', {}).get('directions'):
-            raise
-        held['9003'] = 'CAMPUS_TIME_MISSING'
-        print(f'Route 9003 cannot use official schedule: {error}')
-        # The fallback still requires validation of all routes other than 9003.
-        candidate = build(raw, calendar, today, origin_frequency_ready, skip_2011, frozenset(held), review)
+    # #逐條路線擋下 //一條路線出問題就沿用它上次驗證過的版本，其餘路線照常驗證、照常更新。
+    while True:
+        review = set()
+        try:
+            candidate = build(raw, calendar, today, origin_frequency_ready, skip_2011, frozenset(held), review)
+            break
+        except Missing9003CampusTime as error:
+            if '9003' in held or not prev_routes.get('9003', {}).get('directions'):
+                raise
+            held['9003'] = 'CAMPUS_TIME_MISSING'
+            print(f'Route 9003 cannot use official schedule: {error}')
+        except RouteStructureChanged as error:
+            # #沒有舊版可沿用就照舊整份擋下 //新路線或第一次同步不能靠舊資料頂替
+            if error.route_id in held or not prev_routes.get(error.route_id, {}).get('directions'):
+                raise
+            held[error.route_id] = 'ROUTE_STRUCTURE_CHANGED'
+            print(f'Route {error.route_id} structure changed in official data: {error}')
+        # #一次最多沿用幾條 //MAX_CARRIED_ROUTES 控制；太多路線同時出事仍視為官方資料整體異常
+        if len(held) > MAX_CARRIED_ROUTES:
+            raise SourceIncomplete(f'Too many routes held at once: {", ".join(sorted(held))}')
     if review - prev_routes.keys():
         raise InvalidData('Unreviewed Taichung destination without verified baseline: '
                           + ', '.join(sorted(review - prev_routes.keys())))
@@ -991,6 +1008,9 @@ STATUS_NOTES = {
                          'Official data suddenly has no trips on some weekdays and is under review; showing the last verified timetable.'),
     'UNREVIEWED_STOP': ('官方站點有變動，尚待核對；舊班表及上車地點可能不適用，請先查業者公告。',
                         'An official stop change is under review. The previous timetable and boarding location may no longer apply; check the operator.'),
+    # #路線結構變動提示文字 //App 狀態列顯示的中英文說明
+    'ROUTE_STRUCTURE_CHANGED': ('官方資料中這條路線的支線或業者有變動，正在人工確認；顯示的是最後一次驗證成功的班表，請以業者公告為準。',
+                                'An official branch or operator of this route changed and is under review; showing the last verified timetable. Check the operator.'),
     'CAMPUS_TIME_MISSING': ('官方 9003 班表缺少清大站時間；目前顯示上次驗證的班表，班次及上車地點請以業者公告為準。',
                             'Official 9003 data is missing campus times. This is the last verified timetable; check the operator for departures and boarding locations.'),
     'FEED_STALE': ('校外公車資料已超過一天無法與官方同步，班表可能與實際營運不符。',
@@ -1021,13 +1041,16 @@ def next_status(previous, held, diagnosis, stamp, data_as_of):
         old = previous['routes'].get(rid) or {}
         unreviewed_stop = reason == 'UNREVIEWED_STOP'
         campus_time_missing = reason == 'CAMPUS_TIME_MISSING'
+        structure_changed = reason == 'ROUTE_STRUCTURE_CHANGED'
         # Keep the v1 reason enum compatible with deployed readers. The note explains
         # that this route's verified data is missing, not that the route disappeared.
-        public_reason = 'SOURCE_MISSING' if unreviewed_stop or campus_time_missing else reason
+        public_reason = ('SOURCE_MISSING' if unreviewed_stop or campus_time_missing or structure_changed
+                         else reason)
         old_diagnosis = old.get('diagnosis') or {}
         same = (old.get('reason') == public_reason and
                 bool(old_diagnosis.get('unreviewedStop')) == unreviewed_stop and
-                bool(old_diagnosis.get('campusTimeMissing')) == campus_time_missing)
+                bool(old_diagnosis.get('campusTimeMissing')) == campus_time_missing and
+                bool(old_diagnosis.get('structureChanged')) == structure_changed)
         # A changed diagnosis is still the same uninterrupted 9003 outage.
         since = old.get('since') if same or campus_time_missing else None
         zh_note, en_note = STATUS_NOTES[reason]
@@ -1041,6 +1064,10 @@ def next_status(previous, held, diagnosis, stamp, data_as_of):
         elif campus_time_missing:
             entry['diagnosis'] = {'missingEndpoint': 'SCHEDULE', 'diagnosis': 'PARTIAL_RESPONSE',
                                   'campusTimeMissing': True}
+        elif structure_changed:
+            # #結構變動診斷 //讓提醒 issue 立刻開出來，並寫明要人工核對支線與業者
+            entry['diagnosis'] = {'missingEndpoint': 'SCHEDULE', 'diagnosis': 'PARTIAL_RESPONSE',
+                                  'structureChanged': True}
         elif rid in diagnosis:
             entry['diagnosis'] = diagnosis[rid]
         elif same and 'diagnosis' in old:

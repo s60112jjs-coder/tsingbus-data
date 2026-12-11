@@ -185,11 +185,14 @@ def maintain_status(episodes, status, alerts_doc, now, last_success=None):
         keep.append(key)
         diag = entry.get('diagnosis') or {}
         unreviewed_stop = diag.get('unreviewedStop') is True
+        structure_changed = diag.get('structureChanged') is True
+        # #立刻提醒 //結構變動也要馬上開 issue，不等 ROUTE_STALE_NOTIFY_HOURS
         urgent = (entry.get('reason') in ('SUDDEN_TRIP_DROP', 'SERVICE_DAY_LOST')
-                  or diag.get('diagnosis') == 'ROUTE_UID_CHANGED' or unreviewed_stop)
+                  or diag.get('diagnosis') == 'ROUTE_UID_CHANGED' or unreviewed_stop or structure_changed)
         overdue = now - parse_time(entry['since']) >= dt.timedelta(hours=ROUTE_STALE_NOTIFY_HOURS)
         if urgent or overdue:
-            reason = 'UNREVIEWED_STOP' if unreviewed_stop else entry['reason']
+            reason = ('UNREVIEWED_STOP' if unreviewed_stop else 'ROUTE_STRUCTURE_CHANGED' if structure_changed
+                      else entry['reason'])
             partial_help = ('站點變動仍未核實。請核對 TDX 站名、站序及業者公告；切勿自動新增或套用映射。\n'
                             if unreviewed_stop else
                             '- `PARTIAL_RESPONSE`：路線還在但站序或時刻缺漏，通常是 TDX 暫時問題。\n')
@@ -201,7 +204,8 @@ def maintain_status(episodes, status, alerts_doc, now, last_success=None):
                           '- `ROUTE_NOT_LISTED`：TDX 完全查不到這條路線，請到業者／公路局網站確認是否停駛或改號。\n'
                           f'{partial_help}'
                           '- `SERVICE_DAY_LOST`：某些星期突然一班都沒有；確認官方真的停開那幾天後，同樣用 accept_trip_drop 放行。\n'
-                          '- `SUDDEN_TRIP_DROP`：班次突然少一半以上；確認是官方真的減班後，手動執行同步並在 accept_trip_drop 填入路線。\n\n'
+                          '- `SUDDEN_TRIP_DROP`：班次突然少一半以上；確認是官方真的減班後，手動執行同步並在 accept_trip_drop 填入路線。\n'
+                          '- `ROUTE_STRUCTURE_CHANGED`：某條支線或某家業者從官方班表消失（例如聯營業者退出）；請到業者／公路局公告確認後，更新 `scripts/sync_transit.py` 的路線白名單。其他路線不受影響、照常更新。\n\n'
                           '路線恢復正常同步後，本提醒會自動關閉。')
     episodes.close_unless('tsingbus-transit-route-stale:', keep)
 

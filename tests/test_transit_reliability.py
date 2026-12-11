@@ -151,8 +151,11 @@ class ReliabilityTests(unittest.TestCase):
         with self.assertRaises(m.Missing9003CampusTime):
             m.build_resilient(raw, CALENDAR, '2026-10-25', None, True)
         raw['THB9003']['schedules'].pop()
+        # A lost 9003 branch is now held on its own, but never without a verified baseline.
         with self.assertRaisesRegex(m.InvalidData, 'Missing required branch: 9003'):
-            m.build_resilient(raw, CALENDAR, '2026-10-25', full(), True)
+            m.build_resilient(raw, CALENDAR, '2026-10-25', None, True)
+        _, held = m.build_resilient(raw, CALENDAR, '2026-10-25', full(), True)
+        self.assertEqual(held, {'9003': 'ROUTE_STRUCTURE_CHANGED'})
         raw = missing_campus_time(central_fixture())
         missing_campus_time(raw, 'THB1728')
         with self.assertRaisesRegex(m.InvalidData, 'Trip missing campus time.*THB172801'):
@@ -288,13 +291,50 @@ class ReliabilityTests(unittest.TestCase):
             m.build_resilient(raw, CALENDAR, '2026-10-25', full(), True)
 
     def test_incomplete_stops_or_trips_still_reject_whole_feed(self):
+        # A whole missing branch or operator is held per route (see the structure-change tests below).
         for mutate in (lambda d: d['THB1728']['stops'][0]['Stops'].pop(),
-                       lambda d: d['THB9003']['schedules'].pop(),
                        lambda d: d['THB1822']['schedules'][0]['Timetables'][0]['StopTimes'][1].update(StopUID='WRONG')):
             raw = central_fixture()
             mutate(raw)
             with self.assertRaises(m.InvalidData):
                 m.build_resilient(raw, CALENDAR, '2026-10-25', full(), True)
+
+    def test_lost_branch_or_operator_holds_only_that_route(self):
+        previous = full()
+        prev_routes = {r['id']: r for r in previous['routes']}
+        for mutate in (lambda d: d['THB9003']['schedules'].pop(),
+                       lambda d: d['THB9003']['route']['SubRoutes'][0]['OperatorIDs'].append('999')):
+            raw = central_fixture()
+            mutate(raw)
+            candidate, held = m.build_resilient(raw, CALENDAR, '2026-10-25', previous, True)
+            self.assertEqual(held, {'9003': 'ROUTE_STRUCTURE_CHANGED'})
+            routes = {r['id']: r for r in candidate['routes']}
+            self.assertEqual(routes['9003'], prev_routes['9003'])
+            self.assertEqual(set(routes), set(prev_routes))
+
+    def test_structure_change_without_baseline_or_on_too_many_routes_still_fails(self):
+        previous = full()
+        previous['routes'] = [r for r in previous['routes'] if r['id'] != '9003']
+        raw = central_fixture()
+        raw['THB9003']['schedules'].pop()
+        with self.assertRaisesRegex(m.InvalidData, 'Missing required branch: 9003'):
+            m.build_resilient(raw, CALENDAR, '2026-10-25', previous, True)
+        raw = central_fixture()
+        for uid in ('THB9003', 'THB1822', 'THB1728', 'THB5608'):
+            raw[uid]['schedules'].pop()
+        with self.assertRaises(m.SourceIncomplete):
+            m.build_resilient(raw, CALENDAR, '2026-10-25', full(), True)
+
+    def test_structure_change_status_keeps_public_reason_compatible(self):
+        empty = m.empty_status()
+        status = m.next_status(empty, {'9003': 'ROUTE_STRUCTURE_CHANGED'}, {}, '2026-12-11T05:30:00+08:00',
+                               '2026-12-07T07:16:21+08:00')
+        entry = status['routes']['9003']
+        self.assertEqual(entry['reason'], 'SOURCE_MISSING')
+        self.assertTrue(entry['diagnosis']['structureChanged'])
+        again = m.next_status(status, {'9003': 'ROUTE_STRUCTURE_CHANGED'}, {}, '2026-12-12T05:30:00+08:00',
+                              '2026-12-07T07:16:21+08:00')
+        self.assertEqual(again['routes']['9003']['since'], '2026-12-11T05:30:00+08:00')
 
     def test_sudden_trip_drop_is_held_unless_a_human_accepts_it(self):
         previous = full()
