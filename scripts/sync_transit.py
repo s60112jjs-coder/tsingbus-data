@@ -30,6 +30,9 @@ ROUTES = {
     '9003': ('THB9003', 'InterCity', '9003', ('THB900301', 'THB900302')),
     '1728': ('THB1728', 'InterCity', '1728', ('THB172801', 'THB172802')),
 }
+# #已退出的業者 //官方資料仍列著、但已不再營運的業者；同步時忽略它們，不當成缺漏，也不發布它們的班次。
+# 9003：三重客運(41)、新竹客運(13) 自 2026-12-01 退出，由豪泰客運(47)接駛（公路局公告）。
+RETIRED_OPERATORS = {'9003': {'13', '41'}}
 # Reviewed Ho-Hsin branches whose official stop sequence includes Hsinchu.
 # Optional branches may have no Schedule; F/B pairs are the required core service.
 SOUTH_ROUTES = {
@@ -292,11 +295,14 @@ def build_base(raw, calendar, today, origin_frequency_ready=False, skip_2011=Fal
         seen_subs = set()
         seen_services = set()
         missing_9003_campus_time = None
+        retired = RETIRED_OPERATORS.get(route_id, set())  # #這條路線已退出的業者代碼
         for schedule in sorted(bundle['schedules'], key=lambda x: (x['SubRouteUID'], str(x.get('OperatorID', '')))):
             sub = schedule['SubRouteUID']
             if sub not in allowed_subs:
                 continue
             op = str(schedule.get('OperatorID', ''))
+            if op in retired:
+                continue  # #跳過退出業者的殘留班表 //避免把舊業者班次當成現行班表發布
             row = stop_rows.get((sub, schedule['Direction'], op))
             if row is None:
                 matches = [v for (s, d, _), v in stop_rows.items() if s == sub and d == schedule['Direction']]
@@ -367,10 +373,12 @@ def build_base(raw, calendar, today, origin_frequency_ready=False, skip_2011=Fal
         if seen_subs != set(allowed_subs):
             raise RouteStructureChanged(f'Missing required branch: {route_id}', route_id)
         expected_services = {(s['SubRouteUID'], str(o)) for s in route.get('SubRoutes', [])
-                             if s['SubRouteUID'] in allowed_subs for o in s.get('OperatorIDs', [])}
+                             if s['SubRouteUID'] in allowed_subs for o in s.get('OperatorIDs', [])
+                             if str(o) not in retired}  # #退出業者不列入必備清單
         if not expected_services or seen_services != expected_services:
             raise RouteStructureChanged(f'Missing operator service: {route_id}', route_id)
-        operators = route.get('Operators', [])
+        # #業者名稱只顯示仍在營運的業者 //App 上的「營運業者」欄位
+        operators = [o for o in route.get('Operators', []) if str(o.get('OperatorID', '')) not in retired]
         if not operators:
             raise InvalidData(f'Missing operator: {route_id}')
         if missing_9003_campus_time:

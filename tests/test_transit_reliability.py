@@ -336,6 +336,30 @@ class ReliabilityTests(unittest.TestCase):
                               '2026-12-07T07:16:21+08:00')
         self.assertEqual(again['routes']['9003']['since'], '2026-12-11T05:30:00+08:00')
 
+    def test_9003_retired_operators_are_ignored_but_leftover_schedules_are_not_published(self):
+        def handover(raw, leftover_return=False):
+            bundle = raw['THB9003']
+            for row in bundle['stops']:
+                row['Operators'] = [{'OperatorID': '47'}]
+                row.pop('OperatorID', None)
+            for schedule in bundle['schedules']:
+                schedule['OperatorID'] = '47'
+            for sub in bundle['route']['SubRoutes']:
+                sub['OperatorIDs'] = ['13', '41', '47']
+            bundle['route']['Operators'] = [{'OperatorID': '13', 'OperatorName': {'Zh_tw': '新竹客運'}},
+                                            {'OperatorID': '47', 'OperatorName': {'Zh_tw': '豪泰客運'}}]
+            if leftover_return:
+                bundle['schedules'][-1]['OperatorID'] = '13'
+            return raw
+        previous = full()
+        candidate, held = m.build_resilient(handover(central_fixture()), CALENDAR, '2026-12-12', previous, True)
+        route = {r['id']: r for r in candidate['routes']}['9003']
+        self.assertNotIn('9003', held)
+        self.assertEqual(route['operatorZh'], '豪泰客運')
+        _, held = m.build_resilient(handover(central_fixture(), leftover_return=True), CALENDAR, '2026-12-12',
+                                    previous, True)
+        self.assertEqual(held, {'9003': 'ROUTE_STRUCTURE_CHANGED'})
+
     def test_sudden_trip_drop_is_held_unless_a_human_accepts_it(self):
         previous = full()
         for route in previous['routes']:
