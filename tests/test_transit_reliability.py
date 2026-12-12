@@ -367,6 +367,49 @@ class ReliabilityTests(unittest.TestCase):
         returned = [d for d in route['directions'] if d['id'].startswith('9003_1_')]
         self.assertTrue(returned and all(d['id'].startswith('9003_1_47_') for d in returned))
 
+    def test_9003_missing_return_branch_uses_reviewed_origin_times_until_tdx_or_expiry(self):
+        def tdx_without_return():
+            raw = central_fixture()
+            bundle = raw['THB9003']
+            bundle['schedules'] = [x for x in bundle['schedules'] if x['SubRouteUID'] != 'THB900302']
+            for row in bundle['stops']:
+                row['Operators'] = [{'OperatorID': '47'}]
+                row.pop('OperatorID', None)
+            for schedule in bundle['schedules']:
+                schedule['OperatorID'] = '47'
+            for sub in bundle['route']['SubRoutes']:
+                sub['OperatorIDs'] = ['13', '41', '47']
+            bundle['route']['Operators'] = [{'OperatorID': '47', 'OperatorName': {'Zh_tw': '豪泰客運'}}]
+            return raw
+        previous = full()
+        candidate, held = m.build_resilient(tdx_without_return(), CALENDAR, '2026-12-14', previous, True,
+                                            accept_drops=frozenset({'9003'}))
+        self.assertNotIn('9003', held)
+        route = {r['id']: r for r in candidate['routes']}['9003']
+        self.assertEqual(route['operatorZh'], '豪泰客運')
+        returned = [d for d in route['directions'] if d['id'].startswith('9003_1_')]
+        self.assertEqual(len(returned), 1)
+        self.assertEqual(returned[0]['timeKind'], 'ORIGIN_DEPARTURE_ONLY')
+        self.assertEqual(returned[0]['originZh'], '新竹轉運站')
+        self.assertEqual(len(returned[0]['trips']), 9)
+        self.assertIn({'days': ['MON', 'TUE', 'WED', 'THU', 'FRI'], 'origin': '05:30'}, returned[0]['trips'])
+        self.assertTrue(all('times' not in t for t in returned[0]['trips']))  # never guessed campus times
+        # Outbound still comes from TDX untouched.
+        self.assertTrue(any(d['id'].startswith('9003_0_47_') for d in route['directions']))
+        # After the reviewed window the route is held again, so a human looks at it.
+        _, held = m.build_resilient(tdx_without_return(), CALENDAR, '2027-02-01', previous, True,
+                                    accept_drops=frozenset({'9003'}))
+        self.assertEqual(held, {'9003': 'ROUTE_STRUCTURE_CHANGED'})
+        # Once TDX publishes the return branch again, the supplement is not used.
+        raw = tdx_without_return()
+        raw['THB9003']['schedules'] = central_fixture()['THB9003']['schedules']
+        for schedule in raw['THB9003']['schedules']:
+            schedule['OperatorID'] = '47'
+        candidate, held = m.build_resilient(raw, CALENDAR, '2026-12-14', previous, True)
+        route = {r['id']: r for r in candidate['routes']}['9003']
+        self.assertNotIn('9003', held)
+        self.assertFalse(any(d['timeKind'] == 'ORIGIN_DEPARTURE_ONLY' for d in route['directions']))
+
     def test_9003_leftover_retired_schedule_beside_successor_is_not_published(self):
         raw = central_fixture()
         bundle = raw['THB9003']

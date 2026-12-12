@@ -75,3 +75,7 @@ GitHub Actions 每天台灣時間 05:30、17:30 查 TDX，cron 為 `30 21,9 * * 
 實際 App Kotlin 解析器讀取真實資料：10 條路線、3 個分頁、零解析警告；10 組方向查詢、跨午夜、假日與校內站區別檢查通過。2026-10-03 完整 10 條路線已實際驗證成功：GitHub Actions 從 Secrets 取得金鑰並向 TDX 查詢，提交 transit／manifest，Pages 發布及所有登錄資料比對通過。公開 transit.json 包含 2011，並同時具有 FREQUENCY 與 STOP_TIME；兩端 FREQUENCY 起站分別為臺北轉運站、新竹轉運站。
 
 2026-10-03 使用者設定 Repository Secrets 後，[實際同步 run 37114784487](https://github.com/s60112jjs-coder/tsingbus-data/actions/runs/37114784487) 的 sync 與 publish / deploy 均成功。網站 manifest 的 transit.updatedAt 為 2026-10-03T17:57:42+08:00。先前缺少金鑰的失敗已解除。
+
+## 9003 往臺北補充班表（2026-12-13 起，暫時）
+
+豪泰客運自 2026-12-01 接駛 9003 後，TDX 只提供往新竹方向（THB900301），完全沒有往臺北方向（THB900302）的班表。公路局「公路客運即時動態資訊網」的靜態時刻表仍有返程 9 班（業者欄尚未改成豪泰）。`REVIEWED_BRANCH_SUPPLEMENTS` 只在 TDX 完全沒有 THB900302 班表時，以 ORIGIN_DEPARTURE_ONLY 發布這 9 班的新竹轉運站發車時刻，不推估清大站時間；TDX 補上後自動改用官方資料。2027-01-31 後若 TDX 仍缺，會照舊擋下 9003 並開 issue，屆時請重新核對公路局時刻表。

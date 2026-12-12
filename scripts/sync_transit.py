@@ -37,6 +37,21 @@ RETIRED_OPERATORS = {'9003': {'13', '41'}}
 # 某支線某方向若完全沒有接手業者的班表、只剩單一退出業者，就把那份班表視為接手業者的班表發布。
 # 同一方向已有接手業者班表時，退出業者的殘留班表照舊略過。
 SUCCESSOR_OPERATORS = {'9003': '47'}
+# #人工核對的補充班表 //官方 API（TDX）整個缺某支線時，暫用公路局網站公布的起站發車時刻補上，
+# 只在 TDX 完全沒有這條支線的班表、且未超過 until 時使用；TDX 補上後自動改用官方資料，
+# 過期仍缺就照舊擋下並開 issue。只放起站時刻（ORIGIN_DEPARTURE_ONLY），不推估清大站時間。
+_WD, _WE, _ALL = DAYS[:5], DAYS[5:], DAYS
+REVIEWED_BRANCH_SUPPLEMENTS = {
+    '9003': {
+        # 公路局「公路客運即時動態資訊網」9003 靜態時刻表返程（新竹轉運站發車），2026-12-13 讀取。
+        # TDX 自 2026-12-01 豪泰接駛後只提供往新竹方向（THB900301），沒有往臺北方向。
+        'sub': 'THB900302', 'operator': '47', 'from': '2026-12-13', 'until': '2027-01-31',
+        'stops': ['HSINCHU_BUS_STATION', 'NTHU_NORTH_GATE', 'TAIPEI_BUS_STATION'],
+        'originZh': '新竹轉運站', 'originEn': 'Hsinchu Bus Station',
+        'trips': [(_WD, '05:30'), (_WE, '06:30'), (_ALL, '09:00'), (_WD, '09:30'), (_WE, '10:30'),
+                  (_ALL, '13:00'), (_WD, '13:30'), (_WE, '14:30'), (_ALL, '17:40')],
+    },
+}
 # Reviewed Ho-Hsin branches whose official stop sequence includes Hsinchu.
 # Optional branches may have no Schedule; F/B pairs are the required core service.
 SOUTH_ROUTES = {
@@ -388,6 +403,19 @@ def build_base(raw, calendar, today, origin_frequency_ready=False, skip_2011=Fal
                                        'minHeadway': low, 'maxHeadway': high})
                     directions.append({'id': prefix + '_FREQUENCY', 'stops': ids, 'timeKind': 'FREQUENCY',
                                        'originZh': origin_name, 'originEn': origin_en, 'frequencies': sorted_unique(values)})
+        supplement = REVIEWED_BRANCH_SUPPLEMENTS.get(route_id)
+        supplemented_sub = None
+        if (supplement and supplement['from'] <= today <= supplement['until'] and supplement['sub'] in allowed_subs
+                and supplement['sub'] not in seen_subs
+                and not any(x['SubRouteUID'] == supplement['sub'] for x in bundle['schedules'])):
+            # #官方整條支線缺班表 //用人工核對過的起站發車時刻補上，其餘仍完全照官方資料
+            supplemented_sub = supplement['sub']
+            seen_subs.add(supplemented_sub)
+            directions.append({
+                'id': f"{route_id}_{allowed_subs.index(supplemented_sub)}_{supplement['operator']}_DIRECT_ORIGIN",
+                'stops': list(supplement['stops']), 'timeKind': 'ORIGIN_DEPARTURE_ONLY',
+                'originZh': supplement['originZh'], 'originEn': supplement['originEn'],
+                'trips': sorted_unique([{'days': list(days), 'origin': time} for days, time in supplement['trips']])})
         # #官方實際的支線／方向／業者 //寫進錯誤訊息，下次結構變動時不用另外抓原始資料就能看出差在哪
         official = sorted({(s['SubRouteUID'], s['Direction'], str(s.get('OperatorID', '')))
                            for s in bundle['schedules']})
@@ -399,6 +427,8 @@ def build_base(raw, calendar, today, origin_frequency_ready=False, skip_2011=Fal
                              for s in route.get('SubRoutes', [])
                              if s['SubRouteUID'] in allowed_subs for o in s.get('OperatorIDs', [])
                              if str(o) not in retired or successor}  # #退出業者不列入必備清單，有接手業者就換成接手業者
+        if supplemented_sub:
+            seen_services |= {e for e in expected_services if e[0] == supplemented_sub}
         if not expected_services or seen_services != expected_services:
             raise RouteStructureChanged(
                 f'Missing operator service: {route_id} (expected {sorted(expected_services)}, '
