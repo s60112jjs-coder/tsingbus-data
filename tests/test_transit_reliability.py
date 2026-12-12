@@ -1,5 +1,6 @@
 """Sync reliability: carry-forward, retries, conflict re-apply, Pages re-check. Synthetic data only."""
 import argparse
+import copy
 from contextlib import redirect_stdout
 import datetime as dt
 import importlib.util
@@ -356,9 +357,65 @@ class ReliabilityTests(unittest.TestCase):
         route = {r['id']: r for r in candidate['routes']}['9003']
         self.assertNotIn('9003', held)
         self.assertEqual(route['operatorZh'], '豪泰客運')
-        _, held = m.build_resilient(handover(central_fixture(), leftover_return=True), CALENDAR, '2026-12-12',
-                                    previous, True)
+        # 2026-12：官方往臺北整個方向仍標新竹客運，但那就是豪泰的新班表，應以豪泰名義發布。
+        candidate, held = m.build_resilient(handover(central_fixture(), leftover_return=True), CALENDAR,
+                                            '2026-12-12', previous, True)
+        self.assertNotIn('9003', held)
+        route = {r['id']: r for r in candidate['routes']}['9003']
+        self.assertEqual(route['operatorZh'], '豪泰客運')
+        self.assertTrue(all('_13_' not in d['id'] and '_41_' not in d['id'] for d in route['directions']))
+        returned = [d for d in route['directions'] if d['id'].startswith('9003_1_')]
+        self.assertTrue(returned and all(d['id'].startswith('9003_1_47_') for d in returned))
+
+    def test_9003_leftover_retired_schedule_beside_successor_is_not_published(self):
+        raw = central_fixture()
+        bundle = raw['THB9003']
+        for row in bundle['stops']:
+            row['Operators'] = [{'OperatorID': '47'}]
+            row.pop('OperatorID', None)
+        for schedule in bundle['schedules']:
+            schedule['OperatorID'] = '47'
+        leftover = copy.deepcopy(bundle['schedules'][-1])
+        leftover['OperatorID'] = '13'
+        for trip in leftover['Timetables']:
+            for stop_time in trip.get('StopTimes', []):
+                stop_time['DepartureTime'] = stop_time['ArrivalTime'] = '04:44'
+        bundle['schedules'].append(leftover)
+        for sub in bundle['route']['SubRoutes']:
+            sub['OperatorIDs'] = ['13', '41', '47']
+        bundle['route']['Operators'] = [{'OperatorID': '13', 'OperatorName': {'Zh_tw': '新竹客運'}},
+                                        {'OperatorID': '47', 'OperatorName': {'Zh_tw': '豪泰客運'}}]
+        candidate, held = m.build_resilient(raw, CALENDAR, '2026-12-12', full(), True)
+        self.assertNotIn('9003', held)
+        route = {r['id']: r for r in candidate['routes']}['9003']
+        self.assertNotIn('04:44', json.dumps(route))
+
+    def test_9003_two_retired_operators_alone_in_one_direction_still_hold(self):
+        raw = central_fixture()
+        bundle = raw['THB9003']
+        for row in bundle['stops']:
+            row['Operators'] = [{'OperatorID': '47'}, {'OperatorID': '13'}, {'OperatorID': '41'}]
+            row.pop('OperatorID', None)
+        for schedule in bundle['schedules']:
+            schedule['OperatorID'] = '47'
+        bundle['schedules'][-1]['OperatorID'] = '13'
+        second = copy.deepcopy(bundle['schedules'][-1])
+        second['OperatorID'] = '41'
+        bundle['schedules'].append(second)
+        for sub in bundle['route']['SubRoutes']:
+            sub['OperatorIDs'] = ['13', '41', '47']
+        bundle['route']['Operators'] = [{'OperatorID': '47', 'OperatorName': {'Zh_tw': '豪泰客運'}}]
+        _, held = m.build_resilient(raw, CALENDAR, '2026-12-12', full(), True)
         self.assertEqual(held, {'9003': 'ROUTE_STRUCTURE_CHANGED'})
+
+    def test_9003_retired_schedule_is_not_relabelled_when_successor_is_not_listed(self):
+        raw = central_fixture()
+        bundle = raw['THB9003']
+        for schedule in bundle['schedules']:
+            schedule['OperatorID'] = '13'
+        bundle['route']['Operators'] = [{'OperatorID': '13', 'OperatorName': {'Zh_tw': '新竹客運'}}]
+        with self.assertRaises(m.InvalidData):
+            m.build(raw, CALENDAR, '2026-12-12', True)
 
     def test_sudden_trip_drop_is_held_unless_a_human_accepts_it(self):
         previous = full()

@@ -33,6 +33,10 @@ ROUTES = {
 # #已退出的業者 //官方資料仍列著、但已不再營運的業者；同步時忽略它們，不當成缺漏，也不發布它們的班次。
 # 9003：三重客運(41)、新竹客運(13) 自 2026-12-01 退出，由豪泰客運(47)接駛（公路局公告）。
 RETIRED_OPERATORS = {'9003': {'13', '41'}}
+# #接手業者 //官方只改了一半時（2026-12 的 9003 往臺北仍標新竹客運，但班次已是豪泰的新班表），
+# 某支線某方向若完全沒有接手業者的班表、只剩單一退出業者，就把那份班表視為接手業者的班表發布。
+# 同一方向已有接手業者班表時，退出業者的殘留班表照舊略過。
+SUCCESSOR_OPERATORS = {'9003': '47'}
 # Reviewed Ho-Hsin branches whose official stop sequence includes Hsinchu.
 # Optional branches may have no Schedule; F/B pairs are the required core service.
 SOUTH_ROUTES = {
@@ -296,14 +300,28 @@ def build_base(raw, calendar, today, origin_frequency_ready=False, skip_2011=Fal
         seen_services = set()
         missing_9003_campus_time = None
         retired = RETIRED_OPERATORS.get(route_id, set())  # #這條路線已退出的業者代碼
+        successor = SUCCESSOR_OPERATORS.get(route_id)
+        if successor and successor not in {str(o.get('OperatorID', '')) for o in route.get('Operators', [])}:
+            successor = None  # #官方沒列接手業者就不代換
+        # #每個支線方向有哪些業者的班表 //用來判斷退出業者的班表是殘留還是官方漏改業者
+        direction_ops = {}
+        for schedule in bundle['schedules']:
+            direction_ops.setdefault((schedule['SubRouteUID'], schedule['Direction']), set()).add(
+                str(schedule.get('OperatorID', '')))
         for schedule in sorted(bundle['schedules'], key=lambda x: (x['SubRouteUID'], str(x.get('OperatorID', '')))):
             sub = schedule['SubRouteUID']
             if sub not in allowed_subs:
                 continue
-            op = str(schedule.get('OperatorID', ''))
+            op = source_op = str(schedule.get('OperatorID', ''))
             if op in retired:
-                continue  # #跳過退出業者的殘留班表 //避免把舊業者班次當成現行班表發布
-            row = stop_rows.get((sub, schedule['Direction'], op))
+                ops_here = direction_ops[(sub, schedule['Direction'])]
+                if not successor or successor in ops_here:
+                    continue  # #跳過退出業者的殘留班表 //避免把舊業者班次當成現行班表發布
+                if len(ops_here) != 1:
+                    # 兩家退出業者都還掛在同一方向，分不出哪份才是新班表
+                    raise RouteStructureChanged(f'Ambiguous retired operator schedules: {sub}', route_id)
+                op = successor  # #官方漏改業者 //這個方向只剩一家退出業者，視為接手業者的班表
+            row = stop_rows.get((sub, schedule['Direction'], source_op))
             if row is None:
                 matches = [v for (s, d, _), v in stop_rows.items() if s == sub and d == schedule['Direction']]
                 if len(matches) != 1:
@@ -372,9 +390,10 @@ def build_base(raw, calendar, today, origin_frequency_ready=False, skip_2011=Fal
                                        'originZh': origin_name, 'originEn': origin_en, 'frequencies': sorted_unique(values)})
         if seen_subs != set(allowed_subs):
             raise RouteStructureChanged(f'Missing required branch: {route_id}', route_id)
-        expected_services = {(s['SubRouteUID'], str(o)) for s in route.get('SubRoutes', [])
+        expected_services = {(s['SubRouteUID'], successor if str(o) in retired else str(o))
+                             for s in route.get('SubRoutes', [])
                              if s['SubRouteUID'] in allowed_subs for o in s.get('OperatorIDs', [])
-                             if str(o) not in retired}  # #退出業者不列入必備清單
+                             if str(o) not in retired or successor}  # #退出業者不列入必備清單，有接手業者就換成接手業者
         if not expected_services or seen_services != expected_services:
             raise RouteStructureChanged(f'Missing operator service: {route_id}', route_id)
         # #業者名稱只顯示仍在營運的業者 //App 上的「營運業者」欄位
