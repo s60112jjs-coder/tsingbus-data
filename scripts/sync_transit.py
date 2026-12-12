@@ -388,14 +388,21 @@ def build_base(raw, calendar, today, origin_frequency_ready=False, skip_2011=Fal
                                        'minHeadway': low, 'maxHeadway': high})
                     directions.append({'id': prefix + '_FREQUENCY', 'stops': ids, 'timeKind': 'FREQUENCY',
                                        'originZh': origin_name, 'originEn': origin_en, 'frequencies': sorted_unique(values)})
+        # #官方實際的支線／方向／業者 //寫進錯誤訊息，下次結構變動時不用另外抓原始資料就能看出差在哪
+        official = sorted({(s['SubRouteUID'], s['Direction'], str(s.get('OperatorID', '')))
+                           for s in bundle['schedules']})
         if seen_subs != set(allowed_subs):
-            raise RouteStructureChanged(f'Missing required branch: {route_id}', route_id)
+            raise RouteStructureChanged(
+                f'Missing required branch: {route_id} (missing {sorted(set(allowed_subs) - seen_subs)}; '
+                f'official schedules {official})', route_id)
         expected_services = {(s['SubRouteUID'], successor if str(o) in retired else str(o))
                              for s in route.get('SubRoutes', [])
                              if s['SubRouteUID'] in allowed_subs for o in s.get('OperatorIDs', [])
                              if str(o) not in retired or successor}  # #退出業者不列入必備清單，有接手業者就換成接手業者
         if not expected_services or seen_services != expected_services:
-            raise RouteStructureChanged(f'Missing operator service: {route_id}', route_id)
+            raise RouteStructureChanged(
+                f'Missing operator service: {route_id} (expected {sorted(expected_services)}, '
+                f'published {sorted(seen_services)}; official schedules {official})', route_id)
         # #業者名稱只顯示仍在營運的業者 //App 上的「營運業者」欄位
         operators = [o for o in route.get('Operators', []) if str(o.get('OperatorID', '')) not in retired]
         if not operators:
