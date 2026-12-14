@@ -8,6 +8,16 @@ TsingBus Data collects, validates and publishes campus shuttle schedules, select
 
 [繁體中文介紹](#繁體中文) · [Public data manifest](https://s60112jjs-coder.github.io/tsingbus-data/v1/manifest.json) · [Report a problem](https://github.com/s60112jjs-coder/tsingbus-data/issues) · [Automation runs](https://github.com/s60112jjs-coder/tsingbus-data/actions)
 
+## Published application
+
+TsingBus: Aba Timetable (清BUS：阿巴時刻表), independently developed by Cuttlefish Ball (花枝丸), is publicly listed on both mobile app stores. Its core transit lookup features are free.
+
+- [Google Play — Android](https://play.google.com/store/apps/details?id=com.cuttlefishball.tsingbus)
+- [Apple App Store — iPhone and iPad](https://apps.apple.com/tw/app/%E6%B8%85bus-%E9%98%BF%E5%B7%B4%E6%99%82%E5%88%BB%E8%A1%A8/id6818289013)
+- [Official product website](https://cuttlefishball-e01d2.web.app/tsingbus.html)
+
+The store listings independently establish that the app is published. They do not establish the aggregate number of active users or independently audit the app's integration with this repository. The technical integration is documented in [transit synchronization notes](docs/transit-sync.md).
+
 ## Features
 
 - Source-verified campus shuttle timetable updates.
@@ -101,5 +111,7 @@ Original project-owned software and documentation are offered under the [MIT Lic
 截至 2026 年 12 月，App 上架約一個月，依維護者提供的概略資訊，已有數百人使用，使用規模持續成長；此為概述，並非經獨立驗證的下載量或月活躍使用者統計。
 
 專案重視資料正確性：不任意推估未提供的站點時刻、不將未確認的停班停課視為公車停駛，並依規則保留最後驗證通過的資料與標記狀態。搭乘仍應以校方及客運業者最新公告為準。
+
+下載清 Bus：[Google Play（Android）](https://play.google.com/store/apps/details?id=com.cuttlefishball.tsingbus)｜[App Store（iPhone／iPad）](https://apps.apple.com/tw/app/%E6%B8%85bus-%E9%98%BF%E5%B7%B4%E6%99%82%E5%88%BB%E8%A1%A8/id6818289013)｜[官方產品介紹](https://cuttlefishball-e01d2.web.app/tsingbus.html)。商店頁面可查證正式上架情形，但不代表已獨立驗證整體使用人數。
 
 歡迎透過 [GitHub Issues](https://github.com/s60112jjs-coder/tsingbus-data/issues) 回報錯誤，附上路線、方向、日期與官方來源。資料再利用前請參閱[來源與授權說明](DATA_SOURCES.md)。
