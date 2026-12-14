@@ -102,6 +102,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for safe development. Live synchronizatio
 
 This independently maintained project welcomes verified timetable corrections, reproducible bugs, regression tests and documentation contributions. See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
+**Automated maintenance issues:** GitHub Actions opens issues when official notices need manual review, timetable coverage is nearing expiry, or synchronization and publication checks identify a problem. These are operational maintenance alerts, not necessarily user-reported software defects. Open alerts may require action; the maintainer reviews them against official sources. External bug reports and data corrections are also welcome through GitHub Issues.
+
 Original project-owned software and documentation are offered under the [MIT License](LICENSE), to the extent contributors have authority to license them. Third-party data, timetables, notices and other materials are excluded; see [DATA_SOURCES.md](DATA_SOURCES.md). This project is not an official NTHU or transport-operator service.
 
 ## 繁體中文
@@ -113,5 +115,7 @@ Original project-owned software and documentation are offered under the [MIT Lic
 專案重視資料正確性：不任意推估未提供的站點時刻、不將未確認的停班停課視為公車停駛，並依規則保留最後驗證通過的資料與標記狀態。搭乘仍應以校方及客運業者最新公告為準。
 
 下載清 Bus：[Google Play（Android）](https://play.google.com/store/apps/details?id=com.cuttlefishball.tsingbus)｜[App Store（iPhone／iPad）](https://apps.apple.com/tw/app/%E6%B8%85bus-%E9%98%BF%E5%B7%B4%E6%99%82%E5%88%BB%E8%A1%A8/id6818289013)｜[官方產品介紹](https://cuttlefishball-e01d2.web.app/tsingbus.html)。商店頁面可查證正式上架情形，但不代表已獨立驗證整體使用人數。
+
+**自動化維護提醒：** GitHub Actions 會在官方公告需要人工核對、班表涵蓋期間即將到期，或同步及發布檢查發現異常時建立 Issue。這些是維護工作提醒，不等同於使用者回報的軟體錯誤；尚未關閉的提醒可能仍需人工處理，維護者會依官方來源核對。
 
 歡迎透過 [GitHub Issues](https://github.com/s60112jjs-coder/tsingbus-data/issues) 回報錯誤，附上路線、方向、日期與官方來源。資料再利用前請參閱[來源與授權說明](DATA_SOURCES.md)。
