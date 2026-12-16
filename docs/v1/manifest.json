@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-15T19:29:47+08:00",
+  "updatedAt": "2026-12-16T12:28:39+08:00",
   "files": {
     "campus": {
       "path": "campus.json",
@@ -24,7 +24,7 @@
     },
     "transit": {
       "path": "transit.json",
-      "updatedAt": "2026-12-15T14:55:11+08:00"
+      "updatedAt": "2026-12-16T12:28:39+08:00"
     },
     "transitAlerts": {
       "path": "transit-alerts.json",
