@@ -2903,6 +2903,111 @@
           "isPaidSubstitute": false
         }
       ]
+    },
+    {
+      "validFrom": "2026-12-28",
+      "validTo": "2027-02-12",
+      "dataDate": "2026-12-18",
+      "sourceNote": "國立清華大學總務處事務組寒假南大校區區間車時刻表公告（官方實施 2026/12/28~2027/2/12，僅星期一至五行駛，週末及國定例假日停駛；元旦 1/1~1/3 與春節 2/4~2/10 停駛已由 overrides 涵蓋）。當期僅單一路線（北校門口→綜二館→人社院/生科館→台積館→南大校門口），比照 8/31 單一路線班表對應路線一；※ 班次為付費市區公車（83 號）標為 isPaidSubstitute。依公告時刻表圖片逐筆核對。來源：https://affairs.site.nthu.edu.tw/p/406-1165-321252,r1065.php?Lang=zh-tw",
+      "weekdayDepartures": [
+        {
+          "time": "07:30",
+          "routeId": "NANDA_ROUTE_1_OUTBOUND",
+          "departureStopId": "north_gate",
+          "isPaidSubstitute": true
+        },
+        {
+          "time": "07:33",
+          "routeId": "NANDA_ROUTE_1_INBOUND",
+          "departureStopId": "nanda_gate",
+          "isPaidSubstitute": true
+        },
+        {
+          "time": "08:00",
+          "routeId": "NANDA_ROUTE_1_INBOUND",
+          "departureStopId": "nanda_gate",
+          "isPaidSubstitute": false
+        },
+        {
+          "time": "08:30",
+          "routeId": "NANDA_ROUTE_1_OUTBOUND",
+          "departureStopId": "north_gate",
+          "isPaidSubstitute": false
+        },
+        {
+          "time": "12:00",
+          "routeId": "NANDA_ROUTE_1_INBOUND",
+          "departureStopId": "nanda_gate",
+          "isPaidSubstitute": false
+        },
+        {
+          "time": "12:23",
+          "routeId": "NANDA_ROUTE_1_INBOUND",
+          "departureStopId": "nanda_gate",
+          "isPaidSubstitute": true
+        },
+        {
+          "time": "12:30",
+          "routeId": "NANDA_ROUTE_1_OUTBOUND",
+          "departureStopId": "north_gate",
+          "isPaidSubstitute": false
+        },
+        {
+          "time": "12:40",
+          "routeId": "NANDA_ROUTE_1_OUTBOUND",
+          "departureStopId": "north_gate",
+          "isPaidSubstitute": true
+        },
+        {
+          "time": "14:00",
+          "routeId": "NANDA_ROUTE_1_INBOUND",
+          "departureStopId": "nanda_gate",
+          "isPaidSubstitute": false
+        },
+        {
+          "time": "14:30",
+          "routeId": "NANDA_ROUTE_1_OUTBOUND",
+          "departureStopId": "north_gate",
+          "isPaidSubstitute": false
+        },
+        {
+          "time": "15:18",
+          "routeId": "NANDA_ROUTE_1_INBOUND",
+          "departureStopId": "nanda_gate",
+          "isPaidSubstitute": true
+        },
+        {
+          "time": "15:45",
+          "routeId": "NANDA_ROUTE_1_OUTBOUND",
+          "departureStopId": "north_gate",
+          "isPaidSubstitute": true
+        },
+        {
+          "time": "17:00",
+          "routeId": "NANDA_ROUTE_1_INBOUND",
+          "departureStopId": "nanda_gate",
+          "isPaidSubstitute": false
+        },
+        {
+          "time": "17:30",
+          "routeId": "NANDA_ROUTE_1_OUTBOUND",
+          "departureStopId": "north_gate",
+          "isPaidSubstitute": false
+        },
+        {
+          "time": "18:43",
+          "routeId": "NANDA_ROUTE_1_INBOUND",
+          "departureStopId": "nanda_gate",
+          "isPaidSubstitute": true
+        },
+        {
+          "time": "19:00",
+          "routeId": "NANDA_ROUTE_1_OUTBOUND",
+          "departureStopId": "north_gate",
+          "isPaidSubstitute": true
+        }
+      ],
+      "weekendDepartures": []
     }
   ]
 }
