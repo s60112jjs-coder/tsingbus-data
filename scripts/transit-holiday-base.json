@@ -1,4 +1,1567 @@
 {
   "schemaVersion": 1,
-  "routes": {}
+  "routes": {
+    "7500": {
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-27",
+      "route": {
+        "id": "7500",
+        "number": "7500",
+        "zh": "7500",
+        "en": "7500",
+        "operatorZh": "和欣客運",
+        "operatorEn": "Ho-Hsin Bus Co., Ltd.",
+        "directions": [
+          {
+            "id": "7500_THB7500D1_25_TIMES",
+            "stops": [
+              "TAINAN_HOHSIN",
+              "YONGKANG_HOHSIN",
+              "XINYING",
+              "HOHSIN_HSINCHU"
+            ],
+            "timeKind": "STOP_TIME",
+            "trips": [
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "19:42",
+                  "YONGKANG_HOHSIN": "20:05",
+                  "XINYING": "20:36",
+                  "HOHSIN_HSINCHU": "23:02"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "20:42",
+                  "YONGKANG_HOHSIN": "21:05",
+                  "XINYING": "21:34",
+                  "HOHSIN_HSINCHU": "23:52"
+                }
+              }
+            ]
+          },
+          {
+            "id": "7500_THB7500D2_25_TIMES",
+            "stops": [
+              "HOHSIN_HSINCHU",
+              "XINYING",
+              "YONGKANG_HOHSIN",
+              "LIUJIADING_HOHSIN",
+              "TAINAN_HOHSIN"
+            ],
+            "timeKind": "STOP_TIME",
+            "trips": [
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "17:58",
+                  "XINYING": "21:05",
+                  "YONGKANG_HOHSIN": "21:34",
+                  "LIUJIADING_HOHSIN": "21:51",
+                  "TAINAN_HOHSIN": "22:00"
+                }
+              }
+            ]
+          },
+          {
+            "id": "7500_THB7500F1_25_TIMES",
+            "stops": [
+              "TAINAN_HOHSIN",
+              "YONGKANG_HOHSIN",
+              "MADOU",
+              "HOHSIN_HSINCHU"
+            ],
+            "timeKind": "STOP_TIME",
+            "trips": [
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "07:16",
+                  "YONGKANG_HOHSIN": "07:39",
+                  "MADOU": "08:02",
+                  "HOHSIN_HSINCHU": "10:28"
+                }
+              },
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "19:46",
+                  "YONGKANG_HOHSIN": "20:07",
+                  "MADOU": "20:28",
+                  "HOHSIN_HSINCHU": "22:51"
+                }
+              },
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "23:00",
+                  "YONGKANG_HOHSIN": "23:17",
+                  "MADOU": "23:37",
+                  "HOHSIN_HSINCHU": "26:01"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "21:36",
+                  "YONGKANG_HOHSIN": "21:56",
+                  "MADOU": "22:17",
+                  "HOHSIN_HSINCHU": "24:41"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "FRI"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "20:36",
+                  "YONGKANG_HOHSIN": "20:56",
+                  "MADOU": "21:17",
+                  "HOHSIN_HSINCHU": "23:34"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "SAT"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "01:36",
+                  "YONGKANG_HOHSIN": "01:53",
+                  "MADOU": "02:12",
+                  "HOHSIN_HSINCHU": "04:25"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "09:36",
+                  "YONGKANG_HOHSIN": "09:56",
+                  "MADOU": "10:19",
+                  "HOHSIN_HSINCHU": "12:46"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "10:36",
+                  "YONGKANG_HOHSIN": "10:57",
+                  "MADOU": "11:21",
+                  "HOHSIN_HSINCHU": "13:48"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "11:36",
+                  "YONGKANG_HOHSIN": "11:56",
+                  "MADOU": "12:19",
+                  "HOHSIN_HSINCHU": "14:49"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "12:36",
+                  "YONGKANG_HOHSIN": "12:55",
+                  "MADOU": "13:17",
+                  "HOHSIN_HSINCHU": "15:53"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "17:36",
+                  "YONGKANG_HOHSIN": "18:00",
+                  "MADOU": "18:22",
+                  "HOHSIN_HSINCHU": "20:47"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SUN"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "08:36",
+                  "YONGKANG_HOHSIN": "08:58",
+                  "MADOU": "09:21",
+                  "HOHSIN_HSINCHU": "11:48"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "04:40",
+                  "YONGKANG_HOHSIN": "04:57",
+                  "MADOU": "05:16",
+                  "HOHSIN_HSINCHU": "07:33"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "06:36",
+                  "YONGKANG_HOHSIN": "06:55",
+                  "MADOU": "07:16",
+                  "HOHSIN_HSINCHU": "09:39"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "SAT"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "13:36",
+                  "YONGKANG_HOHSIN": "13:56",
+                  "MADOU": "14:18",
+                  "HOHSIN_HSINCHU": "17:01"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "SAT"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "14:36",
+                  "YONGKANG_HOHSIN": "14:57",
+                  "MADOU": "15:19",
+                  "HOHSIN_HSINCHU": "17:58"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "SAT"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "15:36",
+                  "YONGKANG_HOHSIN": "15:57",
+                  "MADOU": "16:19",
+                  "HOHSIN_HSINCHU": "19:02"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "SAT"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "16:36",
+                  "YONGKANG_HOHSIN": "16:58",
+                  "MADOU": "17:20",
+                  "HOHSIN_HSINCHU": "19:52"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "SAT"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "18:36",
+                  "YONGKANG_HOHSIN": "18:58",
+                  "MADOU": "19:20",
+                  "HOHSIN_HSINCHU": "21:43"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "SAT"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "19:36",
+                  "YONGKANG_HOHSIN": "19:57",
+                  "MADOU": "20:19",
+                  "HOHSIN_HSINCHU": "22:42"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "SUN"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "07:36",
+                  "YONGKANG_HOHSIN": "07:59",
+                  "MADOU": "08:22",
+                  "HOHSIN_HSINCHU": "10:48"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "22:00",
+                  "YONGKANG_HOHSIN": "22:19",
+                  "MADOU": "22:39",
+                  "HOHSIN_HSINCHU": "25:03"
+                }
+              },
+              {
+                "days": [
+                  "MON"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "00:30",
+                  "YONGKANG_HOHSIN": "00:47",
+                  "MADOU": "01:06",
+                  "HOHSIN_HSINCHU": "03:19"
+                }
+              },
+              {
+                "days": [
+                  "MON"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "02:00",
+                  "YONGKANG_HOHSIN": "02:17",
+                  "MADOU": "02:36",
+                  "HOHSIN_HSINCHU": "04:49"
+                }
+              },
+              {
+                "days": [
+                  "MON"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "03:20",
+                  "YONGKANG_HOHSIN": "03:37",
+                  "MADOU": "03:56",
+                  "HOHSIN_HSINCHU": "06:08"
+                }
+              },
+              {
+                "days": [
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "22:36",
+                  "YONGKANG_HOHSIN": "22:55",
+                  "MADOU": "23:15",
+                  "HOHSIN_HSINCHU": "25:39"
+                }
+              },
+              {
+                "days": [
+                  "SAT"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "00:20",
+                  "YONGKANG_HOHSIN": "00:37",
+                  "MADOU": "00:56",
+                  "HOHSIN_HSINCHU": "03:09"
+                }
+              },
+              {
+                "days": [
+                  "SAT"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "02:36",
+                  "YONGKANG_HOHSIN": "02:53",
+                  "MADOU": "03:12",
+                  "HOHSIN_HSINCHU": "05:24"
+                }
+              },
+              {
+                "days": [
+                  "SAT"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "03:36",
+                  "YONGKANG_HOHSIN": "03:53",
+                  "MADOU": "04:12",
+                  "HOHSIN_HSINCHU": "06:24"
+                }
+              },
+              {
+                "days": [
+                  "SAT"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "04:36",
+                  "YONGKANG_HOHSIN": "04:53",
+                  "MADOU": "05:12",
+                  "HOHSIN_HSINCHU": "07:29"
+                }
+              },
+              {
+                "days": [
+                  "SAT"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "05:36",
+                  "YONGKANG_HOHSIN": "05:54",
+                  "MADOU": "06:13",
+                  "HOHSIN_HSINCHU": "08:36"
+                }
+              },
+              {
+                "days": [
+                  "SAT"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "06:46",
+                  "YONGKANG_HOHSIN": "07:05",
+                  "MADOU": "07:28",
+                  "HOHSIN_HSINCHU": "09:51"
+                }
+              },
+              {
+                "days": [
+                  "SAT"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "07:46",
+                  "YONGKANG_HOHSIN": "08:09",
+                  "MADOU": "08:32",
+                  "HOHSIN_HSINCHU": "10:58"
+                }
+              },
+              {
+                "days": [
+                  "SAT"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "08:56",
+                  "YONGKANG_HOHSIN": "09:18",
+                  "MADOU": "09:41",
+                  "HOHSIN_HSINCHU": "12:08"
+                }
+              },
+              {
+                "days": [
+                  "SAT"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "23:40",
+                  "YONGKANG_HOHSIN": "23:57",
+                  "MADOU": "24:17",
+                  "HOHSIN_HSINCHU": "26:30"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "01:00",
+                  "YONGKANG_HOHSIN": "01:17",
+                  "MADOU": "01:36",
+                  "HOHSIN_HSINCHU": "03:49"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "02:20",
+                  "YONGKANG_HOHSIN": "02:37",
+                  "MADOU": "02:56",
+                  "HOHSIN_HSINCHU": "05:09"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "03:40",
+                  "YONGKANG_HOHSIN": "03:57",
+                  "MADOU": "04:16",
+                  "HOHSIN_HSINCHU": "06:28"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "05:00",
+                  "YONGKANG_HOHSIN": "05:18",
+                  "MADOU": "05:37",
+                  "HOHSIN_HSINCHU": "07:54"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "12:46",
+                  "YONGKANG_HOHSIN": "13:05",
+                  "MADOU": "13:27",
+                  "HOHSIN_HSINCHU": "16:03"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "13:46",
+                  "YONGKANG_HOHSIN": "14:06",
+                  "MADOU": "14:28",
+                  "HOHSIN_HSINCHU": "17:11"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "18:06",
+                  "YONGKANG_HOHSIN": "18:28",
+                  "MADOU": "18:50",
+                  "HOHSIN_HSINCHU": "21:15"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "19:06",
+                  "YONGKANG_HOHSIN": "19:27",
+                  "MADOU": "19:49",
+                  "HOHSIN_HSINCHU": "22:12"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "20:16",
+                  "YONGKANG_HOHSIN": "20:36",
+                  "MADOU": "20:57",
+                  "HOHSIN_HSINCHU": "23:20"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "23:36",
+                  "YONGKANG_HOHSIN": "23:53",
+                  "MADOU": "24:13",
+                  "HOHSIN_HSINCHU": "26:26"
+                }
+              },
+              {
+                "days": [
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "00:00",
+                  "YONGKANG_HOHSIN": "00:17",
+                  "MADOU": "00:36",
+                  "HOHSIN_HSINCHU": "02:49"
+                }
+              },
+              {
+                "days": [
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "01:40",
+                  "YONGKANG_HOHSIN": "01:57",
+                  "MADOU": "02:16",
+                  "HOHSIN_HSINCHU": "04:29"
+                }
+              },
+              {
+                "days": [
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "03:00",
+                  "YONGKANG_HOHSIN": "03:17",
+                  "MADOU": "03:36",
+                  "HOHSIN_HSINCHU": "05:48"
+                }
+              },
+              {
+                "days": [
+                  "TUE",
+                  "WED",
+                  "THU"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "06:00",
+                  "YONGKANG_HOHSIN": "06:19",
+                  "MADOU": "06:40",
+                  "HOHSIN_HSINCHU": "09:03"
+                }
+              }
+            ]
+          },
+          {
+            "id": "7500_THB7500F2_25_TIMES",
+            "stops": [
+              "HOHSIN_HSINCHU",
+              "MADOU",
+              "YONGKANG_HOHSIN",
+              "LIUJIADING_HOHSIN",
+              "TAINAN_HOHSIN"
+            ],
+            "timeKind": "STOP_TIME",
+            "trips": [
+              {
+                "days": [
+                  "FRI",
+                  "SUN"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "17:02",
+                  "MADOU": "19:33",
+                  "YONGKANG_HOHSIN": "19:56",
+                  "LIUJIADING_HOHSIN": "20:14",
+                  "TAINAN_HOHSIN": "20:23"
+                }
+              },
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "01:36",
+                  "MADOU": "03:46",
+                  "YONGKANG_HOHSIN": "04:04",
+                  "LIUJIADING_HOHSIN": "04:19",
+                  "TAINAN_HOHSIN": "04:25"
+                }
+              },
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "02:56",
+                  "MADOU": "05:07",
+                  "YONGKANG_HOHSIN": "05:26",
+                  "LIUJIADING_HOHSIN": "05:41",
+                  "TAINAN_HOHSIN": "05:47"
+                }
+              },
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "07:07",
+                  "MADOU": "09:31",
+                  "YONGKANG_HOHSIN": "09:53",
+                  "LIUJIADING_HOHSIN": "10:09",
+                  "TAINAN_HOHSIN": "10:18"
+                }
+              },
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "08:44",
+                  "MADOU": "11:09",
+                  "YONGKANG_HOHSIN": "11:33",
+                  "LIUJIADING_HOHSIN": "11:50",
+                  "TAINAN_HOHSIN": "11:59"
+                }
+              },
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "14:56",
+                  "MADOU": "17:25",
+                  "YONGKANG_HOHSIN": "17:54",
+                  "LIUJIADING_HOHSIN": "18:18",
+                  "TAINAN_HOHSIN": "18:27"
+                }
+              },
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "15:59",
+                  "MADOU": "18:26",
+                  "YONGKANG_HOHSIN": "18:52",
+                  "LIUJIADING_HOHSIN": "19:12",
+                  "TAINAN_HOHSIN": "19:21"
+                }
+              },
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "16:32",
+                  "MADOU": "19:03",
+                  "YONGKANG_HOHSIN": "19:26",
+                  "LIUJIADING_HOHSIN": "19:44",
+                  "TAINAN_HOHSIN": "19:53"
+                }
+              },
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "17:36",
+                  "MADOU": "20:07",
+                  "YONGKANG_HOHSIN": "20:28",
+                  "LIUJIADING_HOHSIN": "20:45",
+                  "TAINAN_HOHSIN": "20:54"
+                }
+              },
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "18:41",
+                  "MADOU": "21:04",
+                  "YONGKANG_HOHSIN": "21:25",
+                  "LIUJIADING_HOHSIN": "21:42",
+                  "TAINAN_HOHSIN": "21:51"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "10:08",
+                  "MADOU": "12:37",
+                  "YONGKANG_HOHSIN": "13:00",
+                  "LIUJIADING_HOHSIN": "13:16",
+                  "TAINAN_HOHSIN": "13:25"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "11:51",
+                  "MADOU": "14:17",
+                  "YONGKANG_HOHSIN": "14:41",
+                  "LIUJIADING_HOHSIN": "14:58",
+                  "TAINAN_HOHSIN": "15:07"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "FRI"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "04:56",
+                  "MADOU": "07:09",
+                  "YONGKANG_HOHSIN": "07:31",
+                  "LIUJIADING_HOHSIN": "07:47",
+                  "TAINAN_HOHSIN": "07:55"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "SAT"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "01:26",
+                  "MADOU": "03:36",
+                  "YONGKANG_HOHSIN": "03:54",
+                  "LIUJIADING_HOHSIN": "04:09",
+                  "TAINAN_HOHSIN": "04:15"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "SAT"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "02:26",
+                  "MADOU": "04:37",
+                  "YONGKANG_HOHSIN": "04:55",
+                  "LIUJIADING_HOHSIN": "05:10",
+                  "TAINAN_HOHSIN": "05:16"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "SAT"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "07:43",
+                  "MADOU": "10:07",
+                  "YONGKANG_HOHSIN": "10:30",
+                  "LIUJIADING_HOHSIN": "10:47",
+                  "TAINAN_HOHSIN": "10:56"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "SAT"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "19:42",
+                  "MADOU": "22:01",
+                  "YONGKANG_HOHSIN": "22:21",
+                  "LIUJIADING_HOHSIN": "22:37",
+                  "TAINAN_HOHSIN": "22:44"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "12:44",
+                  "MADOU": "15:10",
+                  "YONGKANG_HOHSIN": "15:35",
+                  "LIUJIADING_HOHSIN": "15:52",
+                  "TAINAN_HOHSIN": "16:01"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "23:34",
+                  "MADOU": "25:55",
+                  "YONGKANG_HOHSIN": "26:13",
+                  "LIUJIADING_HOHSIN": "26:27",
+                  "TAINAN_HOHSIN": "26:33"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "24:30",
+                  "MADOU": "26:43",
+                  "YONGKANG_HOHSIN": "27:01",
+                  "LIUJIADING_HOHSIN": "27:16",
+                  "TAINAN_HOHSIN": "27:22"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "21:38",
+                  "MADOU": "23:51",
+                  "YONGKANG_HOHSIN": "24:10",
+                  "LIUJIADING_HOHSIN": "24:26",
+                  "TAINAN_HOHSIN": "24:33"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SUN"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "13:42",
+                  "MADOU": "16:11",
+                  "YONGKANG_HOHSIN": "16:37",
+                  "LIUJIADING_HOHSIN": "16:55",
+                  "TAINAN_HOHSIN": "17:04"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "22:36",
+                  "MADOU": "24:57",
+                  "YONGKANG_HOHSIN": "25:15",
+                  "LIUJIADING_HOHSIN": "25:30",
+                  "TAINAN_HOHSIN": "25:37"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "11:02",
+                  "MADOU": "13:28",
+                  "YONGKANG_HOHSIN": "13:52",
+                  "LIUJIADING_HOHSIN": "14:08",
+                  "TAINAN_HOHSIN": "14:17"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "15:49",
+                  "MADOU": "18:16",
+                  "YONGKANG_HOHSIN": "18:42",
+                  "LIUJIADING_HOHSIN": "19:02",
+                  "TAINAN_HOHSIN": "19:11"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "SAT"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "16:52",
+                  "MADOU": "19:23",
+                  "YONGKANG_HOHSIN": "19:46",
+                  "LIUJIADING_HOHSIN": "20:04",
+                  "TAINAN_HOHSIN": "20:13"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "SAT"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "17:56",
+                  "MADOU": "20:27",
+                  "YONGKANG_HOHSIN": "20:48",
+                  "LIUJIADING_HOHSIN": "21:05",
+                  "TAINAN_HOHSIN": "21:14"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "SAT"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "20:39",
+                  "MADOU": "22:57",
+                  "YONGKANG_HOHSIN": "23:17",
+                  "LIUJIADING_HOHSIN": "23:32",
+                  "TAINAN_HOHSIN": "23:39"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "18:51",
+                  "MADOU": "21:14",
+                  "YONGKANG_HOHSIN": "21:35",
+                  "LIUJIADING_HOHSIN": "21:52",
+                  "TAINAN_HOHSIN": "22:01"
+                }
+              },
+              {
+                "days": [
+                  "MON"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "03:36",
+                  "MADOU": "05:48",
+                  "YONGKANG_HOHSIN": "06:07",
+                  "LIUJIADING_HOHSIN": "06:22",
+                  "TAINAN_HOHSIN": "06:29"
+                }
+              },
+              {
+                "days": [
+                  "MON"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "06:18",
+                  "MADOU": "08:35",
+                  "YONGKANG_HOHSIN": "08:57",
+                  "LIUJIADING_HOHSIN": "09:12",
+                  "TAINAN_HOHSIN": "09:20"
+                }
+              },
+              {
+                "days": [
+                  "MON"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "09:00",
+                  "MADOU": "11:30",
+                  "YONGKANG_HOHSIN": "11:54",
+                  "LIUJIADING_HOHSIN": "12:11",
+                  "TAINAN_HOHSIN": "12:20"
+                }
+              },
+              {
+                "days": [
+                  "MON"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "15:09",
+                  "MADOU": "17:36",
+                  "YONGKANG_HOHSIN": "18:05",
+                  "LIUJIADING_HOHSIN": "18:25",
+                  "TAINAN_HOHSIN": "18:34"
+                }
+              },
+              {
+                "days": [
+                  "SAT"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "03:26",
+                  "MADOU": "05:38",
+                  "YONGKANG_HOHSIN": "05:57",
+                  "LIUJIADING_HOHSIN": "06:12",
+                  "TAINAN_HOHSIN": "06:19"
+                }
+              },
+              {
+                "days": [
+                  "SAT"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "04:25",
+                  "MADOU": "06:38",
+                  "YONGKANG_HOHSIN": "06:58",
+                  "LIUJIADING_HOHSIN": "07:13",
+                  "TAINAN_HOHSIN": "07:21"
+                }
+              },
+              {
+                "days": [
+                  "SAT"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "05:26",
+                  "MADOU": "07:40",
+                  "YONGKANG_HOHSIN": "08:02",
+                  "LIUJIADING_HOHSIN": "08:17",
+                  "TAINAN_HOHSIN": "08:25"
+                }
+              },
+              {
+                "days": [
+                  "SAT"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "06:34",
+                  "MADOU": "08:51",
+                  "YONGKANG_HOHSIN": "09:13",
+                  "LIUJIADING_HOHSIN": "09:29",
+                  "TAINAN_HOHSIN": "09:37"
+                }
+              },
+              {
+                "days": [
+                  "SAT"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "08:40",
+                  "MADOU": "11:05",
+                  "YONGKANG_HOHSIN": "11:29",
+                  "LIUJIADING_HOHSIN": "11:46",
+                  "TAINAN_HOHSIN": "11:55"
+                }
+              },
+              {
+                "days": [
+                  "SAT"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "19:03",
+                  "MADOU": "21:22",
+                  "YONGKANG_HOHSIN": "21:43",
+                  "LIUJIADING_HOHSIN": "22:00",
+                  "TAINAN_HOHSIN": "22:07"
+                }
+              },
+              {
+                "days": [
+                  "SAT"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "22:55",
+                  "MADOU": "25:16",
+                  "YONGKANG_HOHSIN": "25:34",
+                  "LIUJIADING_HOHSIN": "25:49",
+                  "TAINAN_HOHSIN": "25:56"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "01:32",
+                  "MADOU": "03:42",
+                  "YONGKANG_HOHSIN": "04:00",
+                  "LIUJIADING_HOHSIN": "04:15",
+                  "TAINAN_HOHSIN": "04:21"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "02:32",
+                  "MADOU": "04:43",
+                  "YONGKANG_HOHSIN": "05:01",
+                  "LIUJIADING_HOHSIN": "05:16",
+                  "TAINAN_HOHSIN": "05:22"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "04:35",
+                  "MADOU": "06:48",
+                  "YONGKANG_HOHSIN": "07:08",
+                  "LIUJIADING_HOHSIN": "07:24",
+                  "TAINAN_HOHSIN": "07:32"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "07:27",
+                  "MADOU": "09:51",
+                  "YONGKANG_HOHSIN": "10:13",
+                  "LIUJIADING_HOHSIN": "10:30",
+                  "TAINAN_HOHSIN": "10:39"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "08:54",
+                  "MADOU": "11:19",
+                  "YONGKANG_HOHSIN": "11:43",
+                  "LIUJIADING_HOHSIN": "12:00",
+                  "TAINAN_HOHSIN": "12:09"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "14:26",
+                  "MADOU": "16:55",
+                  "YONGKANG_HOHSIN": "17:21",
+                  "LIUJIADING_HOHSIN": "17:45",
+                  "TAINAN_HOHSIN": "17:54"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "18:06",
+                  "MADOU": "20:29",
+                  "YONGKANG_HOHSIN": "20:50",
+                  "LIUJIADING_HOHSIN": "21:07",
+                  "TAINAN_HOHSIN": "21:16"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "22:46",
+                  "MADOU": "25:07",
+                  "YONGKANG_HOHSIN": "25:25",
+                  "LIUJIADING_HOHSIN": "25:40",
+                  "TAINAN_HOHSIN": "25:47"
+                }
+              },
+              {
+                "days": [
+                  "THU"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "19:59",
+                  "MADOU": "22:18",
+                  "YONGKANG_HOHSIN": "22:38",
+                  "LIUJIADING_HOHSIN": "22:54",
+                  "TAINAN_HOHSIN": "23:01"
+                }
+              },
+              {
+                "days": [
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "SAT"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "14:46",
+                  "MADOU": "17:15",
+                  "YONGKANG_HOHSIN": "17:44",
+                  "LIUJIADING_HOHSIN": "18:08",
+                  "TAINAN_HOHSIN": "18:17"
+                }
+              },
+              {
+                "days": [
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "SUN"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "05:58",
+                  "MADOU": "08:12",
+                  "YONGKANG_HOHSIN": "08:34",
+                  "LIUJIADING_HOHSIN": "08:49",
+                  "TAINAN_HOHSIN": "08:57"
+                }
+              },
+              {
+                "days": [
+                  "TUE",
+                  "WED",
+                  "THU"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "00:56",
+                  "MADOU": "03:09",
+                  "YONGKANG_HOHSIN": "03:27",
+                  "LIUJIADING_HOHSIN": "03:42",
+                  "TAINAN_HOHSIN": "03:48"
+                }
+              },
+              {
+                "days": [
+                  "TUE",
+                  "WED",
+                  "THU"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "02:16",
+                  "MADOU": "04:27",
+                  "YONGKANG_HOHSIN": "04:45",
+                  "LIUJIADING_HOHSIN": "05:00",
+                  "TAINAN_HOHSIN": "05:06"
+                }
+              },
+              {
+                "days": [
+                  "TUE",
+                  "WED",
+                  "THU"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "03:55",
+                  "MADOU": "06:07",
+                  "YONGKANG_HOHSIN": "06:27",
+                  "LIUJIADING_HOHSIN": "06:42",
+                  "TAINAN_HOHSIN": "06:49"
+                }
+              },
+              {
+                "days": [
+                  "TUE",
+                  "WED",
+                  "THU"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "08:24",
+                  "MADOU": "10:49",
+                  "YONGKANG_HOHSIN": "11:12",
+                  "LIUJIADING_HOHSIN": "11:29",
+                  "TAINAN_HOHSIN": "11:38"
+                }
+              },
+              {
+                "days": [
+                  "TUE",
+                  "WED",
+                  "THU"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "09:52",
+                  "MADOU": "12:22",
+                  "YONGKANG_HOHSIN": "12:45",
+                  "LIUJIADING_HOHSIN": "13:01",
+                  "TAINAN_HOHSIN": "13:10"
+                }
+              }
+            ]
+          },
+          {
+            "id": "7500_THB7500T1_25_TIMES",
+            "stops": [
+              "TAINAN_HOHSIN",
+              "YONGKANG_HOHSIN",
+              "HOHSIN_HSINCHU"
+            ],
+            "timeKind": "STOP_TIME",
+            "trips": [
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "19:46",
+                  "YONGKANG_HOHSIN": "20:08",
+                  "HOHSIN_HSINCHU": "22:53"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "TAINAN_HOHSIN": "20:46",
+                  "YONGKANG_HOHSIN": "21:07",
+                  "HOHSIN_HSINCHU": "23:38"
+                }
+              }
+            ]
+          },
+          {
+            "id": "7500_THB7500T2_25_TIMES",
+            "stops": [
+              "HOHSIN_HSINCHU",
+              "YONGKANG_HOHSIN",
+              "LIUJIADING_HOHSIN",
+              "TAINAN_HOHSIN"
+            ],
+            "timeKind": "STOP_TIME",
+            "trips": [
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "18:39",
+                  "YONGKANG_HOHSIN": "21:24",
+                  "LIUJIADING_HOHSIN": "21:42",
+                  "TAINAN_HOHSIN": "21:52"
+                }
+              },
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "19:43",
+                  "YONGKANG_HOHSIN": "22:24",
+                  "LIUJIADING_HOHSIN": "22:41",
+                  "TAINAN_HOHSIN": "22:49"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "HOHSIN_HSINCHU": "14:59",
+                  "YONGKANG_HOHSIN": "17:35",
+                  "LIUJIADING_HOHSIN": "17:53",
+                  "TAINAN_HOHSIN": "18:01"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "dataAsOf": "2026-12-22T03:18:25+08:00"
+    }
+  }
 }

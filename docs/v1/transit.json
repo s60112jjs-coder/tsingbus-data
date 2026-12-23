@@ -597,8 +597,8 @@
                 "JINGMEI": "19:21",
                 "DAPINGLIN": "19:24",
                 "XIAOBITAN": "19:34",
-                "NTHU_NORTH_GATE": "20:50",
-                "HSINCHU_BUS_STATION": "20:59"
+                "NTHU_NORTH_GATE": "20:51",
+                "HSINCHU_BUS_STATION": "21:00"
               }
             },
             {
@@ -672,8 +672,8 @@
                 "JINGMEI": "18:52",
                 "DAPINGLIN": "18:56",
                 "XIAOBITAN": "19:08",
-                "NTHU_NORTH_GATE": "20:24",
-                "HSINCHU_BUS_STATION": "20:33"
+                "NTHU_NORTH_GATE": "20:25",
+                "HSINCHU_BUS_STATION": "20:34"
               }
             },
             {
@@ -1011,7 +1011,7 @@
                 "DAPINGLIN": "07:29",
                 "XIAOBITAN": "07:37",
                 "NTHU_NORTH_GATE": "09:09",
-                "HSINCHU_BUS_STATION": "09:18"
+                "HSINCHU_BUS_STATION": "09:19"
               }
             },
             {
@@ -1087,8 +1087,8 @@
                 "JINGMEI": "19:41",
                 "DAPINGLIN": "19:44",
                 "XIAOBITAN": "19:54",
-                "NTHU_NORTH_GATE": "21:09",
-                "HSINCHU_BUS_STATION": "21:16"
+                "NTHU_NORTH_GATE": "21:10",
+                "HSINCHU_BUS_STATION": "21:17"
               }
             },
             {
@@ -1141,8 +1141,8 @@
                 "JINGMEI": "19:13",
                 "DAPINGLIN": "19:16",
                 "XIAOBITAN": "19:26",
-                "NTHU_NORTH_GATE": "20:42",
-                "HSINCHU_BUS_STATION": "20:51"
+                "NTHU_NORTH_GATE": "20:43",
+                "HSINCHU_BUS_STATION": "20:52"
               }
             },
             {
@@ -1173,7 +1173,7 @@
                 "DAPINGLIN": "07:19",
                 "XIAOBITAN": "07:27",
                 "NTHU_NORTH_GATE": "09:00",
-                "HSINCHU_BUS_STATION": "09:09"
+                "HSINCHU_BUS_STATION": "09:10"
               }
             },
             {
@@ -1203,7 +1203,7 @@
                 "DAPINGLIN": "07:49",
                 "XIAOBITAN": "07:57",
                 "NTHU_NORTH_GATE": "09:26",
-                "HSINCHU_BUS_STATION": "09:35"
+                "HSINCHU_BUS_STATION": "09:36"
               }
             },
             {
@@ -1262,8 +1262,8 @@
                 "JINGMEI": "19:02",
                 "DAPINGLIN": "19:05",
                 "XIAOBITAN": "19:15",
-                "NTHU_NORTH_GATE": "20:31",
-                "HSINCHU_BUS_STATION": "20:40"
+                "NTHU_NORTH_GATE": "20:32",
+                "HSINCHU_BUS_STATION": "20:41"
               }
             },
             {
@@ -1354,12 +1354,12 @@
               "times": {
                 "HSINCHU_BUS_STATION": "18:00",
                 "NTHU_NORTH_GATE": "18:09",
-                "XIAOBITAN": "19:38",
-                "DAPINGLIN": "19:46",
-                "JINGMEI": "19:49",
-                "GONGGUAN": "19:56",
-                "NTU": "19:59",
-                "RENAI_DUNHUA": "20:08"
+                "XIAOBITAN": "19:37",
+                "DAPINGLIN": "19:45",
+                "JINGMEI": "19:48",
+                "GONGGUAN": "19:55",
+                "NTU": "19:58",
+                "RENAI_DUNHUA": "20:07"
               }
             },
             {
@@ -1425,7 +1425,7 @@
                 "JINGMEI": "07:28",
                 "GONGGUAN": "07:35",
                 "NTU": "07:38",
-                "RENAI_DUNHUA": "07:49"
+                "RENAI_DUNHUA": "07:48"
               }
             },
             {
@@ -1467,7 +1467,7 @@
                 "JINGMEI": "11:41",
                 "GONGGUAN": "11:48",
                 "NTU": "11:52",
-                "RENAI_DUNHUA": "12:02"
+                "RENAI_DUNHUA": "12:03"
               }
             },
             {
@@ -1488,7 +1488,7 @@
                 "JINGMEI": "12:35",
                 "GONGGUAN": "12:42",
                 "NTU": "12:46",
-                "RENAI_DUNHUA": "12:56"
+                "RENAI_DUNHUA": "12:57"
               }
             },
             {
@@ -1627,13 +1627,13 @@
               ],
               "times": {
                 "HSINCHU_BUS_STATION": "08:00",
-                "NTHU_NORTH_GATE": "08:11",
-                "XIAOBITAN": "09:42",
-                "DAPINGLIN": "09:51",
-                "JINGMEI": "09:54",
-                "GONGGUAN": "10:01",
-                "NTU": "10:05",
-                "RENAI_DUNHUA": "10:14"
+                "NTHU_NORTH_GATE": "08:12",
+                "XIAOBITAN": "09:44",
+                "DAPINGLIN": "09:53",
+                "JINGMEI": "09:56",
+                "GONGGUAN": "10:03",
+                "NTU": "10:07",
+                "RENAI_DUNHUA": "10:16"
               }
             },
             {
@@ -1731,7 +1731,7 @@
                 "JINGMEI": "07:05",
                 "GONGGUAN": "07:12",
                 "NTU": "07:15",
-                "RENAI_DUNHUA": "07:26"
+                "RENAI_DUNHUA": "07:25"
               }
             },
             {
@@ -1783,12 +1783,12 @@
               "times": {
                 "HSINCHU_BUS_STATION": "18:30",
                 "NTHU_NORTH_GATE": "18:39",
-                "XIAOBITAN": "20:08",
-                "DAPINGLIN": "20:16",
-                "JINGMEI": "20:18",
-                "GONGGUAN": "20:25",
-                "NTU": "20:28",
-                "RENAI_DUNHUA": "20:37"
+                "XIAOBITAN": "20:07",
+                "DAPINGLIN": "20:15",
+                "JINGMEI": "20:17",
+                "GONGGUAN": "20:24",
+                "NTU": "20:27",
+                "RENAI_DUNHUA": "20:36"
               }
             },
             {
@@ -1837,12 +1837,12 @@
               "times": {
                 "HSINCHU_BUS_STATION": "17:50",
                 "NTHU_NORTH_GATE": "18:00",
-                "XIAOBITAN": "19:34",
-                "DAPINGLIN": "19:42",
-                "JINGMEI": "19:45",
-                "GONGGUAN": "19:52",
-                "NTU": "19:55",
-                "RENAI_DUNHUA": "20:04"
+                "XIAOBITAN": "19:33",
+                "DAPINGLIN": "19:41",
+                "JINGMEI": "19:44",
+                "GONGGUAN": "19:51",
+                "NTU": "19:54",
+                "RENAI_DUNHUA": "20:03"
               }
             },
             {
@@ -1960,12 +1960,12 @@
               "times": {
                 "HSINCHU_BUS_STATION": "18:20",
                 "NTHU_NORTH_GATE": "18:29",
-                "XIAOBITAN": "19:58",
-                "DAPINGLIN": "20:06",
-                "JINGMEI": "20:08",
-                "GONGGUAN": "20:15",
-                "NTU": "20:18",
-                "RENAI_DUNHUA": "20:27"
+                "XIAOBITAN": "19:57",
+                "DAPINGLIN": "20:05",
+                "JINGMEI": "20:07",
+                "GONGGUAN": "20:14",
+                "NTU": "20:17",
+                "RENAI_DUNHUA": "20:26"
               }
             },
             {
@@ -2144,7 +2144,7 @@
               "times": {
                 "HSINCHU_TRA": "10:53",
                 "NTHU_NORTH_GATE": "11:03",
-                "HSR_HSINCHU": "11:26"
+                "HSR_HSINCHU": "11:28"
               }
             },
             {
@@ -2160,7 +2160,7 @@
               "times": {
                 "HSINCHU_TRA": "11:33",
                 "NTHU_NORTH_GATE": "11:44",
-                "HSR_HSINCHU": "12:08"
+                "HSR_HSINCHU": "12:10"
               }
             },
             {
@@ -2208,7 +2208,7 @@
               "times": {
                 "HSINCHU_TRA": "13:33",
                 "NTHU_NORTH_GATE": "13:45",
-                "HSR_HSINCHU": "14:08"
+                "HSR_HSINCHU": "14:09"
               }
             },
             {
@@ -2224,7 +2224,7 @@
               "times": {
                 "HSINCHU_TRA": "14:13",
                 "NTHU_NORTH_GATE": "14:23",
-                "HSR_HSINCHU": "14:46"
+                "HSR_HSINCHU": "14:47"
               }
             },
             {
@@ -2666,8 +2666,8 @@
               ],
               "times": {
                 "HSR_HSINCHU": "18:50",
-                "NTHU_NORTH_GATE": "19:16",
-                "HSINCHU_TRA": "19:24"
+                "NTHU_NORTH_GATE": "19:17",
+                "HSINCHU_TRA": "19:25"
               }
             },
             {
@@ -2831,8 +2831,8 @@
               ],
               "times": {
                 "TAIPEI_BUS_STATION": "15:25",
-                "NTHU_NORTH_GATE": "16:33",
-                "HSINCHU_BUS_STATION": "16:42"
+                "NTHU_NORTH_GATE": "16:32",
+                "HSINCHU_BUS_STATION": "16:41"
               }
             },
             {
@@ -3161,21 +3161,21 @@
                 "HSINCHU_BUS_STATION": "09:00",
                 "NTHU_NORTH_GATE": "09:07",
                 "ZHONGQING_INTERCHANGE": "10:15",
-                "SHUINAN_TRANSFER": "10:18",
-                "MAOYI_SAN_CUN": "10:23",
-                "DINGCHENPING": "10:25",
-                "CHENPING": "10:26",
-                "SHUINAN_DADE_JHS": "10:27",
-                "WENXIN_ZHONGQING_MRT": "10:30",
-                "XIAOMING_GIRLS_HS": "10:31",
-                "ZHONGQING_ZHONGMING": "10:34",
-                "ZHONGQING_JIANXING": "10:35",
-                "TAICHUNG_SECOND_HS": "10:36",
-                "WUQUAN_XUESHI": "10:39",
-                "JUGUANG_NEW_VILLAGE": "10:40",
-                "TAICHUNG_FIRST_HS": "10:42",
-                "TAICHUNG_PARK_SHUANGSHI": "10:44",
-                "TAICHUNG_TRANSFER_CENTER": "10:45"
+                "SHUINAN_TRANSFER": "10:17",
+                "MAOYI_SAN_CUN": "10:22",
+                "DINGCHENPING": "10:24",
+                "CHENPING": "10:25",
+                "SHUINAN_DADE_JHS": "10:26",
+                "WENXIN_ZHONGQING_MRT": "10:29",
+                "XIAOMING_GIRLS_HS": "10:30",
+                "ZHONGQING_ZHONGMING": "10:33",
+                "ZHONGQING_JIANXING": "10:34",
+                "TAICHUNG_SECOND_HS": "10:35",
+                "WUQUAN_XUESHI": "10:38",
+                "JUGUANG_NEW_VILLAGE": "10:39",
+                "TAICHUNG_FIRST_HS": "10:41",
+                "TAICHUNG_PARK_SHUANGSHI": "10:43",
+                "TAICHUNG_TRANSFER_CENTER": "10:44"
               }
             },
             {
@@ -3373,11 +3373,11 @@
               ],
               "times": {
                 "TAICHUNG_TRANSFER_CENTER": "06:30",
-                "ZHONGSHAN_AGENCY": "06:37",
-                "SHUINAN_STATION": "06:49",
-                "SHUINAN_TRANSFER": "07:02",
-                "NTHU_NORTH_GATE": "08:20",
-                "HSINCHU_BUS_STATION": "08:30"
+                "ZHONGSHAN_AGENCY": "06:36",
+                "SHUINAN_STATION": "06:48",
+                "SHUINAN_TRANSFER": "07:01",
+                "NTHU_NORTH_GATE": "08:19",
+                "HSINCHU_BUS_STATION": "08:29"
               }
             },
             {
@@ -3745,16 +3745,16 @@
                 "DINGCHENPING": "17:06",
                 "CHENPING": "17:07",
                 "SHUINAN_DADE_JHS": "17:08",
-                "WENXIN_ZHONGQING_MRT": "17:12",
-                "XIAOMING_GIRLS_HS": "17:14",
-                "ZHONGQING_ZHONGMING": "17:18",
-                "ZHONGQING_JIANXING": "17:19",
-                "TAICHUNG_SECOND_HS": "17:21",
-                "WUQUAN_XUESHI": "17:24",
-                "JUGUANG_NEW_VILLAGE": "17:27",
-                "TAICHUNG_FIRST_HS": "17:30",
-                "TAICHUNG_PARK_SHUANGSHI": "17:33",
-                "TAICHUNG_TRANSFER_CENTER": "17:35"
+                "WENXIN_ZHONGQING_MRT": "17:13",
+                "XIAOMING_GIRLS_HS": "17:15",
+                "ZHONGQING_ZHONGMING": "17:19",
+                "ZHONGQING_JIANXING": "17:20",
+                "TAICHUNG_SECOND_HS": "17:22",
+                "WUQUAN_XUESHI": "17:25",
+                "JUGUANG_NEW_VILLAGE": "17:28",
+                "TAICHUNG_FIRST_HS": "17:31",
+                "TAICHUNG_PARK_SHUANGSHI": "17:34",
+                "TAICHUNG_TRANSFER_CENTER": "17:36"
               }
             },
             {
@@ -3776,16 +3776,16 @@
                 "DINGCHENPING": "17:48",
                 "CHENPING": "17:49",
                 "SHUINAN_DADE_JHS": "17:50",
-                "WENXIN_ZHONGQING_MRT": "17:54",
-                "XIAOMING_GIRLS_HS": "17:56",
-                "ZHONGQING_ZHONGMING": "18:00",
-                "ZHONGQING_JIANXING": "18:01",
-                "TAICHUNG_SECOND_HS": "18:02",
-                "WUQUAN_XUESHI": "18:05",
-                "JUGUANG_NEW_VILLAGE": "18:07",
-                "TAICHUNG_FIRST_HS": "18:10",
-                "TAICHUNG_PARK_SHUANGSHI": "18:12",
-                "TAICHUNG_TRANSFER_CENTER": "18:13"
+                "WENXIN_ZHONGQING_MRT": "17:55",
+                "XIAOMING_GIRLS_HS": "17:57",
+                "ZHONGQING_ZHONGMING": "18:01",
+                "ZHONGQING_JIANXING": "18:02",
+                "TAICHUNG_SECOND_HS": "18:03",
+                "WUQUAN_XUESHI": "18:06",
+                "JUGUANG_NEW_VILLAGE": "18:08",
+                "TAICHUNG_FIRST_HS": "18:11",
+                "TAICHUNG_PARK_SHUANGSHI": "18:13",
+                "TAICHUNG_TRANSFER_CENTER": "18:14"
               }
             },
             {
@@ -3922,16 +3922,16 @@
                 "DINGCHENPING": "17:28",
                 "CHENPING": "17:29",
                 "SHUINAN_DADE_JHS": "17:30",
-                "WENXIN_ZHONGQING_MRT": "17:34",
-                "XIAOMING_GIRLS_HS": "17:36",
-                "ZHONGQING_ZHONGMING": "17:40",
-                "ZHONGQING_JIANXING": "17:41",
-                "TAICHUNG_SECOND_HS": "17:43",
-                "WUQUAN_XUESHI": "17:46",
-                "JUGUANG_NEW_VILLAGE": "17:49",
-                "TAICHUNG_FIRST_HS": "17:52",
-                "TAICHUNG_PARK_SHUANGSHI": "17:55",
-                "TAICHUNG_TRANSFER_CENTER": "17:57"
+                "WENXIN_ZHONGQING_MRT": "17:35",
+                "XIAOMING_GIRLS_HS": "17:37",
+                "ZHONGQING_ZHONGMING": "17:41",
+                "ZHONGQING_JIANXING": "17:42",
+                "TAICHUNG_SECOND_HS": "17:44",
+                "WUQUAN_XUESHI": "17:47",
+                "JUGUANG_NEW_VILLAGE": "17:50",
+                "TAICHUNG_FIRST_HS": "17:53",
+                "TAICHUNG_PARK_SHUANGSHI": "17:56",
+                "TAICHUNG_TRANSFER_CENTER": "17:58"
               }
             },
             {
@@ -4187,8 +4187,8 @@
                 "ZHONGSHAN_AGENCY": "16:27",
                 "SHUINAN_STATION": "16:44",
                 "SHUINAN_TRANSFER": "16:54",
-                "NTHU_NORTH_GATE": "18:07",
-                "HSINCHU_BUS_STATION": "18:18"
+                "NTHU_NORTH_GATE": "18:06",
+                "HSINCHU_BUS_STATION": "18:17"
               }
             },
             {
@@ -4270,8 +4270,8 @@
               "times": {
                 "SHUINAN_STATION": "06:41",
                 "SHUINAN_TRANSFER": "06:50",
-                "NTHU_NORTH_GATE": "08:14",
-                "HSINCHU_BUS_STATION": "08:25"
+                "NTHU_NORTH_GATE": "08:12",
+                "HSINCHU_BUS_STATION": "08:23"
               },
               "serviceExceptions": [
                 {
@@ -4489,7 +4489,7 @@
               ],
               "times": {
                 "NTHU_NORTH_GATE": "11:13",
-                "HSINCHU_TRA": "11:29"
+                "HSINCHU_TRA": "11:30"
               }
             },
             {
@@ -4712,8 +4712,8 @@
               ],
               "times": {
                 "TAIPEI_BUS_STATION": "23:00",
-                "NTHU_NORTH_GATE": "24:01",
-                "HSINCHU_BUS_STATION": "24:09"
+                "NTHU_NORTH_GATE": "24:02",
+                "HSINCHU_BUS_STATION": "24:10"
               }
             },
             {
@@ -4728,8 +4728,8 @@
               ],
               "times": {
                 "TAIPEI_BUS_STATION": "23:30",
-                "NTHU_NORTH_GATE": "24:31",
-                "HSINCHU_BUS_STATION": "24:39"
+                "NTHU_NORTH_GATE": "24:32",
+                "HSINCHU_BUS_STATION": "24:40"
               }
             },
             {
@@ -6159,8 +6159,8 @@
                 "FRI"
               ],
               "times": {
-                "NTHU_NORTH_GATE": "05:48",
-                "HSINCHU_TRA_ZHONGZHENG": "06:00"
+                "NTHU_NORTH_GATE": "05:47",
+                "HSINCHU_TRA_ZHONGZHENG": "05:59"
               }
             },
             {
@@ -6585,8 +6585,8 @@
                 "SUN"
               ],
               "times": {
-                "NTHU_NORTH_GATE": "05:58",
-                "HSINCHU_TRA_ZHONGZHENG": "06:07"
+                "NTHU_NORTH_GATE": "05:57",
+                "HSINCHU_TRA_ZHONGZHENG": "06:06"
               }
             },
             {
@@ -6860,7 +6860,14 @@
                 "YONGKANG_HOHSIN": "20:05",
                 "XINYING": "20:36",
                 "HOHSIN_HSINCHU": "23:02"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -6871,7 +6878,14 @@
                 "YONGKANG_HOHSIN": "21:05",
                 "XINYING": "21:34",
                 "HOHSIN_HSINCHU": "23:52"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             }
           ]
         },
@@ -6896,7 +6910,14 @@
                 "YONGKANG_HOHSIN": "21:34",
                 "LIUJIADING_HOHSIN": "21:51",
                 "TAINAN_HOHSIN": "22:00"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             }
           ]
         },
@@ -6919,7 +6940,14 @@
                 "YONGKANG_HOHSIN": "07:39",
                 "MADOU": "08:02",
                 "HOHSIN_HSINCHU": "10:28"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -6930,7 +6958,14 @@
                 "YONGKANG_HOHSIN": "20:07",
                 "MADOU": "20:28",
                 "HOHSIN_HSINCHU": "22:51"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -6941,7 +6976,14 @@
                 "YONGKANG_HOHSIN": "23:17",
                 "MADOU": "23:37",
                 "HOHSIN_HSINCHU": "26:01"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -6955,7 +6997,14 @@
                 "YONGKANG_HOHSIN": "21:56",
                 "MADOU": "22:17",
                 "HOHSIN_HSINCHU": "24:41"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -6967,7 +7016,14 @@
                 "YONGKANG_HOHSIN": "20:56",
                 "MADOU": "21:17",
                 "HOHSIN_HSINCHU": "23:34"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -6979,7 +7035,14 @@
                 "YONGKANG_HOHSIN": "01:53",
                 "MADOU": "02:12",
                 "HOHSIN_HSINCHU": "04:25"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -6996,7 +7059,14 @@
                 "YONGKANG_HOHSIN": "09:56",
                 "MADOU": "10:19",
                 "HOHSIN_HSINCHU": "12:46"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7013,7 +7083,14 @@
                 "YONGKANG_HOHSIN": "10:57",
                 "MADOU": "11:21",
                 "HOHSIN_HSINCHU": "13:48"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7030,7 +7107,14 @@
                 "YONGKANG_HOHSIN": "11:56",
                 "MADOU": "12:19",
                 "HOHSIN_HSINCHU": "14:49"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7046,7 +7130,14 @@
                 "YONGKANG_HOHSIN": "12:55",
                 "MADOU": "13:17",
                 "HOHSIN_HSINCHU": "15:53"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7062,7 +7153,14 @@
                 "YONGKANG_HOHSIN": "18:00",
                 "MADOU": "18:22",
                 "HOHSIN_HSINCHU": "20:47"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7078,7 +7176,14 @@
                 "YONGKANG_HOHSIN": "08:58",
                 "MADOU": "09:21",
                 "HOHSIN_HSINCHU": "11:48"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7093,7 +7198,14 @@
                 "YONGKANG_HOHSIN": "04:57",
                 "MADOU": "05:16",
                 "HOHSIN_HSINCHU": "07:33"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7108,7 +7220,14 @@
                 "YONGKANG_HOHSIN": "06:55",
                 "MADOU": "07:16",
                 "HOHSIN_HSINCHU": "09:39"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7123,7 +7242,14 @@
                 "YONGKANG_HOHSIN": "13:56",
                 "MADOU": "14:18",
                 "HOHSIN_HSINCHU": "17:01"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7138,7 +7264,14 @@
                 "YONGKANG_HOHSIN": "14:57",
                 "MADOU": "15:19",
                 "HOHSIN_HSINCHU": "17:58"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7153,7 +7286,14 @@
                 "YONGKANG_HOHSIN": "15:57",
                 "MADOU": "16:19",
                 "HOHSIN_HSINCHU": "19:02"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7168,7 +7308,14 @@
                 "YONGKANG_HOHSIN": "16:58",
                 "MADOU": "17:20",
                 "HOHSIN_HSINCHU": "19:52"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7183,7 +7330,14 @@
                 "YONGKANG_HOHSIN": "18:58",
                 "MADOU": "19:20",
                 "HOHSIN_HSINCHU": "21:43"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7198,7 +7352,14 @@
                 "YONGKANG_HOHSIN": "19:57",
                 "MADOU": "20:19",
                 "HOHSIN_HSINCHU": "22:42"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7213,7 +7374,14 @@
                 "YONGKANG_HOHSIN": "07:59",
                 "MADOU": "08:22",
                 "HOHSIN_HSINCHU": "10:48"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7227,7 +7395,14 @@
                 "YONGKANG_HOHSIN": "22:19",
                 "MADOU": "22:39",
                 "HOHSIN_HSINCHU": "25:03"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7238,7 +7413,14 @@
                 "YONGKANG_HOHSIN": "00:47",
                 "MADOU": "01:06",
                 "HOHSIN_HSINCHU": "03:19"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7249,7 +7431,14 @@
                 "YONGKANG_HOHSIN": "02:17",
                 "MADOU": "02:36",
                 "HOHSIN_HSINCHU": "04:49"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7260,7 +7449,14 @@
                 "YONGKANG_HOHSIN": "03:37",
                 "MADOU": "03:56",
                 "HOHSIN_HSINCHU": "06:08"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7272,7 +7468,152 @@
                 "YONGKANG_HOHSIN": "22:55",
                 "MADOU": "23:15",
                 "HOHSIN_HSINCHU": "25:39"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "01:00",
+                "YONGKANG_HOHSIN": "01:17",
+                "MADOU": "01:36",
+                "HOHSIN_HSINCHU": "03:49"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "02:20",
+                "YONGKANG_HOHSIN": "02:37",
+                "MADOU": "02:56",
+                "HOHSIN_HSINCHU": "05:09"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "05:20",
+                "YONGKANG_HOHSIN": "05:38",
+                "MADOU": "05:57",
+                "HOHSIN_HSINCHU": "08:14"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "13:56",
+                "YONGKANG_HOHSIN": "14:16",
+                "MADOU": "14:38",
+                "HOHSIN_HSINCHU": "17:21"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "15:16",
+                "YONGKANG_HOHSIN": "15:37",
+                "MADOU": "15:59",
+                "HOHSIN_HSINCHU": "18:38"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "17:56",
+                "YONGKANG_HOHSIN": "18:20",
+                "MADOU": "18:42",
+                "HOHSIN_HSINCHU": "21:07"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7283,7 +7624,14 @@
                 "YONGKANG_HOHSIN": "00:37",
                 "MADOU": "00:56",
                 "HOHSIN_HSINCHU": "03:09"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7294,7 +7642,14 @@
                 "YONGKANG_HOHSIN": "02:53",
                 "MADOU": "03:12",
                 "HOHSIN_HSINCHU": "05:24"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7305,7 +7660,14 @@
                 "YONGKANG_HOHSIN": "03:53",
                 "MADOU": "04:12",
                 "HOHSIN_HSINCHU": "06:24"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7316,7 +7678,14 @@
                 "YONGKANG_HOHSIN": "04:53",
                 "MADOU": "05:12",
                 "HOHSIN_HSINCHU": "07:29"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7327,7 +7696,14 @@
                 "YONGKANG_HOHSIN": "05:54",
                 "MADOU": "06:13",
                 "HOHSIN_HSINCHU": "08:36"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7338,7 +7714,14 @@
                 "YONGKANG_HOHSIN": "07:05",
                 "MADOU": "07:28",
                 "HOHSIN_HSINCHU": "09:51"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7349,7 +7732,14 @@
                 "YONGKANG_HOHSIN": "08:09",
                 "MADOU": "08:32",
                 "HOHSIN_HSINCHU": "10:58"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7360,7 +7750,14 @@
                 "YONGKANG_HOHSIN": "09:18",
                 "MADOU": "09:41",
                 "HOHSIN_HSINCHU": "12:08"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7371,40 +7768,277 @@
                 "YONGKANG_HOHSIN": "23:57",
                 "MADOU": "24:17",
                 "HOHSIN_HSINCHU": "26:30"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
                 "SUN"
               ],
               "times": {
-                "TAINAN_HOHSIN": "01:00",
-                "YONGKANG_HOHSIN": "01:17",
-                "MADOU": "01:36",
-                "HOHSIN_HSINCHU": "03:49"
-              }
+                "TAINAN_HOHSIN": "00:20",
+                "YONGKANG_HOHSIN": "00:37",
+                "MADOU": "00:56",
+                "HOHSIN_HSINCHU": "03:09"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
                 "SUN"
               ],
               "times": {
-                "TAINAN_HOHSIN": "02:20",
-                "YONGKANG_HOHSIN": "02:37",
-                "MADOU": "02:56",
-                "HOHSIN_HSINCHU": "05:09"
-              }
+                "TAINAN_HOHSIN": "22:36",
+                "YONGKANG_HOHSIN": "22:55",
+                "MADOU": "23:15",
+                "HOHSIN_HSINCHU": "25:37"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
                 "SUN"
               ],
               "times": {
-                "TAINAN_HOHSIN": "03:40",
-                "YONGKANG_HOHSIN": "03:57",
-                "MADOU": "04:16",
-                "HOHSIN_HSINCHU": "06:28"
-              }
+                "TAINAN_HOHSIN": "01:36",
+                "YONGKANG_HOHSIN": "01:53",
+                "MADOU": "02:12",
+                "HOHSIN_HSINCHU": "04:25"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "02:36",
+                "YONGKANG_HOHSIN": "02:53",
+                "MADOU": "03:12",
+                "HOHSIN_HSINCHU": "05:24"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "03:36",
+                "YONGKANG_HOHSIN": "03:53",
+                "MADOU": "04:12",
+                "HOHSIN_HSINCHU": "06:24"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "04:36",
+                "YONGKANG_HOHSIN": "04:53",
+                "MADOU": "05:12",
+                "HOHSIN_HSINCHU": "07:29"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "05:36",
+                "YONGKANG_HOHSIN": "05:54",
+                "MADOU": "06:13",
+                "HOHSIN_HSINCHU": "08:36"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "06:46",
+                "YONGKANG_HOHSIN": "07:05",
+                "MADOU": "07:28",
+                "HOHSIN_HSINCHU": "09:51"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "07:46",
+                "YONGKANG_HOHSIN": "08:09",
+                "MADOU": "08:32",
+                "HOHSIN_HSINCHU": "10:58"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "08:56",
+                "YONGKANG_HOHSIN": "09:18",
+                "MADOU": "09:41",
+                "HOHSIN_HSINCHU": "12:07"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "23:40",
+                "YONGKANG_HOHSIN": "23:57",
+                "MADOU": "24:17",
+                "HOHSIN_HSINCHU": "26:30"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7415,62 +8049,42 @@
                 "YONGKANG_HOHSIN": "05:18",
                 "MADOU": "05:37",
                 "HOHSIN_HSINCHU": "07:54"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
                 "SUN"
               ],
               "times": {
-                "TAINAN_HOHSIN": "12:46",
-                "YONGKANG_HOHSIN": "13:05",
-                "MADOU": "13:27",
-                "HOHSIN_HSINCHU": "16:03"
-              }
-            },
-            {
-              "days": [
-                "SUN"
-              ],
-              "times": {
-                "TAINAN_HOHSIN": "13:46",
-                "YONGKANG_HOHSIN": "14:06",
-                "MADOU": "14:28",
-                "HOHSIN_HSINCHU": "17:11"
-              }
-            },
-            {
-              "days": [
-                "SUN"
-              ],
-              "times": {
-                "TAINAN_HOHSIN": "18:06",
-                "YONGKANG_HOHSIN": "18:28",
-                "MADOU": "18:50",
-                "HOHSIN_HSINCHU": "21:15"
-              }
-            },
-            {
-              "days": [
-                "SUN"
-              ],
-              "times": {
-                "TAINAN_HOHSIN": "19:06",
-                "YONGKANG_HOHSIN": "19:27",
-                "MADOU": "19:49",
-                "HOHSIN_HSINCHU": "22:12"
-              }
-            },
-            {
-              "days": [
-                "SUN"
-              ],
-              "times": {
-                "TAINAN_HOHSIN": "20:16",
-                "YONGKANG_HOHSIN": "20:36",
-                "MADOU": "20:57",
-                "HOHSIN_HSINCHU": "23:20"
-              }
+                "TAINAN_HOHSIN": "18:46",
+                "YONGKANG_HOHSIN": "19:08",
+                "MADOU": "19:30",
+                "HOHSIN_HSINCHU": "21:53"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7481,7 +8095,327 @@
                 "YONGKANG_HOHSIN": "23:53",
                 "MADOU": "24:13",
                 "HOHSIN_HSINCHU": "26:26"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "01:00",
+                "YONGKANG_HOHSIN": "01:17",
+                "MADOU": "01:36",
+                "HOHSIN_HSINCHU": "03:49"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "02:20",
+                "YONGKANG_HOHSIN": "02:37",
+                "MADOU": "02:56",
+                "HOHSIN_HSINCHU": "05:09"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "03:40",
+                "YONGKANG_HOHSIN": "03:57",
+                "MADOU": "04:16",
+                "HOHSIN_HSINCHU": "06:28"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "05:00",
+                "YONGKANG_HOHSIN": "05:18",
+                "MADOU": "05:37",
+                "HOHSIN_HSINCHU": "07:54"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "12:46",
+                "YONGKANG_HOHSIN": "13:05",
+                "MADOU": "13:27",
+                "HOHSIN_HSINCHU": "16:03"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "13:46",
+                "YONGKANG_HOHSIN": "14:06",
+                "MADOU": "14:28",
+                "HOHSIN_HSINCHU": "17:11"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "18:06",
+                "YONGKANG_HOHSIN": "18:28",
+                "MADOU": "18:50",
+                "HOHSIN_HSINCHU": "21:15"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "19:06",
+                "YONGKANG_HOHSIN": "19:27",
+                "MADOU": "19:49",
+                "HOHSIN_HSINCHU": "22:12"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "20:16",
+                "YONGKANG_HOHSIN": "20:36",
+                "MADOU": "20:57",
+                "HOHSIN_HSINCHU": "23:20"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "23:36",
+                "YONGKANG_HOHSIN": "23:53",
+                "MADOU": "24:13",
+                "HOHSIN_HSINCHU": "26:26"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SAT"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "20:36",
+                "YONGKANG_HOHSIN": "20:56",
+                "MADOU": "21:17",
+                "HOHSIN_HSINCHU": "23:34"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SAT"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "23:00",
+                "YONGKANG_HOHSIN": "23:17",
+                "MADOU": "23:37",
+                "HOHSIN_HSINCHU": "25:59"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "21:36",
+                "YONGKANG_HOHSIN": "21:56",
+                "MADOU": "22:17",
+                "HOHSIN_HSINCHU": "24:39"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "07:16",
+                "YONGKANG_HOHSIN": "07:39",
+                "MADOU": "08:02",
+                "HOHSIN_HSINCHU": "10:28"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "19:46",
+                "YONGKANG_HOHSIN": "20:07",
+                "MADOU": "20:28",
+                "HOHSIN_HSINCHU": "22:51"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7495,7 +8429,14 @@
                 "YONGKANG_HOHSIN": "00:17",
                 "MADOU": "00:36",
                 "HOHSIN_HSINCHU": "02:49"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7509,7 +8450,14 @@
                 "YONGKANG_HOHSIN": "01:57",
                 "MADOU": "02:16",
                 "HOHSIN_HSINCHU": "04:29"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7523,7 +8471,14 @@
                 "YONGKANG_HOHSIN": "03:17",
                 "MADOU": "03:36",
                 "HOHSIN_HSINCHU": "05:48"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7536,7 +8491,564 @@
                 "YONGKANG_HOHSIN": "06:19",
                 "MADOU": "06:40",
                 "HOHSIN_HSINCHU": "09:03"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "16:36",
+                "YONGKANG_HOHSIN": "16:58",
+                "MADOU": "17:20",
+                "HOHSIN_HSINCHU": "19:53"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "07:36",
+                "YONGKANG_HOHSIN": "07:59",
+                "MADOU": "08:22",
+                "HOHSIN_HSINCHU": "10:48"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "13:36",
+                "YONGKANG_HOHSIN": "13:56",
+                "MADOU": "14:18",
+                "HOHSIN_HSINCHU": "17:01"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "14:36",
+                "YONGKANG_HOHSIN": "14:57",
+                "MADOU": "15:19",
+                "HOHSIN_HSINCHU": "17:58"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "15:36",
+                "YONGKANG_HOHSIN": "15:57",
+                "MADOU": "16:19",
+                "HOHSIN_HSINCHU": "19:02"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "18:36",
+                "YONGKANG_HOHSIN": "18:58",
+                "MADOU": "19:20",
+                "HOHSIN_HSINCHU": "21:43"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "19:36",
+                "YONGKANG_HOHSIN": "19:57",
+                "MADOU": "20:19",
+                "HOHSIN_HSINCHU": "22:42"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "06:36",
+                "YONGKANG_HOHSIN": "06:55",
+                "MADOU": "07:16",
+                "HOHSIN_HSINCHU": "09:39"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "08:36",
+                "YONGKANG_HOHSIN": "08:58",
+                "MADOU": "09:21",
+                "HOHSIN_HSINCHU": "11:47"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "11:36",
+                "YONGKANG_HOHSIN": "11:56",
+                "MADOU": "12:19",
+                "HOHSIN_HSINCHU": "14:49"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "12:36",
+                "YONGKANG_HOHSIN": "12:55",
+                "MADOU": "13:17",
+                "HOHSIN_HSINCHU": "15:53"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "09:36",
+                "YONGKANG_HOHSIN": "09:56",
+                "MADOU": "10:19",
+                "HOHSIN_HSINCHU": "12:46"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "10:36",
+                "YONGKANG_HOHSIN": "10:57",
+                "MADOU": "11:21",
+                "HOHSIN_HSINCHU": "13:48"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU",
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "01:40",
+                "YONGKANG_HOHSIN": "01:57",
+                "MADOU": "02:16",
+                "HOHSIN_HSINCHU": "04:29"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU",
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "03:00",
+                "YONGKANG_HOHSIN": "03:17",
+                "MADOU": "03:36",
+                "HOHSIN_HSINCHU": "05:48"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU",
+                "SUN"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "17:36",
+                "YONGKANG_HOHSIN": "18:00",
+                "MADOU": "18:22",
+                "HOHSIN_HSINCHU": "20:47"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "00:00",
+                "YONGKANG_HOHSIN": "00:17",
+                "MADOU": "00:36",
+                "HOHSIN_HSINCHU": "02:49"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "04:40",
+                "YONGKANG_HOHSIN": "04:57",
+                "MADOU": "05:16",
+                "HOHSIN_HSINCHU": "07:33"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "06:00",
+                "YONGKANG_HOHSIN": "06:19",
+                "MADOU": "06:40",
+                "HOHSIN_HSINCHU": "09:03"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED"
+              ],
+              "times": {
+                "TAINAN_HOHSIN": "22:00",
+                "YONGKANG_HOHSIN": "22:19",
+                "MADOU": "22:39",
+                "HOHSIN_HSINCHU": "25:01"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             }
           ]
         },
@@ -7562,7 +9074,14 @@
                 "YONGKANG_HOHSIN": "19:56",
                 "LIUJIADING_HOHSIN": "20:14",
                 "TAINAN_HOHSIN": "20:23"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7574,7 +9093,14 @@
                 "YONGKANG_HOHSIN": "04:04",
                 "LIUJIADING_HOHSIN": "04:19",
                 "TAINAN_HOHSIN": "04:25"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7586,7 +9112,14 @@
                 "YONGKANG_HOHSIN": "05:26",
                 "LIUJIADING_HOHSIN": "05:41",
                 "TAINAN_HOHSIN": "05:47"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7598,7 +9131,14 @@
                 "YONGKANG_HOHSIN": "09:53",
                 "LIUJIADING_HOHSIN": "10:09",
                 "TAINAN_HOHSIN": "10:18"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7610,7 +9150,14 @@
                 "YONGKANG_HOHSIN": "11:33",
                 "LIUJIADING_HOHSIN": "11:50",
                 "TAINAN_HOHSIN": "11:59"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7622,7 +9169,14 @@
                 "YONGKANG_HOHSIN": "17:54",
                 "LIUJIADING_HOHSIN": "18:18",
                 "TAINAN_HOHSIN": "18:27"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7634,7 +9188,14 @@
                 "YONGKANG_HOHSIN": "18:52",
                 "LIUJIADING_HOHSIN": "19:12",
                 "TAINAN_HOHSIN": "19:21"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7646,7 +9207,14 @@
                 "YONGKANG_HOHSIN": "19:26",
                 "LIUJIADING_HOHSIN": "19:44",
                 "TAINAN_HOHSIN": "19:53"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7658,7 +9226,14 @@
                 "YONGKANG_HOHSIN": "20:28",
                 "LIUJIADING_HOHSIN": "20:45",
                 "TAINAN_HOHSIN": "20:54"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7670,7 +9245,14 @@
                 "YONGKANG_HOHSIN": "21:25",
                 "LIUJIADING_HOHSIN": "21:42",
                 "TAINAN_HOHSIN": "21:51"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7685,7 +9267,14 @@
                 "YONGKANG_HOHSIN": "13:00",
                 "LIUJIADING_HOHSIN": "13:16",
                 "TAINAN_HOHSIN": "13:25"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7700,7 +9289,14 @@
                 "YONGKANG_HOHSIN": "14:41",
                 "LIUJIADING_HOHSIN": "14:58",
                 "TAINAN_HOHSIN": "15:07"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7713,7 +9309,14 @@
                 "YONGKANG_HOHSIN": "07:31",
                 "LIUJIADING_HOHSIN": "07:47",
                 "TAINAN_HOHSIN": "07:55"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7726,7 +9329,14 @@
                 "YONGKANG_HOHSIN": "03:54",
                 "LIUJIADING_HOHSIN": "04:09",
                 "TAINAN_HOHSIN": "04:15"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7739,7 +9349,14 @@
                 "YONGKANG_HOHSIN": "04:55",
                 "LIUJIADING_HOHSIN": "05:10",
                 "TAINAN_HOHSIN": "05:16"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7752,7 +9369,14 @@
                 "YONGKANG_HOHSIN": "10:30",
                 "LIUJIADING_HOHSIN": "10:47",
                 "TAINAN_HOHSIN": "10:56"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7767,7 +9391,14 @@
                 "YONGKANG_HOHSIN": "22:21",
                 "LIUJIADING_HOHSIN": "22:37",
                 "TAINAN_HOHSIN": "22:44"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7785,7 +9416,14 @@
                 "YONGKANG_HOHSIN": "15:35",
                 "LIUJIADING_HOHSIN": "15:52",
                 "TAINAN_HOHSIN": "16:01"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7803,7 +9441,14 @@
                 "YONGKANG_HOHSIN": "26:13",
                 "LIUJIADING_HOHSIN": "26:27",
                 "TAINAN_HOHSIN": "26:33"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7821,7 +9466,14 @@
                 "YONGKANG_HOHSIN": "27:01",
                 "LIUJIADING_HOHSIN": "27:16",
                 "TAINAN_HOHSIN": "27:22"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7838,7 +9490,14 @@
                 "YONGKANG_HOHSIN": "24:10",
                 "LIUJIADING_HOHSIN": "24:26",
                 "TAINAN_HOHSIN": "24:33"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7855,7 +9514,14 @@
                 "YONGKANG_HOHSIN": "16:37",
                 "LIUJIADING_HOHSIN": "16:55",
                 "TAINAN_HOHSIN": "17:04"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7871,7 +9537,14 @@
                 "YONGKANG_HOHSIN": "25:15",
                 "LIUJIADING_HOHSIN": "25:30",
                 "TAINAN_HOHSIN": "25:37"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7888,7 +9561,14 @@
                 "YONGKANG_HOHSIN": "13:52",
                 "LIUJIADING_HOHSIN": "14:08",
                 "TAINAN_HOHSIN": "14:17"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7905,7 +9585,14 @@
                 "YONGKANG_HOHSIN": "18:42",
                 "LIUJIADING_HOHSIN": "19:02",
                 "TAINAN_HOHSIN": "19:11"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7921,7 +9608,14 @@
                 "YONGKANG_HOHSIN": "19:46",
                 "LIUJIADING_HOHSIN": "20:04",
                 "TAINAN_HOHSIN": "20:13"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7937,7 +9631,14 @@
                 "YONGKANG_HOHSIN": "20:48",
                 "LIUJIADING_HOHSIN": "21:05",
                 "TAINAN_HOHSIN": "21:14"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7953,7 +9654,14 @@
                 "YONGKANG_HOHSIN": "23:17",
                 "LIUJIADING_HOHSIN": "23:32",
                 "TAINAN_HOHSIN": "23:39"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7968,7 +9676,14 @@
                 "YONGKANG_HOHSIN": "21:35",
                 "LIUJIADING_HOHSIN": "21:52",
                 "TAINAN_HOHSIN": "22:01"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7980,7 +9695,14 @@
                 "YONGKANG_HOHSIN": "06:07",
                 "LIUJIADING_HOHSIN": "06:22",
                 "TAINAN_HOHSIN": "06:29"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -7992,7 +9714,14 @@
                 "YONGKANG_HOHSIN": "08:57",
                 "LIUJIADING_HOHSIN": "09:12",
                 "TAINAN_HOHSIN": "09:20"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8004,7 +9733,14 @@
                 "YONGKANG_HOHSIN": "11:54",
                 "LIUJIADING_HOHSIN": "12:11",
                 "TAINAN_HOHSIN": "12:20"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8016,7 +9752,87 @@
                 "YONGKANG_HOHSIN": "18:05",
                 "LIUJIADING_HOHSIN": "18:25",
                 "TAINAN_HOHSIN": "18:34"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "19:42",
+                "MADOU": "22:01",
+                "YONGKANG_HOHSIN": "22:21",
+                "LIUJIADING_HOHSIN": "22:37",
+                "TAINAN_HOHSIN": "22:44"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "06:38",
+                "MADOU": "08:55",
+                "YONGKANG_HOHSIN": "09:17",
+                "LIUJIADING_HOHSIN": "09:33",
+                "TAINAN_HOHSIN": "09:41"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "09:00",
+                "MADOU": "11:30",
+                "YONGKANG_HOHSIN": "11:54",
+                "LIUJIADING_HOHSIN": "12:11",
+                "TAINAN_HOHSIN": "12:20"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8028,7 +9844,14 @@
                 "YONGKANG_HOHSIN": "05:57",
                 "LIUJIADING_HOHSIN": "06:12",
                 "TAINAN_HOHSIN": "06:19"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8040,7 +9863,14 @@
                 "YONGKANG_HOHSIN": "06:58",
                 "LIUJIADING_HOHSIN": "07:13",
                 "TAINAN_HOHSIN": "07:21"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8052,7 +9882,14 @@
                 "YONGKANG_HOHSIN": "08:02",
                 "LIUJIADING_HOHSIN": "08:17",
                 "TAINAN_HOHSIN": "08:25"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8064,7 +9901,14 @@
                 "YONGKANG_HOHSIN": "09:13",
                 "LIUJIADING_HOHSIN": "09:29",
                 "TAINAN_HOHSIN": "09:37"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8076,7 +9920,14 @@
                 "YONGKANG_HOHSIN": "11:29",
                 "LIUJIADING_HOHSIN": "11:46",
                 "TAINAN_HOHSIN": "11:55"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8088,7 +9939,14 @@
                 "YONGKANG_HOHSIN": "21:43",
                 "LIUJIADING_HOHSIN": "22:00",
                 "TAINAN_HOHSIN": "22:07"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8100,7 +9958,350 @@
                 "YONGKANG_HOHSIN": "25:34",
                 "LIUJIADING_HOHSIN": "25:49",
                 "TAINAN_HOHSIN": "25:56"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "01:26",
+                "MADOU": "03:36",
+                "YONGKANG_HOHSIN": "03:54",
+                "LIUJIADING_HOHSIN": "04:09",
+                "TAINAN_HOHSIN": "04:15"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "02:26",
+                "MADOU": "04:37",
+                "YONGKANG_HOHSIN": "04:55",
+                "LIUJIADING_HOHSIN": "05:10",
+                "TAINAN_HOHSIN": "05:16"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "03:26",
+                "MADOU": "05:38",
+                "YONGKANG_HOHSIN": "05:57",
+                "LIUJIADING_HOHSIN": "06:12",
+                "TAINAN_HOHSIN": "06:19"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "04:25",
+                "MADOU": "06:38",
+                "YONGKANG_HOHSIN": "06:58",
+                "LIUJIADING_HOHSIN": "07:13",
+                "TAINAN_HOHSIN": "07:21"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "05:26",
+                "MADOU": "07:40",
+                "YONGKANG_HOHSIN": "08:02",
+                "LIUJIADING_HOHSIN": "08:17",
+                "TAINAN_HOHSIN": "08:25"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "06:34",
+                "MADOU": "08:51",
+                "YONGKANG_HOHSIN": "09:13",
+                "LIUJIADING_HOHSIN": "09:29",
+                "TAINAN_HOHSIN": "09:37"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "07:43",
+                "MADOU": "10:07",
+                "YONGKANG_HOHSIN": "10:30",
+                "LIUJIADING_HOHSIN": "10:47",
+                "TAINAN_HOHSIN": "10:56"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "08:40",
+                "MADOU": "11:05",
+                "YONGKANG_HOHSIN": "11:29",
+                "LIUJIADING_HOHSIN": "11:46",
+                "TAINAN_HOHSIN": "11:55"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "19:03",
+                "MADOU": "21:22",
+                "YONGKANG_HOHSIN": "21:43",
+                "LIUJIADING_HOHSIN": "22:00",
+                "TAINAN_HOHSIN": "22:07"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "22:55",
+                "MADOU": "25:12",
+                "YONGKANG_HOHSIN": "25:31",
+                "LIUJIADING_HOHSIN": "25:46",
+                "TAINAN_HOHSIN": "25:53"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "04:15",
+                "MADOU": "06:28",
+                "YONGKANG_HOHSIN": "06:48",
+                "LIUJIADING_HOHSIN": "07:03",
+                "TAINAN_HOHSIN": "07:11"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "05:36",
+                "MADOU": "07:50",
+                "YONGKANG_HOHSIN": "08:12",
+                "LIUJIADING_HOHSIN": "08:27",
+                "TAINAN_HOHSIN": "08:35"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "13:22",
+                "MADOU": "15:51",
+                "YONGKANG_HOHSIN": "16:16",
+                "LIUJIADING_HOHSIN": "16:34",
+                "TAINAN_HOHSIN": "16:43"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "14:16",
+                "MADOU": "16:45",
+                "YONGKANG_HOHSIN": "17:11",
+                "LIUJIADING_HOHSIN": "17:35",
+                "TAINAN_HOHSIN": "17:44"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8112,7 +10313,14 @@
                 "YONGKANG_HOHSIN": "04:00",
                 "LIUJIADING_HOHSIN": "04:15",
                 "TAINAN_HOHSIN": "04:21"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8124,7 +10332,14 @@
                 "YONGKANG_HOHSIN": "05:01",
                 "LIUJIADING_HOHSIN": "05:16",
                 "TAINAN_HOHSIN": "05:22"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8136,7 +10351,14 @@
                 "YONGKANG_HOHSIN": "07:08",
                 "LIUJIADING_HOHSIN": "07:24",
                 "TAINAN_HOHSIN": "07:32"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8148,7 +10370,14 @@
                 "YONGKANG_HOHSIN": "10:13",
                 "LIUJIADING_HOHSIN": "10:30",
                 "TAINAN_HOHSIN": "10:39"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8160,7 +10389,14 @@
                 "YONGKANG_HOHSIN": "11:43",
                 "LIUJIADING_HOHSIN": "12:00",
                 "TAINAN_HOHSIN": "12:09"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8172,7 +10408,14 @@
                 "YONGKANG_HOHSIN": "17:21",
                 "LIUJIADING_HOHSIN": "17:45",
                 "TAINAN_HOHSIN": "17:54"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8184,7 +10427,14 @@
                 "YONGKANG_HOHSIN": "20:50",
                 "LIUJIADING_HOHSIN": "21:07",
                 "TAINAN_HOHSIN": "21:16"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8196,7 +10446,356 @@
                 "YONGKANG_HOHSIN": "25:25",
                 "LIUJIADING_HOHSIN": "25:40",
                 "TAINAN_HOHSIN": "25:47"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "01:36",
+                "MADOU": "03:46",
+                "YONGKANG_HOHSIN": "04:04",
+                "LIUJIADING_HOHSIN": "04:19",
+                "TAINAN_HOHSIN": "04:25"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "02:56",
+                "MADOU": "05:07",
+                "YONGKANG_HOHSIN": "05:26",
+                "LIUJIADING_HOHSIN": "05:41",
+                "TAINAN_HOHSIN": "05:47"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "10:08",
+                "MADOU": "12:37",
+                "YONGKANG_HOHSIN": "13:00",
+                "LIUJIADING_HOHSIN": "13:16",
+                "TAINAN_HOHSIN": "13:25"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "11:51",
+                "MADOU": "14:17",
+                "YONGKANG_HOHSIN": "14:41",
+                "LIUJIADING_HOHSIN": "14:58",
+                "TAINAN_HOHSIN": "15:07"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SAT"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "04:56",
+                "MADOU": "07:09",
+                "YONGKANG_HOHSIN": "07:31",
+                "LIUJIADING_HOHSIN": "07:47",
+                "TAINAN_HOHSIN": "07:55"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "07:07",
+                "MADOU": "09:31",
+                "YONGKANG_HOHSIN": "09:53",
+                "LIUJIADING_HOHSIN": "10:09",
+                "TAINAN_HOHSIN": "10:18"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "08:44",
+                "MADOU": "11:09",
+                "YONGKANG_HOHSIN": "11:33",
+                "LIUJIADING_HOHSIN": "11:50",
+                "TAINAN_HOHSIN": "11:59"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "14:56",
+                "MADOU": "17:25",
+                "YONGKANG_HOHSIN": "17:54",
+                "LIUJIADING_HOHSIN": "18:18",
+                "TAINAN_HOHSIN": "18:27"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "15:58",
+                "MADOU": "18:26",
+                "YONGKANG_HOHSIN": "18:52",
+                "LIUJIADING_HOHSIN": "19:12",
+                "TAINAN_HOHSIN": "19:21"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "16:31",
+                "MADOU": "19:02",
+                "YONGKANG_HOHSIN": "19:25",
+                "LIUJIADING_HOHSIN": "19:43",
+                "TAINAN_HOHSIN": "19:52"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "17:01",
+                "MADOU": "19:32",
+                "YONGKANG_HOHSIN": "19:55",
+                "LIUJIADING_HOHSIN": "20:13",
+                "TAINAN_HOHSIN": "20:22"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "17:36",
+                "MADOU": "20:07",
+                "YONGKANG_HOHSIN": "20:28",
+                "LIUJIADING_HOHSIN": "20:45",
+                "TAINAN_HOHSIN": "20:54"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "18:41",
+                "MADOU": "21:04",
+                "YONGKANG_HOHSIN": "21:25",
+                "LIUJIADING_HOHSIN": "21:42",
+                "TAINAN_HOHSIN": "21:51"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8208,7 +10807,14 @@
                 "YONGKANG_HOHSIN": "22:38",
                 "LIUJIADING_HOHSIN": "22:54",
                 "TAINAN_HOHSIN": "23:01"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8223,7 +10829,14 @@
                 "YONGKANG_HOHSIN": "17:44",
                 "LIUJIADING_HOHSIN": "18:08",
                 "TAINAN_HOHSIN": "18:17"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8238,7 +10851,14 @@
                 "YONGKANG_HOHSIN": "08:34",
                 "LIUJIADING_HOHSIN": "08:49",
                 "TAINAN_HOHSIN": "08:57"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8252,7 +10872,14 @@
                 "YONGKANG_HOHSIN": "03:27",
                 "LIUJIADING_HOHSIN": "03:42",
                 "TAINAN_HOHSIN": "03:48"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8266,7 +10893,14 @@
                 "YONGKANG_HOHSIN": "04:45",
                 "LIUJIADING_HOHSIN": "05:00",
                 "TAINAN_HOHSIN": "05:06"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8280,7 +10914,14 @@
                 "YONGKANG_HOHSIN": "06:27",
                 "LIUJIADING_HOHSIN": "06:42",
                 "TAINAN_HOHSIN": "06:49"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8294,7 +10935,14 @@
                 "YONGKANG_HOHSIN": "11:12",
                 "LIUJIADING_HOHSIN": "11:29",
                 "TAINAN_HOHSIN": "11:38"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8308,7 +10956,575 @@
                 "YONGKANG_HOHSIN": "12:45",
                 "LIUJIADING_HOHSIN": "13:01",
                 "TAINAN_HOHSIN": "13:10"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "14:46",
+                "MADOU": "17:15",
+                "YONGKANG_HOHSIN": "17:44",
+                "LIUJIADING_HOHSIN": "18:08",
+                "TAINAN_HOHSIN": "18:17"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "15:48",
+                "MADOU": "18:16",
+                "YONGKANG_HOHSIN": "18:42",
+                "LIUJIADING_HOHSIN": "19:02",
+                "TAINAN_HOHSIN": "19:11"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "16:51",
+                "MADOU": "19:22",
+                "YONGKANG_HOHSIN": "19:45",
+                "LIUJIADING_HOHSIN": "20:03",
+                "TAINAN_HOHSIN": "20:12"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "17:56",
+                "MADOU": "20:27",
+                "YONGKANG_HOHSIN": "20:48",
+                "LIUJIADING_HOHSIN": "21:05",
+                "TAINAN_HOHSIN": "21:14"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "20:39",
+                "MADOU": "22:57",
+                "YONGKANG_HOHSIN": "23:17",
+                "LIUJIADING_HOHSIN": "23:32",
+                "TAINAN_HOHSIN": "23:39"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "11:00",
+                "MADOU": "13:26",
+                "YONGKANG_HOHSIN": "13:50",
+                "LIUJIADING_HOHSIN": "14:06",
+                "TAINAN_HOHSIN": "14:15"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "08:24",
+                "MADOU": "10:49",
+                "YONGKANG_HOHSIN": "11:12",
+                "LIUJIADING_HOHSIN": "11:29",
+                "TAINAN_HOHSIN": "11:38"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "SAT"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "18:51",
+                "MADOU": "21:14",
+                "YONGKANG_HOHSIN": "21:35",
+                "LIUJIADING_HOHSIN": "21:52",
+                "TAINAN_HOHSIN": "22:01"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "22:37",
+                "MADOU": "24:54",
+                "YONGKANG_HOHSIN": "25:12",
+                "LIUJIADING_HOHSIN": "25:27",
+                "TAINAN_HOHSIN": "25:34"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "12:44",
+                "MADOU": "15:10",
+                "YONGKANG_HOHSIN": "15:35",
+                "LIUJIADING_HOHSIN": "15:52",
+                "TAINAN_HOHSIN": "16:01"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "23:34",
+                "MADOU": "25:51",
+                "YONGKANG_HOHSIN": "26:10",
+                "LIUJIADING_HOHSIN": "26:24",
+                "TAINAN_HOHSIN": "26:30"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "24:30",
+                "MADOU": "26:43",
+                "YONGKANG_HOHSIN": "27:01",
+                "LIUJIADING_HOHSIN": "27:16",
+                "TAINAN_HOHSIN": "27:22"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU",
+                "SAT"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "13:42",
+                "MADOU": "16:11",
+                "YONGKANG_HOHSIN": "16:37",
+                "LIUJIADING_HOHSIN": "16:55",
+                "TAINAN_HOHSIN": "17:04"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "21:38",
+                "MADOU": "23:51",
+                "YONGKANG_HOHSIN": "24:10",
+                "LIUJIADING_HOHSIN": "24:26",
+                "TAINAN_HOHSIN": "24:33"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "00:56",
+                "MADOU": "03:09",
+                "YONGKANG_HOHSIN": "03:27",
+                "LIUJIADING_HOHSIN": "03:42",
+                "TAINAN_HOHSIN": "03:48"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "02:16",
+                "MADOU": "04:27",
+                "YONGKANG_HOHSIN": "04:45",
+                "LIUJIADING_HOHSIN": "05:00",
+                "TAINAN_HOHSIN": "05:06"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "03:55",
+                "MADOU": "06:07",
+                "YONGKANG_HOHSIN": "06:27",
+                "LIUJIADING_HOHSIN": "06:42",
+                "TAINAN_HOHSIN": "06:49"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "05:58",
+                "MADOU": "08:12",
+                "YONGKANG_HOHSIN": "08:34",
+                "LIUJIADING_HOHSIN": "08:49",
+                "TAINAN_HOHSIN": "08:57"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "09:52",
+                "MADOU": "12:22",
+                "YONGKANG_HOHSIN": "12:45",
+                "LIUJIADING_HOHSIN": "13:01",
+                "TAINAN_HOHSIN": "13:10"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "19:59",
+                "MADOU": "22:18",
+                "YONGKANG_HOHSIN": "22:38",
+                "LIUJIADING_HOHSIN": "22:54",
+                "TAINAN_HOHSIN": "23:01"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             }
           ]
         },
@@ -8329,7 +11545,14 @@
                 "TAINAN_HOHSIN": "19:46",
                 "YONGKANG_HOHSIN": "20:08",
                 "HOHSIN_HSINCHU": "22:53"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8339,7 +11562,14 @@
                 "TAINAN_HOHSIN": "20:46",
                 "YONGKANG_HOHSIN": "21:07",
                 "HOHSIN_HSINCHU": "23:38"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             }
           ]
         },
@@ -8362,7 +11592,14 @@
                 "YONGKANG_HOHSIN": "21:24",
                 "LIUJIADING_HOHSIN": "21:42",
                 "TAINAN_HOHSIN": "21:52"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8373,7 +11610,14 @@
                 "YONGKANG_HOHSIN": "22:24",
                 "LIUJIADING_HOHSIN": "22:41",
                 "TAINAN_HOHSIN": "22:49"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -8384,7 +11628,60 @@
                 "YONGKANG_HOHSIN": "17:35",
                 "LIUJIADING_HOHSIN": "17:53",
                 "TAINAN_HOHSIN": "18:01"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "18:39",
+                "YONGKANG_HOHSIN": "21:24",
+                "LIUJIADING_HOHSIN": "21:42",
+                "TAINAN_HOHSIN": "21:52"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "19:43",
+                "YONGKANG_HOHSIN": "22:24",
+                "LIUJIADING_HOHSIN": "22:41",
+                "TAINAN_HOHSIN": "22:49"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             }
           ]
         }
@@ -10230,9 +13527,9 @@
               "times": {
                 "HSINCHU_BUS_STATION": "14:50",
                 "NTHU_TSMC_BUILDING": "14:58",
-                "NTHU_LIFE_SCIENCES": "14:58",
-                "NTHU_GENERAL_BUILDING_II": "14:59",
-                "NTHU_CAMPUS_NORTH_GATE": "15:00"
+                "NTHU_LIFE_SCIENCES": "14:59",
+                "NTHU_GENERAL_BUILDING_II": "15:00",
+                "NTHU_CAMPUS_NORTH_GATE": "15:01"
               }
             },
             {
@@ -10405,7 +13702,7 @@
                 "NTHU_GENERAL_BUILDING_II": "07:10",
                 "NTHU_LIFE_SCIENCES": "07:12",
                 "NTHU_TSMC_BUILDING": "07:12",
-                "HSINCHU_BUS_STATION": "07:25"
+                "HSINCHU_BUS_STATION": "07:26"
               }
             },
             {
@@ -10787,8 +14084,8 @@
               ],
               "times": {
                 "TAIPEI_BUS_STATION": "09:00",
-                "NTHU_NORTH_GATE": "10:17",
-                "HSINCHU_BUS_STATION": "10:25"
+                "NTHU_NORTH_GATE": "10:18",
+                "HSINCHU_BUS_STATION": "10:26"
               }
             },
             {
@@ -10819,8 +14116,8 @@
               ],
               "times": {
                 "TAIPEI_BUS_STATION": "13:00",
-                "NTHU_NORTH_GATE": "14:09",
-                "HSINCHU_BUS_STATION": "14:19"
+                "NTHU_NORTH_GATE": "14:10",
+                "HSINCHU_BUS_STATION": "14:20"
               }
             },
             {
@@ -10895,8 +14192,8 @@
               ],
               "times": {
                 "TAIPEI_BUS_STATION": "07:20",
-                "NTHU_NORTH_GATE": "08:42",
-                "HSINCHU_BUS_STATION": "08:51"
+                "NTHU_NORTH_GATE": "08:43",
+                "HSINCHU_BUS_STATION": "08:52"
               }
             },
             {
@@ -10909,8 +14206,8 @@
               ],
               "times": {
                 "TAIPEI_BUS_STATION": "09:30",
-                "NTHU_NORTH_GATE": "10:47",
-                "HSINCHU_BUS_STATION": "10:55"
+                "NTHU_NORTH_GATE": "10:48",
+                "HSINCHU_BUS_STATION": "10:56"
               }
             },
             {
@@ -10937,8 +14234,8 @@
               ],
               "times": {
                 "TAIPEI_BUS_STATION": "13:30",
-                "NTHU_NORTH_GATE": "14:39",
-                "HSINCHU_BUS_STATION": "14:49"
+                "NTHU_NORTH_GATE": "14:40",
+                "HSINCHU_BUS_STATION": "14:50"
               }
             },
             {
@@ -10984,8 +14281,8 @@
               ],
               "times": {
                 "TAIPEI_BUS_STATION": "10:30",
-                "NTHU_NORTH_GATE": "11:44",
-                "HSINCHU_BUS_STATION": "11:53"
+                "NTHU_NORTH_GATE": "11:43",
+                "HSINCHU_BUS_STATION": "11:52"
               }
             },
             {
@@ -11164,8 +14461,8 @@
               "times": {
                 "TAICHUNG_TRANSFER_CENTER": "14:25",
                 "CHAOMA": "14:45",
-                "NTHU_NORTH_GATE": "15:59",
-                "HSINCHU_BUS_STATION": "16:10"
+                "NTHU_NORTH_GATE": "15:58",
+                "HSINCHU_BUS_STATION": "16:09"
               }
             },
             {
@@ -11186,8 +14483,8 @@
               "times": {
                 "TAICHUNG_TRANSFER_CENTER": "14:00",
                 "CHAOMA": "14:20",
-                "NTHU_NORTH_GATE": "15:34",
-                "HSINCHU_BUS_STATION": "15:45"
+                "NTHU_NORTH_GATE": "15:33",
+                "HSINCHU_BUS_STATION": "15:44"
               }
             },
             {
@@ -11251,8 +14548,8 @@
               "times": {
                 "TAICHUNG_TRANSFER_CENTER": "14:30",
                 "CHAOMA": "14:50",
-                "NTHU_NORTH_GATE": "16:04",
-                "HSINCHU_BUS_STATION": "16:15"
+                "NTHU_NORTH_GATE": "16:03",
+                "HSINCHU_BUS_STATION": "16:14"
               }
             },
             {
@@ -11299,8 +14596,8 @@
               "times": {
                 "TAICHUNG_TRANSFER_CENTER": "13:55",
                 "CHAOMA": "14:16",
-                "NTHU_NORTH_GATE": "15:30",
-                "HSINCHU_BUS_STATION": "15:41"
+                "NTHU_NORTH_GATE": "15:29",
+                "HSINCHU_BUS_STATION": "15:40"
               }
             },
             {
@@ -11820,8 +15117,8 @@
               "times": {
                 "TAICHUNG_TRANSFER_CENTER": "14:25",
                 "CHAOMA": "14:45",
-                "NTHU_NORTH_GATE": "15:59",
-                "HSINCHU_BUS_STATION": "16:10"
+                "NTHU_NORTH_GATE": "15:58",
+                "HSINCHU_BUS_STATION": "16:09"
               }
             },
             {
@@ -11875,8 +15172,8 @@
               "times": {
                 "TAICHUNG_TRANSFER_CENTER": "13:55",
                 "CHAOMA": "14:16",
-                "NTHU_NORTH_GATE": "15:30",
-                "HSINCHU_BUS_STATION": "15:41"
+                "NTHU_NORTH_GATE": "15:29",
+                "HSINCHU_BUS_STATION": "15:40"
               }
             },
             {
@@ -12069,7 +15366,7 @@
                 "TAICHUNG_EDUCATION_UNIVERSITY": "09:10",
                 "TAICHUNG_PREFECTURAL_HALL": "09:13",
                 "TAICHUNG_STATION_MINZU": "09:15",
-                "TAICHUNG_TRANSFER_CENTER": "09:21"
+                "TAICHUNG_TRANSFER_CENTER": "09:20"
               }
             },
             {
@@ -13381,8 +16678,8 @@
                 "SUN"
               ],
               "times": {
-                "NTHU_NORTH_GATE": "08:30",
-                "HSINCHU_TRA": "08:46"
+                "NTHU_NORTH_GATE": "08:31",
+                "HSINCHU_TRA": "08:47"
               }
             },
             {
@@ -13396,8 +16693,8 @@
                 "SUN"
               ],
               "times": {
-                "NTHU_NORTH_GATE": "09:09",
-                "HSINCHU_TRA": "09:22"
+                "NTHU_NORTH_GATE": "09:10",
+                "HSINCHU_TRA": "09:23"
               }
             },
             {
@@ -13531,8 +16828,8 @@
                 "SUN"
               ],
               "times": {
-                "NTHU_NORTH_GATE": "20:15",
-                "HSINCHU_TRA": "20:25"
+                "NTHU_NORTH_GATE": "20:14",
+                "HSINCHU_TRA": "20:24"
               }
             },
             {
@@ -13546,8 +16843,8 @@
                 "SUN"
               ],
               "times": {
-                "NTHU_NORTH_GATE": "20:39",
-                "HSINCHU_TRA": "20:49"
+                "NTHU_NORTH_GATE": "20:38",
+                "HSINCHU_TRA": "20:48"
               }
             },
             {
@@ -13725,8 +17022,8 @@
                 "FRI"
               ],
               "times": {
-                "NTHU_NORTH_GATE": "08:55",
-                "HSINCHU_TRA": "09:09"
+                "NTHU_NORTH_GATE": "08:56",
+                "HSINCHU_TRA": "09:10"
               }
             },
             {
@@ -14295,7 +17592,7 @@
               ],
               "times": {
                 "HSINCHU_TRA": "07:55",
-                "NTHU_NORTH_GATE": "08:07"
+                "NTHU_NORTH_GATE": "08:08"
               }
             },
             {
@@ -14310,7 +17607,7 @@
               ],
               "times": {
                 "HSINCHU_TRA": "08:35",
-                "NTHU_NORTH_GATE": "08:47"
+                "NTHU_NORTH_GATE": "08:48"
               }
             },
             {
@@ -14639,7 +17936,7 @@
               ],
               "times": {
                 "HSINCHU_TRA": "08:20",
-                "NTHU_NORTH_GATE": "08:32"
+                "NTHU_NORTH_GATE": "08:33"
               }
             },
             {
@@ -15177,8 +18474,8 @@
                 "SUN"
               ],
               "times": {
-                "NTHU_NORTH_GATE": "13:26",
-                "HSINCHU_TRA": "13:39"
+                "NTHU_NORTH_GATE": "13:27",
+                "HSINCHU_TRA": "13:40"
               }
             },
             {
@@ -15341,7 +18638,7 @@
               "times": {
                 "HSINCHU_TRA_ZHONGZHENG": "07:13",
                 "NTHU_NORTH_GATE": "07:27",
-                "HSR_HSINCHU": "08:05"
+                "HSR_HSINCHU": "08:04"
               }
             },
             {
@@ -15799,8 +19096,8 @@
               ],
               "times": {
                 "HSR_HSINCHU": "15:19",
-                "NTHU_NORTH_GATE": "15:50",
-                "HSINCHU_TRA_ZHONGZHENG": "15:59"
+                "NTHU_NORTH_GATE": "15:49",
+                "HSINCHU_TRA_ZHONGZHENG": "15:58"
               }
             },
             {
@@ -15841,8 +19138,8 @@
               ],
               "times": {
                 "HSR_HSINCHU": "17:11",
-                "NTHU_NORTH_GATE": "18:10",
-                "HSINCHU_TRA_ZHONGZHENG": "18:20"
+                "NTHU_NORTH_GATE": "18:09",
+                "HSINCHU_TRA_ZHONGZHENG": "18:19"
               }
             },
             {
@@ -15912,7 +19209,7 @@
               "times": {
                 "HSR_HSINCHU": "22:08",
                 "NTHU_NORTH_GATE": "22:35",
-                "HSINCHU_TRA_ZHONGZHENG": "22:40"
+                "HSINCHU_TRA_ZHONGZHENG": "22:39"
               }
             }
           ]
