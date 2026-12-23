@@ -97,6 +97,31 @@ class HolidayVersionTests(unittest.TestCase):
         self.assertTrue(all(not e['runs'] for d in route_of(result, '7500')['directions']
                             for t in d['trips'] for e in t.get('serviceExceptions', [])))
 
+    def test_single_leftover_trip_does_not_hide_the_long_weekend(self):
+        # Official 7513 on 2026-12-23: [38, 35, 34, 33, 43, 42, 40] -> [0, 1, 33, 42, 43, 42, 41]
+        raw = raw_with(LONG_WEEKEND, 7)
+        usual_raw = raw_with([1] * 7)
+        for data, days in ((usual_raw, [1] * 7), (raw, LONG_WEEKEND)):
+            for schedule in data['THB7513']['schedules']:
+                first = schedule['Timetables'][0]
+                for n in range(1, 4):
+                    extra = copy.deepcopy(first)
+                    extra['ServiceDay'] = dict(zip(m.DAY_KEYS, days))
+                    for stop in extra['StopTimes']:
+                        stop['DepartureTime'] = shift(stop['DepartureTime'], 60 * n)
+                    schedule['Timetables'].append(extra)
+                if schedule['SubRouteUID'] == 'THB7513B1':
+                    first['ServiceDay'] = dict(zip(m.DAY_KEYS, [0, 1, 1, 1, 1, 1, 1]))
+        usual = m.build(usual_raw, CALENDAR, '2026-12-22', origin_frequency_ready=True)
+        special = m.build(raw, CALENDAR, '2026-12-22', origin_frequency_ready=True)
+        self.assertEqual([m.day_counts(route_of(special, '7513'))[d] for d in ('MON', 'TUE')], [0, 1])
+        result, held, base = self.resilient(raw, '2026-12-23', usual)
+        self.assertEqual(held, {})
+        self.assertEqual(base['7513']['startDate'], '2026-12-23')
+        self.assertEqual(app_times(result, '7513', '2026-12-25'), app_times(special, '7513', '2026-12-25'))
+        for date in ('2026-12-21', '2026-12-22', '2026-12-28', '2026-12-29', '2027-01-01'):
+            self.assertEqual(app_times(result, '7513', date), app_times(usual, '7513', date))
+
     def test_repeated_syncs_are_stable_and_never_lose_the_ordinary_week(self):
         usual = ordinary()
         first, _, base = self.resilient(raw_with(LONG_WEEKEND, 7), '2026-12-23', usual)

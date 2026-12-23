@@ -985,7 +985,19 @@ def holiday_version(base, fresh, calendar, today):
     if (any(d.get('frequencies') for route in (base, fresh) for d in route['directions'])
             or any(e['runs'] for t in items for e in t.get('serviceExceptions', []))):
         return None
-    day, served = dt.timedelta(days=1), {d for d in DAYS if after[d]}
+
+    def plausible(usual, now):
+        return now > 0 and now >= usual * MIN_TRIP_RATIO
+
+    def headings(route):
+        return [{'directions': [d for d in route['directions'] if (d['stops'][0] == 'HOHSIN_HSINCHU') == outbound]}
+                for outbound in (True, False)]
+
+    usual_ways, fresh_ways = headings(base), headings(fresh)
+    # A single ordinary trip of another branch may stay listed on a weekday the version does not cover
+    # (7513 kept one Tuesday trip on 2026-12-23); that weekday is not part of the long weekend.
+    ways = [(day_counts(a), day_counts(b)) for a, b in zip(usual_ways, fresh_ways)]
+    day, served = dt.timedelta(days=1), {d for d in DAYS if all(plausible(a[d], b[d]) for a, b in ways)}
     start = end = dt.date.fromisoformat(today)
     if DAYS[start.weekday()] not in served:
         return None
@@ -998,15 +1010,11 @@ def holiday_version(base, fresh, calendar, today):
     if len(dates) != len(served) or not any(d.isoformat() in holidays for d in dates):
         return None
 
-    def running(route, outbound, date):
-        return sum(runs_on(t, date) for d in route['directions']
-                   if (d['stops'][0] == 'HOHSIN_HSINCHU') == outbound for t in d['trips'])
+    def running(way, date):
+        return sum(runs_on(t, date) for d in way['directions'] for t in d['trips'])
 
-    for date in dates:
-        for outbound in (True, False):
-            usual, now = running(base, outbound, date), running(fresh, outbound, date)
-            if not now or now < usual * MIN_TRIP_RATIO:
-                return None
+    if not all(plausible(running(a, d), running(b, d)) for d in dates for a, b in zip(usual_ways, fresh_ways)):
+        return None
 
     # The ordinary timetable steps aside for these dates only.
     directions = {d['id']: dict(d, trips=[closed_on(t, [(start, end)]) for t in d['trips']])
