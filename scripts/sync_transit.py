@@ -210,6 +210,10 @@ MAX_CARRIED_ROUTES = 2
 # #班次驟減 //同一條路線的班次少於上一版的這個比例，先保留上一版並通知人工確認（避免把殘缺資料發出去）。
 MIN_TRIP_RATIO = 0.5
 STATUS_PATH = 'docs/v1/transit-status.json'
+# #連假版班表 //和欣在連假前後會把官方班表換成只含那幾天的版本；只對人工核對過的路線啟用
+HOLIDAY_VERSION_ROUTES = frozenset(SOUTH_ROUTES)
+HOLIDAY_BASE_PATH = 'scripts/transit-holiday-base.json'
+HOLIDAY_ENDED_GRACE_DAYS = 2
 
 
 def zh(value):
@@ -945,6 +949,91 @@ def trip_count(route):
     return sum(len(d.get('trips', [])) + len(d.get('frequencies', [])) for d in route.get('directions', []))
 
 
+def runs_on(trip, date):
+    """Source meaning of one trip on a date: official exception first, then plain weekday."""
+    for item in trip.get('serviceExceptions', []):
+        if item['startDate'] <= date.isoformat() <= item['endDate']:
+            return item['runs']
+    return DAYS[date.weekday()] in trip['days']
+
+
+def closed_on(trip, intervals):
+    """Copy of a trip that additionally does not run in the given (start, end) date intervals."""
+    trip = copy.deepcopy(trip)
+    source = [{'ServiceStatus': 0, 'DatePeriod': {'StartDate': i['startDate'], 'EndDate': i['endDate']}}
+              for i in trip.get('serviceExceptions', [])]
+    source += [{'ServiceStatus': 0, 'DatePeriod': {'StartDate': start.isoformat(), 'EndDate': end.isoformat()}}
+               for start, end in intervals if start <= end]
+    trip['serviceExceptions'] = service_exceptions({'SpecialDays': source})
+    return trip
+
+
+def holiday_version(base, fresh, calendar, today):
+    """Overlay a long-weekend timetable on the ordinary weekly one, or None when it is not one.
+
+    Around long weekends the operator files a version that only covers those dates,
+    so other weekdays look cancelled. It is accepted only while today is inside one
+    unbroken run of served dates that contains a listed holiday and both travel
+    directions keep a plausible number of trips every day. Only runs:false exceptions
+    and the App's "holiday uses SUNDAY" rule are needed, so nothing new is asked of the App.
+    Returns (route, first date, last date).
+    """
+    before, after = day_counts(base), day_counts(fresh)
+    if not any(before[d] > 0 and after[d] == 0 for d in DAYS):
+        return None
+    items = [t for route in (base, fresh) for d in route['directions'] for t in d.get('trips', [])]
+    if (any(d.get('frequencies') for route in (base, fresh) for d in route['directions'])
+            or any(e['runs'] for t in items for e in t.get('serviceExceptions', []))):
+        return None
+    day, served = dt.timedelta(days=1), {d for d in DAYS if after[d]}
+    start = end = dt.date.fromisoformat(today)
+    if DAYS[start.weekday()] not in served:
+        return None
+    while DAYS[(start - day).weekday()] in served:
+        start -= day
+    while DAYS[(end + day).weekday()] in served:
+        end += day
+    dates = [start + day * n for n in range((end - start).days + 1)]
+    holidays = set(calendar['holidays'])
+    if len(dates) != len(served) or not any(d.isoformat() in holidays for d in dates):
+        return None
+
+    def running(route, outbound, date):
+        return sum(runs_on(t, date) for d in route['directions']
+                   if (d['stops'][0] == 'HOHSIN_HSINCHU') == outbound for t in d['trips'])
+
+    for date in dates:
+        for outbound in (True, False):
+            usual, now = running(base, outbound, date), running(fresh, outbound, date)
+            if not now or now < usual * MIN_TRIP_RATIO:
+                return None
+
+    # The ordinary timetable steps aside for these dates only.
+    directions = {d['id']: dict(d, trips=[closed_on(t, [(start, end)]) for t in d['trips']])
+                  for d in base['directions']}
+    first, last = (dt.date.fromisoformat(calendar[k]) for k in ('coverageStart', 'coverageEnd'))
+    for direction in fresh['directions']:
+        trips = []
+        for trip in direction['trips']:
+            active = [d for d in dates if runs_on(trip, d)]
+            if not active:
+                continue
+            # The App looks up a listed holiday as SUNDAY, whatever its real weekday is.
+            shown = {'SUN' if d.isoformat() in holidays else DAYS[d.weekday()] for d in active}
+            edges = [first - day, *active, last + day]
+            trip = dict(trip, days=[d for d in DAYS if d in shown])
+            trip.pop('serviceExceptions', None)
+            trips.append(closed_on(trip, [(a + day, b - day) for a, b in zip(edges, edges[1:])]))
+        if not trips:
+            continue
+        same = directions.get(direction['id'])
+        if same and any(same.get(k) != direction.get(k) for k in ('stops', 'timeKind', 'originZh', 'originEn')):
+            return None
+        directions[direction['id']] = dict(direction, trips=sorted_unique((same or {}).get('trips', []) + trips))
+    route = dict(copy.deepcopy(base), directions=[directions[k] for k in sorted(directions)])
+    return route, start, end
+
+
 def merge_carried(result, previous, carried):
     """Insert last verified route objects; keep stops/groups consistent for the App."""
     if not carried:
@@ -986,14 +1075,20 @@ def merge_carried(result, previous, carried):
 
 
 def build_resilient(raw, calendar, today, previous, origin_frequency_ready=False, skip_2011=False,
-                    accept_drops=frozenset()):
+                    accept_drops=frozenset(), holiday_base=None):
     """Strict build per route; an absent or suddenly shrunken route keeps its last verified copy.
 
     Reviewed central stop changes and the narrowly scoped 9003 campus-time gap
     can use the fallback path. Other invalid data still fails closed.
+
+    holiday_base maps a route to its ordinary weekly timetable while a long-weekend
+    version is published on top of it; it is updated in place on success.
     """
+    holiday_base = {} if holiday_base is None else holiday_base
     absent = absent_routes(raw, skip_2011)
-    prev_routes = {r['id']: r for r in (previous or {}).get('routes', [])}
+    published = {r['id']: r for r in (previous or {}).get('routes', [])}
+    # #比對基準 //連假期間要拿平日班表來比，不能拿疊了連假班次的公開版本
+    prev_routes = {**published, **{rid: e['route'] for rid, e in holiday_base.items() if rid in published}}
     if absent:
         if len(absent) > MAX_CARRIED_ROUTES:
             raise SourceIncomplete(f'Too many required routes missing at once: {", ".join(sorted(absent))}')
@@ -1025,8 +1120,14 @@ def build_resilient(raw, calendar, today, previous, origin_frequency_ready=False
         raise InvalidData('Unreviewed Taichung destination without verified baseline: '
                           + ', '.join(sorted(review - prev_routes.keys())))
     held.update({rid: 'UNREVIEWED_STOP' for rid in review})
+    holiday = {}
     for route in candidate['routes']:
         old = prev_routes.get(route['id'])
+        if old and route['id'] in HOLIDAY_VERSION_ROUTES and route['id'] not in accept_drops:
+            overlay = holiday_version(old, route, calendar, today)
+            if overlay:
+                holiday[route['id']] = overlay
+                continue
         if (old and route['id'] not in accept_drops and trip_count(old) >= 4
                 and trip_count(route) < trip_count(old) * MIN_TRIP_RATIO):
             held[route['id']] = 'SUDDEN_TRIP_DROP'
@@ -1035,9 +1136,28 @@ def build_resilient(raw, calendar, today, previous, origin_frequency_ready=False
             before, after = day_counts(old), day_counts(route)
             if any(before[d] > 0 and after[d] == 0 for d in DAYS):
                 held[route['id']] = 'SERVICE_DAY_LOST'
+                print(f'Route {route["id"]} trips per weekday {DAYS}: '
+                      f'{list(before.values())} -> {list(after.values())}')
     if len(held) > MAX_CARRIED_ROUTES:
         raise SourceIncomplete(f'Too many routes held at once: {", ".join(sorted(held))}')
-    return merge_carried(candidate, previous, set(held)), held
+    source = previous
+    if holiday or holiday_base:
+        known = {s['id'] for s in previous['stops']}
+        source = dict(previous, stops=previous['stops'] + [s for s in candidate['stops'] if s['id'] not in known])
+        # A held route keeps its published holiday dates until they are over, then the ordinary week returns.
+        routes = {**prev_routes, **{rid: published[rid] for rid, e in holiday_base.items()
+                                    if rid in published and today <= e['endDate']},
+                  **{rid: overlay[0] for rid, overlay in holiday.items()}}
+        source['routes'] = [routes[rid] for rid in sorted(routes)]
+    result = merge_carried(candidate, source, set(held) | set(holiday))
+    kept = {rid: e for rid, e in holiday_base.items() if rid in held}
+    for rid, (_, start, end) in holiday.items():
+        print(f'Route {rid} has a long-weekend timetable for {start}..{end}; ordinary weeks keep the usual one.')
+        kept[rid] = dict(holiday_base.get(rid, {}), startDate=start.isoformat(), endDate=end.isoformat(),
+                         route=prev_routes[rid])
+    holiday_base.clear()
+    holiday_base.update(kept)
+    return result, held
 
 
 def semantic(value):
@@ -1095,6 +1215,16 @@ def load_status(root):
     if value.get('schemaVersion') != 1 or not isinstance(value.get('routes'), dict):
         raise InvalidData('Invalid existing transit-status.json')
     return value
+
+
+def load_holiday_base(root):
+    path = root / HOLIDAY_BASE_PATH
+    if not path.exists():
+        return {}
+    value = json.loads(path.read_text(encoding='utf-8'))
+    if value.get('schemaVersion') != 1 or not isinstance(value.get('routes'), dict):
+        raise InvalidData('Invalid existing transit-holiday-base.json')
+    return value['routes']
 
 
 def next_status(previous, held, diagnosis, stamp, data_as_of):
@@ -1158,7 +1288,7 @@ def write_json(path, value):
     staged.replace(path)
 
 
-def publish(candidate, root, stamp, status=None):
+def publish(candidate, root, stamp, status=None, holiday_base=None):
     transit_path = root / 'docs/v1/transit.json'
     manifest_path = root / 'docs/v1/manifest.json'
     status_path = root / STATUS_PATH
@@ -1184,6 +1314,8 @@ def publish(candidate, root, stamp, status=None):
         status['updatedAt'] = stamp if status_changed else old_status.get('updatedAt')
         status_registered = files.get('transitStatus', {}).get('path') == 'transit-status.json'
         status_changed = status_changed or not status_registered
+    if holiday_base is not None and holiday_base != load_holiday_base(root):
+        write_json(root / HOLIDAY_BASE_PATH, {'schemaVersion': 1, 'routes': holiday_base})
     if not content_changed and transit_registered and not status_changed:
         print('No substantive change; files and timestamps unchanged.')
         return False
@@ -1218,7 +1350,7 @@ def run(args, now, client_factory=None, sleep=time.sleep):
     root = args.root
     if args.apply_candidate:
         saved = json.loads(Path(args.apply_candidate).read_text(encoding='utf-8'))
-        changed = publish(saved['candidate'], root, saved['stamp'], saved['status'])
+        changed = publish(saved['candidate'], root, saved['stamp'], saved['status'], saved.get('holidayBase'))
         return {'category': 'OK_CHANGED' if changed else 'OK_UNCHANGED', 'changed': changed}
     manifest = json.loads((root / 'docs/v1/manifest.json').read_text(encoding='utf-8'))
     data_as_of = manifest.get('files', {}).get('transit', {}).get('updatedAt')
@@ -1233,6 +1365,7 @@ def run(args, now, client_factory=None, sleep=time.sleep):
     transit_path = root / 'docs/v1/transit.json'
     previous = json.loads(transit_path.read_text(encoding='utf-8')) if transit_path.exists() else None
     accept = frozenset(x for x in (args.accept_trip_drop or '').replace(' ', '').split(',') if x)
+    holiday_base = load_holiday_base(root)
     client_factory = client_factory or TDX
     for attempt in range(1, args.rounds + 1):
         try:
@@ -1248,7 +1381,7 @@ def run(args, now, client_factory=None, sleep=time.sleep):
                 print(f'Route {rid} absent from TDX {info["missingEndpoint"]}: {info.get("diagnosis")} '
                       f'(found {info.get("foundRouteUIDs")}, operators {info.get("foundOperators")})')
             candidate, held = build_resilient(raw, calendar, now.date().isoformat(), previous,
-                                              args.origin_frequency_ready or bool(args.preview), args.skip_2011, accept)
+                                              args.origin_frequency_ready or bool(args.preview), args.skip_2011, accept, holiday_base)
             break
         except InvalidData as error:
             category = classify(error)
@@ -1258,15 +1391,25 @@ def run(args, now, client_factory=None, sleep=time.sleep):
             sleep(args.retry_wait)
     for rid, reason in sorted(held.items()):
         print(f'Keeping last verified copy of route {rid}: {reason}')
+    for rid, entry in holiday_base.items():
+        entry.setdefault('dataAsOf', (previous_status['routes'].get(rid) or {}).get('dataAsOf') or data_as_of)
+        # #連假剛結束 //官方可能晚一兩次同步才換回平日版；先照平日班表顯示，仍沒換回才通知
+        overdue = (now.date() - dt.date.fromisoformat(entry['endDate'])).days
+        if held.get(rid) == 'SERVICE_DAY_LOST' and 0 < overdue <= HOLIDAY_ENDED_GRACE_DAYS:
+            diagnosis[rid] = {'missingEndpoint': 'SCHEDULE', 'diagnosis': 'PARTIAL_RESPONSE',
+                              'holidayVersionEnded': True}
     status = next_status(previous_status, held, diagnosis, stamp, data_as_of)
+    for rid in held.keys() & holiday_base.keys():
+        status['routes'][rid]['dataAsOf'] = holiday_base[rid]['dataAsOf']
     if args.preview:
         args.preview.write_text(json.dumps(candidate, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
         print('Validated review candidate created; repository data files unchanged.')
         return {'category': 'PREVIEW', 'changed': False, 'held': held}
     if args.save_candidate:
-        Path(args.save_candidate).write_text(json.dumps({'candidate': candidate, 'status': status, 'stamp': stamp},
+        Path(args.save_candidate).write_text(json.dumps({'candidate': candidate, 'status': status, 'stamp': stamp,
+                                                         'holidayBase': holiday_base},
                                                         ensure_ascii=False), encoding='utf-8')
-    changed = publish(candidate, root, stamp, status)
+    changed = publish(candidate, root, stamp, status, holiday_base)
     if client is not None:
         print(f'TDX data requests this run: {client.requests}')
     return {'category': 'OK_CHANGED' if changed else 'OK_UNCHANGED', 'changed': changed, 'held': held}

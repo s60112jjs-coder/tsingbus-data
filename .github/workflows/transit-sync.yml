@@ -70,7 +70,7 @@ jobs:
           git config user.name "tsingbus-bot"
           git config user.email "bot@users.noreply.github.com"
           for attempt in 1 2 3; do
-            git add docs/v1/transit.json docs/v1/transit-status.json docs/v1/manifest.json
+            git add docs/v1/transit.json docs/v1/transit-status.json docs/v1/manifest.json scripts/transit-holiday-base.json
             if git diff --cached --quiet; then
               echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0
             fi
