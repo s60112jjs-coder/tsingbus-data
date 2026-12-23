@@ -11716,7 +11716,14 @@
                 "NANZI": "06:33",
                 "LINGYA_SPORTS_PARK": "06:46",
                 "KAOHSIUNG_HOHSIN": "06:56"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             }
           ]
         },
@@ -11742,7 +11749,14 @@
                 "NANZI": "14:30",
                 "LINGYA_SPORTS_PARK": "14:43",
                 "KAOHSIUNG_HOHSIN": "14:56"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -11755,7 +11769,14 @@
                 "NANZI": "25:51",
                 "LINGYA_SPORTS_PARK": "26:01",
                 "KAOHSIUNG_HOHSIN": "26:13"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -11767,7 +11788,14 @@
                 "NANZI": "08:31",
                 "LINGYA_SPORTS_PARK": "08:44",
                 "KAOHSIUNG_HOHSIN": "08:56"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -11779,7 +11807,14 @@
                 "NANZI": "15:28",
                 "LINGYA_SPORTS_PARK": "15:40",
                 "KAOHSIUNG_HOHSIN": "15:53"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -11791,7 +11826,14 @@
                 "NANZI": "16:23",
                 "LINGYA_SPORTS_PARK": "16:39",
                 "KAOHSIUNG_HOHSIN": "16:52"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -11803,7 +11845,14 @@
                 "NANZI": "21:20",
                 "LINGYA_SPORTS_PARK": "21:30",
                 "KAOHSIUNG_HOHSIN": "21:42"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -11815,7 +11864,14 @@
                 "NANZI": "22:10",
                 "LINGYA_SPORTS_PARK": "22:20",
                 "KAOHSIUNG_HOHSIN": "22:32"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -11827,7 +11883,14 @@
                 "NANZI": "23:03",
                 "LINGYA_SPORTS_PARK": "23:13",
                 "KAOHSIUNG_HOHSIN": "23:24"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -11839,7 +11902,14 @@
                 "NANZI": "23:57",
                 "LINGYA_SPORTS_PARK": "24:07",
                 "KAOHSIUNG_HOHSIN": "24:19"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -11854,7 +11924,14 @@
                 "NANZI": "18:25",
                 "LINGYA_SPORTS_PARK": "18:42",
                 "KAOHSIUNG_HOHSIN": "18:55"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -11868,7 +11945,14 @@
                 "NANZI": "19:20",
                 "LINGYA_SPORTS_PARK": "19:32",
                 "KAOHSIUNG_HOHSIN": "19:44"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -11882,7 +11966,14 @@
                 "NANZI": "20:25",
                 "LINGYA_SPORTS_PARK": "20:36",
                 "KAOHSIUNG_HOHSIN": "20:48"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -11895,7 +11986,14 @@
                 "NANZI": "23:02",
                 "LINGYA_SPORTS_PARK": "23:12",
                 "KAOHSIUNG_HOHSIN": "23:23"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -11911,7 +12009,14 @@
                 "NANZI": "27:42",
                 "LINGYA_SPORTS_PARK": "27:52",
                 "KAOHSIUNG_HOHSIN": "28:04"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -11926,7 +12031,14 @@
                 "NANZI": "26:51",
                 "LINGYA_SPORTS_PARK": "27:01",
                 "KAOHSIUNG_HOHSIN": "27:13"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -11944,7 +12056,14 @@
                 "NANZI": "04:39",
                 "LINGYA_SPORTS_PARK": "04:49",
                 "KAOHSIUNG_HOHSIN": "05:00"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -11961,7 +12080,14 @@
                 "NANZI": "10:30",
                 "LINGYA_SPORTS_PARK": "10:42",
                 "KAOHSIUNG_HOHSIN": "10:55"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -11978,7 +12104,14 @@
                 "NANZI": "12:05",
                 "LINGYA_SPORTS_PARK": "12:17",
                 "KAOHSIUNG_HOHSIN": "12:30"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -11995,7 +12128,14 @@
                 "NANZI": "13:29",
                 "LINGYA_SPORTS_PARK": "13:41",
                 "KAOHSIUNG_HOHSIN": "13:54"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12012,7 +12152,14 @@
                 "NANZI": "17:28",
                 "LINGYA_SPORTS_PARK": "17:47",
                 "KAOHSIUNG_HOHSIN": "18:01"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12029,7 +12176,14 @@
                 "NANZI": "08:51",
                 "LINGYA_SPORTS_PARK": "09:04",
                 "KAOHSIUNG_HOHSIN": "09:17"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12046,7 +12200,14 @@
                 "NANZI": "21:13",
                 "LINGYA_SPORTS_PARK": "21:23",
                 "KAOHSIUNG_HOHSIN": "21:35"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12062,7 +12223,14 @@
                 "NANZI": "14:44",
                 "LINGYA_SPORTS_PARK": "14:57",
                 "KAOHSIUNG_HOHSIN": "15:10"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12078,7 +12246,14 @@
                 "NANZI": "16:00",
                 "LINGYA_SPORTS_PARK": "16:16",
                 "KAOHSIUNG_HOHSIN": "16:29"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12090,7 +12265,14 @@
                 "NANZI": "05:21",
                 "LINGYA_SPORTS_PARK": "05:31",
                 "KAOHSIUNG_HOHSIN": "05:42"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12102,7 +12284,14 @@
                 "NANZI": "06:14",
                 "LINGYA_SPORTS_PARK": "06:23",
                 "KAOHSIUNG_HOHSIN": "06:33"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12114,7 +12303,14 @@
                 "NANZI": "07:25",
                 "LINGYA_SPORTS_PARK": "07:36",
                 "KAOHSIUNG_HOHSIN": "07:47"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12126,20 +12322,14 @@
                 "NANZI": "23:54",
                 "LINGYA_SPORTS_PARK": "24:04",
                 "KAOHSIUNG_HOHSIN": "24:16"
-              }
-            },
-            {
-              "days": [
-                "SAT",
-                "SUN"
-              ],
-              "times": {
-                "HOHSIN_HSINCHU": "03:50",
-                "XINYING": "05:52",
-                "NANZI": "06:44",
-                "LINGYA_SPORTS_PARK": "06:53",
-                "KAOHSIUNG_HOHSIN": "07:03"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12152,7 +12342,328 @@
                 "NANZI": "07:45",
                 "LINGYA_SPORTS_PARK": "07:56",
                 "KAOHSIUNG_HOHSIN": "08:07"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "09:07",
+                "XINYING": "11:28",
+                "NANZI": "12:28",
+                "LINGYA_SPORTS_PARK": "12:40",
+                "KAOHSIUNG_HOHSIN": "12:53"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "17:01",
+                "XINYING": "19:25",
+                "NANZI": "20:25",
+                "LINGYA_SPORTS_PARK": "20:36",
+                "KAOHSIUNG_HOHSIN": "20:48"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "19:03",
+                "XINYING": "21:13",
+                "NANZI": "22:09",
+                "LINGYA_SPORTS_PARK": "22:19",
+                "KAOHSIUNG_HOHSIN": "22:31"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "19:58",
+                "XINYING": "22:08",
+                "NANZI": "23:02",
+                "LINGYA_SPORTS_PARK": "23:12",
+                "KAOHSIUNG_HOHSIN": "23:23"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "03:50",
+                "XINYING": "05:52",
+                "NANZI": "06:44",
+                "LINGYA_SPORTS_PARK": "06:53",
+                "KAOHSIUNG_HOHSIN": "07:03"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "03:50",
+                "XINYING": "05:52",
+                "NANZI": "06:44",
+                "LINGYA_SPORTS_PARK": "06:53",
+                "KAOHSIUNG_HOHSIN": "07:03"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "04:43",
+                "XINYING": "06:48",
+                "NANZI": "07:45",
+                "LINGYA_SPORTS_PARK": "07:56",
+                "KAOHSIUNG_HOHSIN": "08:07"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "06:06",
+                "XINYING": "08:14",
+                "NANZI": "09:17",
+                "LINGYA_SPORTS_PARK": "09:28",
+                "KAOHSIUNG_HOHSIN": "09:41"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "07:31",
+                "XINYING": "09:49",
+                "NANZI": "10:50",
+                "LINGYA_SPORTS_PARK": "11:02",
+                "KAOHSIUNG_HOHSIN": "11:15"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "10:31",
+                "XINYING": "12:53",
+                "NANZI": "13:53",
+                "LINGYA_SPORTS_PARK": "14:05",
+                "KAOHSIUNG_HOHSIN": "14:18"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "11:45",
+                "XINYING": "14:02",
+                "NANZI": "15:10",
+                "LINGYA_SPORTS_PARK": "15:22",
+                "KAOHSIUNG_HOHSIN": "15:35"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "14:15",
+                "XINYING": "16:32",
+                "NANZI": "17:49",
+                "LINGYA_SPORTS_PARK": "18:08",
+                "KAOHSIUNG_HOHSIN": "18:21"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "20:53",
+                "XINYING": "23:02",
+                "NANZI": "23:54",
+                "LINGYA_SPORTS_PARK": "24:04",
+                "KAOHSIUNG_HOHSIN": "24:16"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12164,7 +12675,14 @@
                 "NANZI": "05:17",
                 "LINGYA_SPORTS_PARK": "05:27",
                 "KAOHSIUNG_HOHSIN": "05:38"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12176,7 +12694,14 @@
                 "NANZI": "09:57",
                 "LINGYA_SPORTS_PARK": "10:08",
                 "KAOHSIUNG_HOHSIN": "10:21"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12188,7 +12713,14 @@
                 "NANZI": "11:12",
                 "LINGYA_SPORTS_PARK": "11:25",
                 "KAOHSIUNG_HOHSIN": "11:38"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12200,7 +12732,14 @@
                 "NANZI": "12:28",
                 "LINGYA_SPORTS_PARK": "12:40",
                 "KAOHSIUNG_HOHSIN": "12:53"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12212,7 +12751,14 @@
                 "NANZI": "13:33",
                 "LINGYA_SPORTS_PARK": "13:45",
                 "KAOHSIUNG_HOHSIN": "13:58"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12224,7 +12770,14 @@
                 "NANZI": "15:40",
                 "LINGYA_SPORTS_PARK": "15:52",
                 "KAOHSIUNG_HOHSIN": "16:05"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12236,7 +12789,14 @@
                 "NANZI": "17:02",
                 "LINGYA_SPORTS_PARK": "17:21",
                 "KAOHSIUNG_HOHSIN": "17:35"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12248,7 +12808,451 @@
                 "NANZI": "22:09",
                 "LINGYA_SPORTS_PARK": "22:19",
                 "KAOHSIUNG_HOHSIN": "22:31"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "07:51",
+                "XINYING": "10:09",
+                "NANZI": "11:12",
+                "LINGYA_SPORTS_PARK": "11:25",
+                "KAOHSIUNG_HOHSIN": "11:38"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "02:20",
+                "XINYING": "04:24",
+                "NANZI": "05:17",
+                "LINGYA_SPORTS_PARK": "05:27",
+                "KAOHSIUNG_HOHSIN": "05:38"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "06:46",
+                "XINYING": "08:54",
+                "NANZI": "09:57",
+                "LINGYA_SPORTS_PARK": "10:08",
+                "KAOHSIUNG_HOHSIN": "10:21"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "10:11",
+                "XINYING": "12:33",
+                "NANZI": "13:33",
+                "LINGYA_SPORTS_PARK": "13:45",
+                "KAOHSIUNG_HOHSIN": "13:58"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "12:16",
+                "XINYING": "14:31",
+                "NANZI": "15:39",
+                "LINGYA_SPORTS_PARK": "15:51",
+                "KAOHSIUNG_HOHSIN": "16:04"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "13:33",
+                "XINYING": "15:51",
+                "NANZI": "17:02",
+                "LINGYA_SPORTS_PARK": "17:21",
+                "KAOHSIUNG_HOHSIN": "17:35"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "05:03",
+                "XINYING": "07:10",
+                "NANZI": "08:11",
+                "LINGYA_SPORTS_PARK": "08:24",
+                "KAOHSIUNG_HOHSIN": "08:36"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "06:26",
+                "XINYING": "08:34",
+                "NANZI": "09:37",
+                "LINGYA_SPORTS_PARK": "09:48",
+                "KAOHSIUNG_HOHSIN": "10:01"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "09:31",
+                "XINYING": "11:52",
+                "NANZI": "12:52",
+                "LINGYA_SPORTS_PARK": "13:04",
+                "KAOHSIUNG_HOHSIN": "13:17"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "10:51",
+                "XINYING": "13:13",
+                "NANZI": "14:15",
+                "LINGYA_SPORTS_PARK": "14:28",
+                "KAOHSIUNG_HOHSIN": "14:41"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "17:58",
+                "XINYING": "20:22",
+                "NANZI": "21:19",
+                "LINGYA_SPORTS_PARK": "21:29",
+                "KAOHSIUNG_HOHSIN": "21:41"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "18:59",
+                "XINYING": "21:13",
+                "NANZI": "22:09",
+                "LINGYA_SPORTS_PARK": "22:19",
+                "KAOHSIUNG_HOHSIN": "22:31"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "19:54",
+                "XINYING": "22:04",
+                "NANZI": "22:58",
+                "LINGYA_SPORTS_PARK": "23:08",
+                "KAOHSIUNG_HOHSIN": "23:19"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "20:49",
+                "XINYING": "22:58",
+                "NANZI": "23:52",
+                "LINGYA_SPORTS_PARK": "24:02",
+                "KAOHSIUNG_HOHSIN": "24:14"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "21:44",
+                "XINYING": "23:51",
+                "NANZI": "24:43",
+                "LINGYA_SPORTS_PARK": "24:53",
+                "KAOHSIUNG_HOHSIN": "25:05"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "22:44",
+                "XINYING": "24:53",
+                "NANZI": "25:46",
+                "LINGYA_SPORTS_PARK": "25:56",
+                "KAOHSIUNG_HOHSIN": "26:07"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "23:41",
+                "XINYING": "25:50",
+                "NANZI": "26:45",
+                "LINGYA_SPORTS_PARK": "26:55",
+                "KAOHSIUNG_HOHSIN": "27:07"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "24:40",
+                "XINYING": "26:45",
+                "NANZI": "27:38",
+                "LINGYA_SPORTS_PARK": "27:48",
+                "KAOHSIUNG_HOHSIN": "28:00"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12260,7 +13264,14 @@
                 "NANZI": "24:47",
                 "LINGYA_SPORTS_PARK": "24:57",
                 "KAOHSIUNG_HOHSIN": "25:09"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12272,7 +13283,291 @@
                 "NANZI": "26:47",
                 "LINGYA_SPORTS_PARK": "26:57",
                 "KAOHSIUNG_HOHSIN": "27:09"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "12:56",
+                "XINYING": "15:11",
+                "NANZI": "16:22",
+                "LINGYA_SPORTS_PARK": "16:38",
+                "KAOHSIUNG_HOHSIN": "16:51"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "15:56",
+                "XINYING": "18:14",
+                "NANZI": "19:19",
+                "LINGYA_SPORTS_PARK": "19:31",
+                "KAOHSIUNG_HOHSIN": "19:43"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "22:48",
+                "XINYING": "24:57",
+                "NANZI": "25:50",
+                "LINGYA_SPORTS_PARK": "26:00",
+                "KAOHSIUNG_HOHSIN": "26:12"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "11:11",
+                "XINYING": "13:28",
+                "NANZI": "14:30",
+                "LINGYA_SPORTS_PARK": "14:43",
+                "KAOHSIUNG_HOHSIN": "14:56"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "14:55",
+                "XINYING": "17:12",
+                "NANZI": "18:26",
+                "LINGYA_SPORTS_PARK": "18:43",
+                "KAOHSIUNG_HOHSIN": "18:56"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "05:23",
+                "XINYING": "07:30",
+                "NANZI": "08:31",
+                "LINGYA_SPORTS_PARK": "08:44",
+                "KAOHSIUNG_HOHSIN": "08:56"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "12:05",
+                "XINYING": "14:20",
+                "NANZI": "15:28",
+                "LINGYA_SPORTS_PARK": "15:40",
+                "KAOHSIUNG_HOHSIN": "15:53"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "18:09",
+                "XINYING": "20:23",
+                "NANZI": "21:20",
+                "LINGYA_SPORTS_PARK": "21:30",
+                "KAOHSIUNG_HOHSIN": "21:42"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "19:04",
+                "XINYING": "21:14",
+                "NANZI": "22:10",
+                "LINGYA_SPORTS_PARK": "22:20",
+                "KAOHSIUNG_HOHSIN": "22:32"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "19:59",
+                "XINYING": "22:09",
+                "NANZI": "23:03",
+                "LINGYA_SPORTS_PARK": "23:13",
+                "KAOHSIUNG_HOHSIN": "23:24"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "20:56",
+                "XINYING": "23:05",
+                "NANZI": "23:57",
+                "LINGYA_SPORTS_PARK": "24:07",
+                "KAOHSIUNG_HOHSIN": "24:19"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12284,7 +13579,14 @@
                 "NANZI": "24:17",
                 "LINGYA_SPORTS_PARK": "24:27",
                 "KAOHSIUNG_HOHSIN": "24:39"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12296,7 +13598,14 @@
                 "NANZI": "25:31",
                 "LINGYA_SPORTS_PARK": "25:41",
                 "KAOHSIUNG_HOHSIN": "25:52"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12312,7 +13621,14 @@
                 "NANZI": "05:37",
                 "LINGYA_SPORTS_PARK": "05:47",
                 "KAOHSIUNG_HOHSIN": "05:58"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12327,7 +13643,14 @@
                 "NANZI": "07:05",
                 "LINGYA_SPORTS_PARK": "07:16",
                 "KAOHSIUNG_HOHSIN": "07:27"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12341,7 +13664,14 @@
                 "NANZI": "18:48",
                 "LINGYA_SPORTS_PARK": "19:05",
                 "KAOHSIUNG_HOHSIN": "19:17"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12355,7 +13685,14 @@
                 "NANZI": "20:03",
                 "LINGYA_SPORTS_PARK": "20:14",
                 "KAOHSIUNG_HOHSIN": "20:26"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12368,7 +13705,14 @@
                 "NANZI": "22:24",
                 "LINGYA_SPORTS_PARK": "22:34",
                 "KAOHSIUNG_HOHSIN": "22:46"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12381,7 +13725,14 @@
                 "NANZI": "23:36",
                 "LINGYA_SPORTS_PARK": "23:46",
                 "KAOHSIUNG_HOHSIN": "23:57"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12394,7 +13745,14 @@
                 "NANZI": "26:11",
                 "LINGYA_SPORTS_PARK": "26:21",
                 "KAOHSIUNG_HOHSIN": "26:33"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12407,7 +13765,457 @@
                 "NANZI": "27:22",
                 "LINGYA_SPORTS_PARK": "27:32",
                 "KAOHSIUNG_HOHSIN": "27:44"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "18:02",
+                "XINYING": "20:16",
+                "NANZI": "21:13",
+                "LINGYA_SPORTS_PARK": "21:23",
+                "KAOHSIUNG_HOHSIN": "21:35"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "05:43",
+                "XINYING": "07:50",
+                "NANZI": "08:51",
+                "LINGYA_SPORTS_PARK": "09:04",
+                "KAOHSIUNG_HOHSIN": "09:17"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "02:40",
+                "XINYING": "04:44",
+                "NANZI": "05:37",
+                "LINGYA_SPORTS_PARK": "05:47",
+                "KAOHSIUNG_HOHSIN": "05:58"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "23:45",
+                "XINYING": "25:54",
+                "NANZI": "26:49",
+                "LINGYA_SPORTS_PARK": "26:59",
+                "KAOHSIUNG_HOHSIN": "27:11"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "24:44",
+                "XINYING": "26:49",
+                "NANZI": "27:42",
+                "LINGYA_SPORTS_PARK": "27:52",
+                "KAOHSIUNG_HOHSIN": "28:04"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "01:43",
+                "XINYING": "03:47",
+                "NANZI": "04:40",
+                "LINGYA_SPORTS_PARK": "04:50",
+                "KAOHSIUNG_HOHSIN": "05:01"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "04:03",
+                "XINYING": "06:08",
+                "NANZI": "07:05",
+                "LINGYA_SPORTS_PARK": "07:16",
+                "KAOHSIUNG_HOHSIN": "07:27"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "07:11",
+                "XINYING": "09:29",
+                "NANZI": "10:30",
+                "LINGYA_SPORTS_PARK": "10:42",
+                "KAOHSIUNG_HOHSIN": "10:55"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "08:47",
+                "XINYING": "11:05",
+                "NANZI": "12:05",
+                "LINGYA_SPORTS_PARK": "12:17",
+                "KAOHSIUNG_HOHSIN": "12:30"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "10:07",
+                "XINYING": "12:29",
+                "NANZI": "13:29",
+                "LINGYA_SPORTS_PARK": "13:41",
+                "KAOHSIUNG_HOHSIN": "13:54"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "13:53",
+                "XINYING": "16:11",
+                "NANZI": "17:28",
+                "LINGYA_SPORTS_PARK": "17:47",
+                "KAOHSIUNG_HOHSIN": "18:01"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "11:25",
+                "XINYING": "13:42",
+                "NANZI": "14:44",
+                "LINGYA_SPORTS_PARK": "14:57",
+                "KAOHSIUNG_HOHSIN": "15:10"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "12:36",
+                "XINYING": "14:51",
+                "NANZI": "15:59",
+                "LINGYA_SPORTS_PARK": "16:11",
+                "KAOHSIUNG_HOHSIN": "16:24"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "15:16",
+                "XINYING": "17:34",
+                "NANZI": "18:48",
+                "LINGYA_SPORTS_PARK": "19:05",
+                "KAOHSIUNG_HOHSIN": "19:17"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "16:41",
+                "XINYING": "19:03",
+                "NANZI": "20:03",
+                "LINGYA_SPORTS_PARK": "20:14",
+                "KAOHSIUNG_HOHSIN": "20:26"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "21:18",
+                "XINYING": "23:25",
+                "NANZI": "24:17",
+                "LINGYA_SPORTS_PARK": "24:27",
+                "KAOHSIUNG_HOHSIN": "24:39"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "22:28",
+                "XINYING": "24:37",
+                "NANZI": "25:30",
+                "LINGYA_SPORTS_PARK": "25:40",
+                "KAOHSIUNG_HOHSIN": "25:51"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             }
           ]
         },
@@ -12436,7 +14244,14 @@
                 "NANZI": "05:08",
                 "XINYING": "05:56",
                 "HOHSIN_HSINCHU": "08:05"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12450,7 +14265,14 @@
                 "NANZI": "07:12",
                 "XINYING": "08:13",
                 "HOHSIN_HSINCHU": "10:30"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12464,7 +14286,14 @@
                 "NANZI": "19:18",
                 "XINYING": "20:10",
                 "HOHSIN_HSINCHU": "22:23"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12478,7 +14307,14 @@
                 "NANZI": "10:14",
                 "XINYING": "11:18",
                 "HOHSIN_HSINCHU": "13:35"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12492,7 +14328,14 @@
                 "NANZI": "11:16",
                 "XINYING": "12:18",
                 "HOHSIN_HSINCHU": "14:36"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12505,7 +14348,14 @@
                 "NANZI": "00:39",
                 "XINYING": "01:28",
                 "HOHSIN_HSINCHU": "03:34"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12518,7 +14368,14 @@
                 "NANZI": "01:38",
                 "XINYING": "02:25",
                 "HOHSIN_HSINCHU": "04:31"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12531,7 +14388,14 @@
                 "NANZI": "02:38",
                 "XINYING": "03:26",
                 "HOHSIN_HSINCHU": "05:32"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12547,7 +14411,14 @@
                 "NANZI": "23:10",
                 "XINYING": "23:57",
                 "HOHSIN_HSINCHU": "26:13"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12562,7 +14433,14 @@
                 "NANZI": "13:14",
                 "XINYING": "14:09",
                 "HOHSIN_HSINCHU": "16:43"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12577,7 +14455,14 @@
                 "NANZI": "15:15",
                 "XINYING": "16:11",
                 "HOHSIN_HSINCHU": "18:42"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12592,7 +14477,14 @@
                 "NANZI": "17:25",
                 "XINYING": "18:27",
                 "HOHSIN_HSINCHU": "20:42"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12606,7 +14498,14 @@
                 "NANZI": "21:53",
                 "XINYING": "22:42",
                 "HOHSIN_HSINCHU": "24:40"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12621,7 +14520,14 @@
                 "NANZI": "03:08",
                 "XINYING": "03:56",
                 "HOHSIN_HSINCHU": "06:02"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12635,7 +14541,14 @@
                 "NANZI": "09:18",
                 "XINYING": "10:24",
                 "HOHSIN_HSINCHU": "12:42"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12649,7 +14562,14 @@
                 "NANZI": "10:18",
                 "XINYING": "11:22",
                 "HOHSIN_HSINCHU": "13:39"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12663,7 +14583,14 @@
                 "NANZI": "04:08",
                 "XINYING": "04:55",
                 "HOHSIN_HSINCHU": "07:01"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12679,7 +14606,14 @@
                 "NANZI": "14:16",
                 "XINYING": "15:13",
                 "HOHSIN_HSINCHU": "17:41"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12696,7 +14630,14 @@
                 "NANZI": "16:17",
                 "XINYING": "17:18",
                 "HOHSIN_HSINCHU": "19:43"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12713,7 +14654,14 @@
                 "NANZI": "24:08",
                 "XINYING": "24:57",
                 "HOHSIN_HSINCHU": "27:04"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12732,7 +14680,14 @@
                 "NANZI": "12:15",
                 "XINYING": "13:10",
                 "HOHSIN_HSINCHU": "15:33"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12750,7 +14705,14 @@
                 "NANZI": "08:19",
                 "XINYING": "09:21",
                 "HOHSIN_HSINCHU": "11:39"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12768,7 +14730,14 @@
                 "NANZI": "02:04",
                 "XINYING": "02:52",
                 "HOHSIN_HSINCHU": "04:58"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12784,7 +14753,14 @@
                 "NANZI": "05:29",
                 "XINYING": "06:17",
                 "HOHSIN_HSINCHU": "08:35"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12800,7 +14776,14 @@
                 "NANZI": "06:53",
                 "XINYING": "07:47",
                 "HOHSIN_HSINCHU": "10:02"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12813,7 +14796,14 @@
                 "NANZI": "01:05",
                 "XINYING": "01:52",
                 "HOHSIN_HSINCHU": "03:58"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12826,7 +14816,169 @@
                 "NANZI": "20:34",
                 "XINYING": "21:27",
                 "HOHSIN_HSINCHU": "23:38"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "09:45",
+                "ZHONGZHENG_HOHSIN": "09:56",
+                "JIURU_HOHSIN": "10:05",
+                "NANZI": "10:18",
+                "XINYING": "11:22",
+                "HOHSIN_HSINCHU": "13:39"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "02:45",
+                "ZHONGZHENG_HOHSIN": "02:55",
+                "JIURU_HOHSIN": "02:59",
+                "NANZI": "03:08",
+                "XINYING": "03:55",
+                "HOHSIN_HSINCHU": "06:01"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "08:45",
+                "ZHONGZHENG_HOHSIN": "08:55",
+                "JIURU_HOHSIN": "09:04",
+                "NANZI": "09:18",
+                "XINYING": "10:24",
+                "HOHSIN_HSINCHU": "12:41"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "05:25",
+                "ZHONGZHENG_HOHSIN": "05:35",
+                "JIURU_HOHSIN": "05:40",
+                "NANZI": "05:49",
+                "XINYING": "06:37",
+                "HOHSIN_HSINCHU": "08:55"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "19:41",
+                "ZHONGZHENG_HOHSIN": "19:51",
+                "JIURU_HOHSIN": "20:00",
+                "NANZI": "20:10",
+                "XINYING": "21:03",
+                "HOHSIN_HSINCHU": "23:14"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SAT"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "04:05",
+                "ZHONGZHENG_HOHSIN": "04:15",
+                "JIURU_HOHSIN": "04:19",
+                "NANZI": "04:28",
+                "XINYING": "05:15",
+                "HOHSIN_HSINCHU": "07:24"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12839,7 +14991,14 @@
                 "NANZI": "06:12",
                 "XINYING": "07:06",
                 "HOHSIN_HSINCHU": "09:21"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12852,33 +15011,139 @@
                 "NANZI": "11:12",
                 "XINYING": "12:14",
                 "HOHSIN_HSINCHU": "14:32"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
                 "SUN"
               ],
               "times": {
-                "KAOHSIUNG_HOHSIN": "06:05",
-                "ZHONGZHENG_HOHSIN": "06:15",
-                "JIURU_HOHSIN": "06:21",
-                "NANZI": "06:33",
-                "XINYING": "07:27",
-                "HOHSIN_HSINCHU": "09:42"
-              }
+                "KAOHSIUNG_HOHSIN": "05:45",
+                "ZHONGZHENG_HOHSIN": "05:55",
+                "JIURU_HOHSIN": "06:00",
+                "NANZI": "06:12",
+                "XINYING": "07:06",
+                "HOHSIN_HSINCHU": "09:21"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
                 "SUN"
               ],
               "times": {
-                "KAOHSIUNG_HOHSIN": "07:15",
-                "ZHONGZHENG_HOHSIN": "07:27",
-                "JIURU_HOHSIN": "07:35",
-                "NANZI": "07:46",
-                "XINYING": "08:47",
-                "HOHSIN_HSINCHU": "11:04"
-              }
+                "KAOHSIUNG_HOHSIN": "10:41",
+                "ZHONGZHENG_HOHSIN": "10:53",
+                "JIURU_HOHSIN": "11:00",
+                "NANZI": "11:12",
+                "XINYING": "12:15",
+                "HOHSIN_HSINCHU": "14:33"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "12:41",
+                "ZHONGZHENG_HOHSIN": "12:52",
+                "JIURU_HOHSIN": "12:59",
+                "NANZI": "13:10",
+                "XINYING": "14:05",
+                "HOHSIN_HSINCHU": "16:39"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "13:41",
+                "ZHONGZHENG_HOHSIN": "13:53",
+                "JIURU_HOHSIN": "14:00",
+                "NANZI": "14:12",
+                "XINYING": "15:09",
+                "HOHSIN_HSINCHU": "17:37"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "14:41",
+                "ZHONGZHENG_HOHSIN": "14:53",
+                "JIURU_HOHSIN": "15:00",
+                "NANZI": "15:11",
+                "XINYING": "16:07",
+                "HOHSIN_HSINCHU": "18:38"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12891,7 +15156,19 @@
                 "NANZI": "16:13",
                 "XINYING": "17:14",
                 "HOHSIN_HSINCHU": "19:39"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12904,7 +15181,19 @@
                 "NANZI": "17:21",
                 "XINYING": "18:23",
                 "HOHSIN_HSINCHU": "20:38"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12917,7 +15206,19 @@
                 "NANZI": "18:25",
                 "XINYING": "19:20",
                 "HOHSIN_HSINCHU": "21:34"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12930,7 +15231,19 @@
                 "NANZI": "19:14",
                 "XINYING": "20:06",
                 "HOHSIN_HSINCHU": "22:19"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12943,7 +15256,159 @@
                 "NANZI": "21:14",
                 "XINYING": "22:03",
                 "HOHSIN_HSINCHU": "24:01"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "06:05",
+                "ZHONGZHENG_HOHSIN": "06:15",
+                "JIURU_HOHSIN": "06:21",
+                "NANZI": "06:33",
+                "XINYING": "07:27",
+                "HOHSIN_HSINCHU": "09:42"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "07:15",
+                "ZHONGZHENG_HOHSIN": "07:27",
+                "JIURU_HOHSIN": "07:35",
+                "NANZI": "07:46",
+                "XINYING": "08:47",
+                "HOHSIN_HSINCHU": "11:04"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "15:41",
+                "ZHONGZHENG_HOHSIN": "15:53",
+                "JIURU_HOHSIN": "16:01",
+                "NANZI": "16:13",
+                "XINYING": "17:14",
+                "HOHSIN_HSINCHU": "19:39"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "16:41",
+                "ZHONGZHENG_HOHSIN": "16:55",
+                "JIURU_HOHSIN": "17:05",
+                "NANZI": "17:21",
+                "XINYING": "18:23",
+                "HOHSIN_HSINCHU": "20:38"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "17:41",
+                "ZHONGZHENG_HOHSIN": "17:55",
+                "JIURU_HOHSIN": "18:07",
+                "NANZI": "18:25",
+                "XINYING": "19:20",
+                "HOHSIN_HSINCHU": "21:34"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "18:41",
+                "ZHONGZHENG_HOHSIN": "18:52",
+                "JIURU_HOHSIN": "19:02",
+                "NANZI": "19:14",
+                "XINYING": "20:06",
+                "HOHSIN_HSINCHU": "22:19"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "20:45",
+                "ZHONGZHENG_HOHSIN": "20:56",
+                "JIURU_HOHSIN": "21:04",
+                "NANZI": "21:14",
+                "XINYING": "22:03",
+                "HOHSIN_HSINCHU": "24:01"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12956,7 +15421,14 @@
                 "NANZI": "24:04",
                 "XINYING": "24:53",
                 "HOHSIN_HSINCHU": "27:00"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12971,7 +15443,126 @@
                 "NANZI": "18:29",
                 "XINYING": "19:24",
                 "HOHSIN_HSINCHU": "21:38"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "06:45",
+                "ZHONGZHENG_HOHSIN": "06:55",
+                "JIURU_HOHSIN": "07:01",
+                "NANZI": "07:12",
+                "XINYING": "08:13",
+                "HOHSIN_HSINCHU": "10:30"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "22:45",
+                "ZHONGZHENG_HOHSIN": "22:55",
+                "JIURU_HOHSIN": "23:01",
+                "NANZI": "23:10",
+                "XINYING": "23:57",
+                "HOHSIN_HSINCHU": "26:09"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "23:45",
+                "ZHONGZHENG_HOHSIN": "23:55",
+                "JIURU_HOHSIN": "23:59",
+                "NANZI": "24:08",
+                "XINYING": "24:57",
+                "HOHSIN_HSINCHU": "27:04"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SAT"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "10:45",
+                "ZHONGZHENG_HOHSIN": "10:57",
+                "JIURU_HOHSIN": "11:04",
+                "NANZI": "11:16",
+                "XINYING": "12:19",
+                "HOHSIN_HSINCHU": "14:37"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2026-12-25",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12985,7 +15576,301 @@
                 "NANZI": "22:13",
                 "XINYING": "23:04",
                 "HOHSIN_HSINCHU": "25:20"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "09:41",
+                "ZHONGZHENG_HOHSIN": "09:52",
+                "JIURU_HOHSIN": "10:01",
+                "NANZI": "10:14",
+                "XINYING": "11:18",
+                "HOHSIN_HSINCHU": "13:35"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2026-12-26",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "04:45",
+                "ZHONGZHENG_HOHSIN": "04:55",
+                "JIURU_HOHSIN": "04:59",
+                "NANZI": "05:08",
+                "XINYING": "05:56",
+                "HOHSIN_HSINCHU": "08:05"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "12:45",
+                "ZHONGZHENG_HOHSIN": "12:56",
+                "JIURU_HOHSIN": "13:03",
+                "NANZI": "13:14",
+                "XINYING": "14:09",
+                "HOHSIN_HSINCHU": "16:43"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "14:45",
+                "ZHONGZHENG_HOHSIN": "14:57",
+                "JIURU_HOHSIN": "15:04",
+                "NANZI": "15:15",
+                "XINYING": "16:11",
+                "HOHSIN_HSINCHU": "18:42"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "15:45",
+                "ZHONGZHENG_HOHSIN": "15:57",
+                "JIURU_HOHSIN": "16:05",
+                "NANZI": "16:17",
+                "XINYING": "17:18",
+                "HOHSIN_HSINCHU": "19:43"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "16:45",
+                "ZHONGZHENG_HOHSIN": "16:59",
+                "JIURU_HOHSIN": "17:09",
+                "NANZI": "17:25",
+                "XINYING": "18:27",
+                "HOHSIN_HSINCHU": "20:42"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU",
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "18:45",
+                "ZHONGZHENG_HOHSIN": "18:56",
+                "JIURU_HOHSIN": "19:06",
+                "NANZI": "19:18",
+                "XINYING": "20:10",
+                "HOHSIN_HSINCHU": "22:23"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "00:15",
+                "ZHONGZHENG_HOHSIN": "00:25",
+                "JIURU_HOHSIN": "00:29",
+                "NANZI": "00:39",
+                "XINYING": "01:28",
+                "HOHSIN_HSINCHU": "03:34"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "01:15",
+                "ZHONGZHENG_HOHSIN": "01:25",
+                "JIURU_HOHSIN": "01:29",
+                "NANZI": "01:38",
+                "XINYING": "02:25",
+                "HOHSIN_HSINCHU": "04:31"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "02:15",
+                "ZHONGZHENG_HOHSIN": "02:25",
+                "JIURU_HOHSIN": "02:29",
+                "NANZI": "02:38",
+                "XINYING": "03:26",
+                "HOHSIN_HSINCHU": "05:32"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "21:25",
+                "ZHONGZHENG_HOHSIN": "21:35",
+                "JIURU_HOHSIN": "21:43",
+                "NANZI": "21:53",
+                "XINYING": "22:42",
+                "HOHSIN_HSINCHU": "24:40"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -12998,7 +15883,14 @@
                 "NANZI": "15:36",
                 "XINYING": "16:32",
                 "HOHSIN_HSINCHU": "19:03"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -13011,7 +15903,14 @@
                 "NANZI": "17:01",
                 "XINYING": "18:03",
                 "HOHSIN_HSINCHU": "20:18"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -13024,7 +15923,14 @@
                 "NANZI": "19:36",
                 "XINYING": "20:28",
                 "HOHSIN_HSINCHU": "22:41"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -13037,7 +15943,14 @@
                 "NANZI": "23:28",
                 "XINYING": "24:15",
                 "HOHSIN_HSINCHU": "26:22"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -13052,7 +15965,14 @@
                 "NANZI": "20:10",
                 "XINYING": "21:03",
                 "HOHSIN_HSINCHU": "23:14"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -13068,7 +15988,14 @@
                 "NANZI": "03:48",
                 "XINYING": "04:36",
                 "HOHSIN_HSINCHU": "06:42"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -13085,7 +16012,14 @@
                 "NANZI": "01:09",
                 "XINYING": "01:56",
                 "HOHSIN_HSINCHU": "04:02"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -13100,7 +16034,14 @@
                 "NANZI": "09:39",
                 "XINYING": "10:45",
                 "HOHSIN_HSINCHU": "13:03"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -13115,7 +16056,14 @@
                 "NANZI": "10:57",
                 "XINYING": "12:01",
                 "HOHSIN_HSINCHU": "14:19"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -13129,7 +16077,14 @@
                 "NANZI": "13:35",
                 "XINYING": "14:30",
                 "HOHSIN_HSINCHU": "17:04"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -13143,7 +16098,14 @@
                 "NANZI": "14:56",
                 "XINYING": "15:53",
                 "HOHSIN_HSINCHU": "18:21"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -13157,7 +16119,14 @@
                 "NANZI": "17:47",
                 "XINYING": "18:49",
                 "HOHSIN_HSINCHU": "21:04"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -13171,7 +16140,14 @@
                 "NANZI": "19:04",
                 "XINYING": "19:56",
                 "HOHSIN_HSINCHU": "22:10"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -13185,7 +16161,446 @@
                 "NANZI": "22:51",
                 "XINYING": "23:42",
                 "HOHSIN_HSINCHU": "25:58"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "00:45",
+                "ZHONGZHENG_HOHSIN": "00:55",
+                "JIURU_HOHSIN": "00:59",
+                "NANZI": "01:09",
+                "XINYING": "01:56",
+                "HOHSIN_HSINCHU": "04:02"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "01:41",
+                "ZHONGZHENG_HOHSIN": "01:51",
+                "JIURU_HOHSIN": "01:55",
+                "NANZI": "02:04",
+                "XINYING": "02:52",
+                "HOHSIN_HSINCHU": "04:58"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "21:45",
+                "ZHONGZHENG_HOHSIN": "21:55",
+                "JIURU_HOHSIN": "22:03",
+                "NANZI": "22:13",
+                "XINYING": "23:04",
+                "HOHSIN_HSINCHU": "25:16"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2026-12-24",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-28",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "07:45",
+                "ZHONGZHENG_HOHSIN": "07:57",
+                "JIURU_HOHSIN": "08:05",
+                "NANZI": "08:19",
+                "XINYING": "09:21",
+                "HOHSIN_HSINCHU": "11:39"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "11:45",
+                "ZHONGZHENG_HOHSIN": "11:57",
+                "JIURU_HOHSIN": "12:04",
+                "NANZI": "12:15",
+                "XINYING": "13:10",
+                "HOHSIN_HSINCHU": "15:33"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-27",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU",
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "13:45",
+                "ZHONGZHENG_HOHSIN": "13:57",
+                "JIURU_HOHSIN": "14:04",
+                "NANZI": "14:16",
+                "XINYING": "15:13",
+                "HOHSIN_HSINCHU": "17:41"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU",
+                "SUN"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "17:45",
+                "ZHONGZHENG_HOHSIN": "17:59",
+                "JIURU_HOHSIN": "18:11",
+                "NANZI": "18:29",
+                "XINYING": "19:24",
+                "HOHSIN_HSINCHU": "21:38"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-26",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED",
+                "THU"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "03:25",
+                "ZHONGZHENG_HOHSIN": "03:35",
+                "JIURU_HOHSIN": "03:39",
+                "NANZI": "03:48",
+                "XINYING": "04:35",
+                "HOHSIN_HSINCHU": "06:41"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "05:05",
+                "ZHONGZHENG_HOHSIN": "05:15",
+                "JIURU_HOHSIN": "05:20",
+                "NANZI": "05:29",
+                "XINYING": "06:17",
+                "HOHSIN_HSINCHU": "08:35"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "06:25",
+                "ZHONGZHENG_HOHSIN": "06:35",
+                "JIURU_HOHSIN": "06:41",
+                "NANZI": "06:53",
+                "XINYING": "07:47",
+                "HOHSIN_HSINCHU": "10:02"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "09:05",
+                "ZHONGZHENG_HOHSIN": "09:16",
+                "JIURU_HOHSIN": "09:25",
+                "NANZI": "09:39",
+                "XINYING": "10:45",
+                "HOHSIN_HSINCHU": "13:02"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "10:25",
+                "ZHONGZHENG_HOHSIN": "10:37",
+                "JIURU_HOHSIN": "10:44",
+                "NANZI": "10:57",
+                "XINYING": "12:01",
+                "HOHSIN_HSINCHU": "14:19"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "15:05",
+                "ZHONGZHENG_HOHSIN": "15:17",
+                "JIURU_HOHSIN": "15:25",
+                "NANZI": "15:36",
+                "XINYING": "16:32",
+                "HOHSIN_HSINCHU": "19:03"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "16:25",
+                "ZHONGZHENG_HOHSIN": "16:39",
+                "JIURU_HOHSIN": "16:49",
+                "NANZI": "17:01",
+                "XINYING": "18:03",
+                "HOHSIN_HSINCHU": "20:18"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "19:05",
+                "ZHONGZHENG_HOHSIN": "19:15",
+                "JIURU_HOHSIN": "19:24",
+                "NANZI": "19:36",
+                "XINYING": "20:28",
+                "HOHSIN_HSINCHU": "22:41"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "WED"
+              ],
+              "times": {
+                "KAOHSIUNG_HOHSIN": "23:05",
+                "ZHONGZHENG_HOHSIN": "23:15",
+                "JIURU_HOHSIN": "23:19",
+                "NANZI": "23:28",
+                "XINYING": "24:15",
+                "HOHSIN_HSINCHU": "26:22"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-22",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-24",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             }
           ]
         },
@@ -13208,7 +16623,14 @@
                 "NANZI": "21:58",
                 "LINGYA_SPORTS_PARK": "22:13",
                 "KAOHSIUNG_HOHSIN": "22:25"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             }
           ]
         },
@@ -13233,7 +16655,14 @@
                 "JIURU_HOHSIN": "15:03",
                 "NANZI": "15:13",
                 "HOHSIN_HSINCHU": "18:52"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             }
           ]
         },
@@ -13254,7 +16683,14 @@
                 "HOHSIN_HSINCHU": "16:50",
                 "LINGYA_SPORTS_PARK": "20:30",
                 "KAOHSIUNG_HOHSIN": "20:43"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -13264,7 +16700,58 @@
                 "HOHSIN_HSINCHU": "18:53",
                 "LINGYA_SPORTS_PARK": "21:57",
                 "KAOHSIUNG_HOHSIN": "22:09"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "16:50",
+                "LINGYA_SPORTS_PARK": "20:30",
+                "KAOHSIUNG_HOHSIN": "20:43"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
+            },
+            {
+              "days": [
+                "THU"
+              ],
+              "times": {
+                "HOHSIN_HSINCHU": "18:53",
+                "LINGYA_SPORTS_PARK": "21:57",
+                "KAOHSIUNG_HOHSIN": "22:09"
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-01-01",
+                  "endDate": "2026-12-23",
+                  "runs": false
+                },
+                {
+                  "startDate": "2026-12-25",
+                  "endDate": "2027-12-31",
+                  "runs": false
+                }
+              ]
             }
           ]
         },
@@ -13287,7 +16774,14 @@
                 "ZHONGZHENG_HOHSIN": "12:36",
                 "JIURU_HOHSIN": "12:44",
                 "HOHSIN_HSINCHU": "16:10"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             }
           ]
         },
@@ -13310,7 +16804,14 @@
                 "XINYING": "18:08",
                 "LINGYA_SPORTS_PARK": "19:14",
                 "KAOHSIUNG_HOHSIN": "19:27"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             }
           ]
         },
@@ -13335,7 +16836,14 @@
                 "JIURU_HOHSIN": "18:59",
                 "XINYING": "20:03",
                 "HOHSIN_HSINCHU": "22:26"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             },
             {
               "days": [
@@ -13347,7 +16855,14 @@
                 "JIURU_HOHSIN": "12:53",
                 "XINYING": "13:51",
                 "HOHSIN_HSINCHU": "16:41"
-              }
+              },
+              "serviceExceptions": [
+                {
+                  "startDate": "2026-12-23",
+                  "endDate": "2026-12-27",
+                  "runs": false
+                }
+              ]
             }
           ]
         }
