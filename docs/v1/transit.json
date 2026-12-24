@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "holidays": [
     "2026-01-01",
     "2026-02-15",
@@ -17962,6 +17962,58 @@
                 "SUN"
               ],
               "times": {
+                "TAICHUNG_TRANSFER_CENTER": "12:55",
+                "CHAOMA": "13:14",
+                "NTHU_NORTH_GATE": "14:23",
+                "HSINCHU_BUS_STATION": "14:34"
+              }
+            },
+            {
+              "days": [
+                "FRI",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "TAICHUNG_TRANSFER_CENTER": "13:55",
+                "CHAOMA": "14:16",
+                "NTHU_NORTH_GATE": "15:29",
+                "HSINCHU_BUS_STATION": "15:40"
+              }
+            },
+            {
+              "days": [
+                "FRI",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "TAICHUNG_TRANSFER_CENTER": "14:55",
+                "CHAOMA": "15:15",
+                "NTHU_NORTH_GATE": "16:30",
+                "HSINCHU_BUS_STATION": "16:41"
+              }
+            },
+            {
+              "days": [
+                "FRI",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "TAICHUNG_TRANSFER_CENTER": "18:05",
+                "CHAOMA": "18:28",
+                "NTHU_NORTH_GATE": "19:41",
+                "HSINCHU_BUS_STATION": "19:52"
+              }
+            },
+            {
+              "days": [
+                "FRI",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
                 "TAICHUNG_TRANSFER_CENTER": "20:35",
                 "CHAOMA": "21:04",
                 "NTHU_NORTH_GATE": "22:17",
@@ -17970,67 +18022,13 @@
             },
             {
               "days": [
-                "FRI",
-                "SUN"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "14:25",
-                "CHAOMA": "14:45",
-                "NTHU_NORTH_GATE": "15:58",
-                "HSINCHU_BUS_STATION": "16:09"
-              }
-            },
-            {
-              "days": [
-                "FRI"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "09:15",
-                "CHAOMA": "09:36",
-                "NTHU_NORTH_GATE": "10:46",
-                "HSINCHU_BUS_STATION": "10:56"
-              }
-            },
-            {
-              "days": [
-                "FRI"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "14:00",
-                "CHAOMA": "14:20",
-                "NTHU_NORTH_GATE": "15:33",
-                "HSINCHU_BUS_STATION": "15:44"
-              }
-            },
-            {
-              "days": [
-                "FRI"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "17:30",
-                "CHAOMA": "17:58",
-                "NTHU_NORTH_GATE": "19:13",
-                "HSINCHU_BUS_STATION": "19:24"
-              }
-            },
-            {
-              "days": [
-                "FRI"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "19:55",
-                "CHAOMA": "20:15",
-                "NTHU_NORTH_GATE": "21:28",
-                "HSINCHU_BUS_STATION": "21:38"
-              }
-            },
-            {
-              "days": [
                 "MON",
                 "TUE",
                 "WED",
                 "THU",
-                "SAT"
+                "FRI",
+                "SAT",
+                "SUN"
               ],
               "times": {
                 "TAICHUNG_TRANSFER_CENTER": "09:50",
@@ -18080,84 +18078,6 @@
                 "NTHU_NORTH_GATE": "20:11",
                 "HSINCHU_BUS_STATION": "20:20"
               }
-            },
-            {
-              "days": [
-                "SAT",
-                "SUN"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "14:55",
-                "CHAOMA": "15:15",
-                "NTHU_NORTH_GATE": "16:30",
-                "HSINCHU_BUS_STATION": "16:41"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "12:55",
-                "CHAOMA": "13:14",
-                "NTHU_NORTH_GATE": "14:23",
-                "HSINCHU_BUS_STATION": "14:34"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "13:55",
-                "CHAOMA": "14:16",
-                "NTHU_NORTH_GATE": "15:29",
-                "HSINCHU_BUS_STATION": "15:40"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "18:05",
-                "CHAOMA": "18:28",
-                "NTHU_NORTH_GATE": "19:41",
-                "HSINCHU_BUS_STATION": "19:52"
-              }
-            },
-            {
-              "days": [
-                "SUN"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "09:55",
-                "CHAOMA": "10:16",
-                "NTHU_NORTH_GATE": "11:27",
-                "HSINCHU_BUS_STATION": "11:38"
-              }
-            },
-            {
-              "days": [
-                "SUN"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "18:15",
-                "CHAOMA": "18:38",
-                "NTHU_NORTH_GATE": "19:51",
-                "HSINCHU_BUS_STATION": "20:02"
-              }
-            },
-            {
-              "days": [
-                "SUN"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "19:35",
-                "CHAOMA": "19:55",
-                "NTHU_NORTH_GATE": "21:05",
-                "HSINCHU_BUS_STATION": "21:15"
-              }
             }
           ]
         },
@@ -18178,10 +18098,75 @@
                 "SUN"
               ],
               "times": {
+                "TAICHUNG_TRANSFER_CENTER": "06:25",
+                "CHAOMA": "06:40",
+                "NTHU_NORTH_GATE": "07:48",
+                "HSINCHU_BUS_STATION": "07:57"
+              }
+            },
+            {
+              "days": [
+                "FRI",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "TAICHUNG_TRANSFER_CENTER": "06:55",
+                "CHAOMA": "07:10",
+                "NTHU_NORTH_GATE": "08:21",
+                "HSINCHU_BUS_STATION": "08:31"
+              }
+            },
+            {
+              "days": [
+                "FRI",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "TAICHUNG_TRANSFER_CENTER": "07:25",
+                "CHAOMA": "07:44",
+                "NTHU_NORTH_GATE": "08:55",
+                "HSINCHU_BUS_STATION": "09:05"
+              }
+            },
+            {
+              "days": [
+                "FRI",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
                 "TAICHUNG_TRANSFER_CENTER": "07:55",
                 "CHAOMA": "08:14",
                 "NTHU_NORTH_GATE": "09:22",
                 "HSINCHU_BUS_STATION": "09:32"
+              }
+            },
+            {
+              "days": [
+                "FRI",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "TAICHUNG_TRANSFER_CENTER": "08:25",
+                "CHAOMA": "08:47",
+                "NTHU_NORTH_GATE": "09:55",
+                "HSINCHU_BUS_STATION": "10:05"
+              }
+            },
+            {
+              "days": [
+                "FRI",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "TAICHUNG_TRANSFER_CENTER": "09:05",
+                "CHAOMA": "09:26",
+                "NTHU_NORTH_GATE": "10:36",
+                "HSINCHU_BUS_STATION": "10:46"
               }
             },
             {
@@ -18256,6 +18241,45 @@
                 "SUN"
               ],
               "times": {
+                "TAICHUNG_TRANSFER_CENTER": "13:25",
+                "CHAOMA": "13:46",
+                "NTHU_NORTH_GATE": "14:55",
+                "HSINCHU_BUS_STATION": "15:06"
+              }
+            },
+            {
+              "days": [
+                "FRI",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "TAICHUNG_TRANSFER_CENTER": "14:25",
+                "CHAOMA": "14:45",
+                "NTHU_NORTH_GATE": "15:58",
+                "HSINCHU_BUS_STATION": "16:09"
+              }
+            },
+            {
+              "days": [
+                "FRI",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "TAICHUNG_TRANSFER_CENTER": "16:15",
+                "CHAOMA": "16:38",
+                "NTHU_NORTH_GATE": "17:55",
+                "HSINCHU_BUS_STATION": "18:05"
+              }
+            },
+            {
+              "days": [
+                "FRI",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
                 "TAICHUNG_TRANSFER_CENTER": "16:55",
                 "CHAOMA": "17:18",
                 "NTHU_NORTH_GATE": "18:33",
@@ -18265,118 +18289,27 @@
             {
               "days": [
                 "FRI",
+                "SAT",
                 "SUN"
               ],
               "times": {
-                "TAICHUNG_TRANSFER_CENTER": "08:35",
-                "CHAOMA": "08:57",
-                "NTHU_NORTH_GATE": "10:05",
-                "HSINCHU_BUS_STATION": "10:15"
+                "TAICHUNG_TRANSFER_CENTER": "18:30",
+                "CHAOMA": "18:53",
+                "NTHU_NORTH_GATE": "20:06",
+                "HSINCHU_BUS_STATION": "20:15"
               }
             },
             {
               "days": [
                 "FRI",
+                "SAT",
                 "SUN"
               ],
               "times": {
-                "TAICHUNG_TRANSFER_CENTER": "12:55",
-                "CHAOMA": "13:14",
-                "NTHU_NORTH_GATE": "14:23",
-                "HSINCHU_BUS_STATION": "14:34"
-              }
-            },
-            {
-              "days": [
-                "FRI",
-                "SUN"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "15:25",
-                "CHAOMA": "15:46",
-                "NTHU_NORTH_GATE": "17:01",
-                "HSINCHU_BUS_STATION": "17:11"
-              }
-            },
-            {
-              "days": [
-                "FRI",
-                "SUN"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "15:55",
-                "CHAOMA": "16:16",
-                "NTHU_NORTH_GATE": "17:33",
-                "HSINCHU_BUS_STATION": "17:43"
-              }
-            },
-            {
-              "days": [
-                "FRI",
-                "SUN"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "16:25",
-                "CHAOMA": "16:48",
-                "NTHU_NORTH_GATE": "18:05",
-                "HSINCHU_BUS_STATION": "18:15"
-              }
-            },
-            {
-              "days": [
-                "FRI",
-                "SUN"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "17:55",
-                "CHAOMA": "18:23",
-                "NTHU_NORTH_GATE": "19:36",
-                "HSINCHU_BUS_STATION": "19:47"
-              }
-            },
-            {
-              "days": [
-                "FRI",
-                "SUN"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "18:55",
-                "CHAOMA": "19:18",
-                "NTHU_NORTH_GATE": "20:28",
-                "HSINCHU_BUS_STATION": "20:37"
-              }
-            },
-            {
-              "days": [
-                "FRI"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "09:55",
-                "CHAOMA": "10:16",
-                "NTHU_NORTH_GATE": "11:27",
-                "HSINCHU_BUS_STATION": "11:38"
-              }
-            },
-            {
-              "days": [
-                "FRI"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "14:55",
-                "CHAOMA": "15:15",
-                "NTHU_NORTH_GATE": "16:30",
-                "HSINCHU_BUS_STATION": "16:41"
-              }
-            },
-            {
-              "days": [
-                "FRI"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "18:25",
-                "CHAOMA": "18:48",
-                "NTHU_NORTH_GATE": "20:01",
-                "HSINCHU_BUS_STATION": "20:10"
+                "TAICHUNG_TRANSFER_CENTER": "19:15",
+                "CHAOMA": "19:35",
+                "NTHU_NORTH_GATE": "20:45",
+                "HSINCHU_BUS_STATION": "20:54"
               }
             },
             {
@@ -18403,13 +18336,14 @@
                 "WED",
                 "THU",
                 "FRI",
+                "SAT",
                 "SUN"
               ],
               "times": {
-                "TAICHUNG_TRANSFER_CENTER": "06:35",
-                "CHAOMA": "06:50",
-                "NTHU_NORTH_GATE": "07:58",
-                "HSINCHU_BUS_STATION": "08:08"
+                "TAICHUNG_TRANSFER_CENTER": "15:35",
+                "CHAOMA": "15:56",
+                "NTHU_NORTH_GATE": "17:12",
+                "HSINCHU_BUS_STATION": "17:22"
               }
             },
             {
@@ -18419,36 +18353,6 @@
                 "WED",
                 "THU",
                 "FRI",
-                "SUN"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "07:15",
-                "CHAOMA": "07:34",
-                "NTHU_NORTH_GATE": "08:45",
-                "HSINCHU_BUS_STATION": "08:55"
-              }
-            },
-            {
-              "days": [
-                "MON",
-                "TUE",
-                "WED",
-                "THU",
-                "FRI"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "13:30",
-                "CHAOMA": "13:51",
-                "NTHU_NORTH_GATE": "15:00",
-                "HSINCHU_BUS_STATION": "15:11"
-              }
-            },
-            {
-              "days": [
-                "MON",
-                "TUE",
-                "WED",
-                "THU",
                 "SAT",
                 "SUN"
               ],
@@ -18464,14 +18368,27 @@
                 "MON",
                 "TUE",
                 "WED",
-                "THU",
-                "SAT"
+                "THU"
               ],
               "times": {
-                "TAICHUNG_TRANSFER_CENTER": "15:35",
-                "CHAOMA": "15:56",
-                "NTHU_NORTH_GATE": "17:12",
-                "HSINCHU_BUS_STATION": "17:22"
+                "TAICHUNG_TRANSFER_CENTER": "06:35",
+                "CHAOMA": "06:50",
+                "NTHU_NORTH_GATE": "07:58",
+                "HSINCHU_BUS_STATION": "08:08"
+              }
+            },
+            {
+              "days": [
+                "MON",
+                "TUE",
+                "WED",
+                "THU"
+              ],
+              "times": {
+                "TAICHUNG_TRANSFER_CENTER": "07:15",
+                "CHAOMA": "07:34",
+                "NTHU_NORTH_GATE": "08:45",
+                "HSINCHU_BUS_STATION": "08:55"
               }
             },
             {
@@ -18538,6 +18455,20 @@
                 "THU"
               ],
               "times": {
+                "TAICHUNG_TRANSFER_CENTER": "13:30",
+                "CHAOMA": "13:51",
+                "NTHU_NORTH_GATE": "15:00",
+                "HSINCHU_BUS_STATION": "15:11"
+              }
+            },
+            {
+              "days": [
+                "MON",
+                "TUE",
+                "WED",
+                "THU"
+              ],
+              "times": {
                 "TAICHUNG_TRANSFER_CENTER": "16:35",
                 "CHAOMA": "16:58",
                 "NTHU_NORTH_GATE": "18:15",
@@ -18556,161 +18487,6 @@
                 "CHAOMA": "19:55",
                 "NTHU_NORTH_GATE": "21:05",
                 "HSINCHU_BUS_STATION": "21:15"
-              }
-            },
-            {
-              "days": [
-                "SAT",
-                "SUN"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "13:25",
-                "CHAOMA": "13:46",
-                "NTHU_NORTH_GATE": "14:55",
-                "HSINCHU_BUS_STATION": "15:06"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "06:25",
-                "CHAOMA": "06:40",
-                "NTHU_NORTH_GATE": "07:48",
-                "HSINCHU_BUS_STATION": "07:57"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "06:55",
-                "CHAOMA": "07:10",
-                "NTHU_NORTH_GATE": "08:21",
-                "HSINCHU_BUS_STATION": "08:31"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "07:25",
-                "CHAOMA": "07:44",
-                "NTHU_NORTH_GATE": "08:55",
-                "HSINCHU_BUS_STATION": "09:05"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "08:25",
-                "CHAOMA": "08:47",
-                "NTHU_NORTH_GATE": "09:55",
-                "HSINCHU_BUS_STATION": "10:05"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "09:05",
-                "CHAOMA": "09:26",
-                "NTHU_NORTH_GATE": "10:36",
-                "HSINCHU_BUS_STATION": "10:46"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "14:25",
-                "CHAOMA": "14:45",
-                "NTHU_NORTH_GATE": "15:58",
-                "HSINCHU_BUS_STATION": "16:09"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "16:15",
-                "CHAOMA": "16:38",
-                "NTHU_NORTH_GATE": "17:55",
-                "HSINCHU_BUS_STATION": "18:05"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "18:30",
-                "CHAOMA": "18:53",
-                "NTHU_NORTH_GATE": "20:06",
-                "HSINCHU_BUS_STATION": "20:15"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "19:15",
-                "CHAOMA": "19:35",
-                "NTHU_NORTH_GATE": "20:45",
-                "HSINCHU_BUS_STATION": "20:54"
-              }
-            },
-            {
-              "days": [
-                "SUN"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "09:15",
-                "CHAOMA": "09:36",
-                "NTHU_NORTH_GATE": "10:46",
-                "HSINCHU_BUS_STATION": "10:56"
-              }
-            },
-            {
-              "days": [
-                "SUN"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "13:55",
-                "CHAOMA": "14:16",
-                "NTHU_NORTH_GATE": "15:29",
-                "HSINCHU_BUS_STATION": "15:40"
-              }
-            },
-            {
-              "days": [
-                "SUN"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "17:15",
-                "CHAOMA": "17:43",
-                "NTHU_NORTH_GATE": "18:58",
-                "HSINCHU_BUS_STATION": "19:09"
-              }
-            },
-            {
-              "days": [
-                "SUN"
-              ],
-              "times": {
-                "TAICHUNG_TRANSFER_CENTER": "18:35",
-                "CHAOMA": "18:58",
-                "NTHU_NORTH_GATE": "20:11",
-                "HSINCHU_BUS_STATION": "20:20"
               }
             }
           ]
@@ -18737,102 +18513,111 @@
             {
               "days": [
                 "FRI",
+                "SAT",
                 "SUN"
               ],
               "times": {
-                "HSINCHU_BUS_STATION": "11:55",
-                "NTHU_NORTH_GATE": "12:08",
-                "SHUINAN_TRANSFER": "13:12",
-                "LIMING_QIAODA_3RD": "13:17",
-                "XITUN_POLICE": "13:19",
-                "CHAOMA_TAIWAN_BLVD": "13:25",
-                "TAICHUNG_CITY_HALL_MRT": "13:32",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "13:37",
-                "MINQUAN_INTERSECTION": "13:41",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "13:43",
-                "TAICHUNG_PREFECTURAL_HALL": "13:46",
-                "TAICHUNG_STATION_MINZU": "13:49",
-                "TAICHUNG_TRANSFER_CENTER": "13:53"
+                "HSINCHU_BUS_STATION": "10:10",
+                "NTHU_NORTH_GATE": "10:21",
+                "SHUINAN_TRANSFER": "11:26",
+                "LIMING_QIAODA_3RD": "11:31",
+                "XITUN_POLICE": "11:33",
+                "CHAOMA_TAIWAN_BLVD": "11:40",
+                "TAICHUNG_CITY_HALL_MRT": "11:46",
+                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "11:51",
+                "MINQUAN_INTERSECTION": "11:55",
+                "TAICHUNG_EDUCATION_UNIVERSITY": "11:57",
+                "TAICHUNG_PREFECTURAL_HALL": "12:00",
+                "TAICHUNG_STATION_MINZU": "12:03",
+                "TAICHUNG_TRANSFER_CENTER": "12:06"
               }
             },
             {
               "days": [
-                "FRI"
+                "FRI",
+                "SAT",
+                "SUN"
               ],
               "times": {
-                "HSINCHU_BUS_STATION": "11:30",
-                "NTHU_NORTH_GATE": "11:43",
-                "SHUINAN_TRANSFER": "12:46",
-                "LIMING_QIAODA_3RD": "12:51",
-                "XITUN_POLICE": "12:53",
-                "CHAOMA_TAIWAN_BLVD": "13:00",
-                "TAICHUNG_CITY_HALL_MRT": "13:07",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "13:12",
-                "MINQUAN_INTERSECTION": "13:16",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "13:18",
-                "TAICHUNG_PREFECTURAL_HALL": "13:21",
-                "TAICHUNG_STATION_MINZU": "13:24",
-                "TAICHUNG_TRANSFER_CENTER": "13:28"
+                "HSINCHU_BUS_STATION": "11:20",
+                "NTHU_NORTH_GATE": "11:33",
+                "SHUINAN_TRANSFER": "12:36",
+                "LIMING_QIAODA_3RD": "12:41",
+                "XITUN_POLICE": "12:43",
+                "CHAOMA_TAIWAN_BLVD": "12:50",
+                "TAICHUNG_CITY_HALL_MRT": "12:57",
+                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "13:02",
+                "MINQUAN_INTERSECTION": "13:06",
+                "TAICHUNG_EDUCATION_UNIVERSITY": "13:08",
+                "TAICHUNG_PREFECTURAL_HALL": "13:11",
+                "TAICHUNG_STATION_MINZU": "13:14",
+                "TAICHUNG_TRANSFER_CENTER": "13:18"
               }
             },
             {
               "days": [
-                "FRI"
+                "FRI",
+                "SAT",
+                "SUN"
               ],
               "times": {
-                "HSINCHU_BUS_STATION": "15:00",
-                "NTHU_NORTH_GATE": "15:14",
-                "SHUINAN_TRANSFER": "16:20",
-                "LIMING_QIAODA_3RD": "16:26",
-                "XITUN_POLICE": "16:29",
-                "CHAOMA_TAIWAN_BLVD": "16:36",
-                "TAICHUNG_CITY_HALL_MRT": "16:43",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "16:48",
-                "MINQUAN_INTERSECTION": "16:53",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "16:55",
-                "TAICHUNG_PREFECTURAL_HALL": "16:58",
-                "TAICHUNG_STATION_MINZU": "17:01",
-                "TAICHUNG_TRANSFER_CENTER": "17:04"
+                "HSINCHU_BUS_STATION": "12:25",
+                "NTHU_NORTH_GATE": "12:37",
+                "SHUINAN_TRANSFER": "13:41",
+                "LIMING_QIAODA_3RD": "13:46",
+                "XITUN_POLICE": "13:48",
+                "CHAOMA_TAIWAN_BLVD": "13:54",
+                "TAICHUNG_CITY_HALL_MRT": "14:01",
+                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "14:06",
+                "MINQUAN_INTERSECTION": "14:11",
+                "TAICHUNG_EDUCATION_UNIVERSITY": "14:13",
+                "TAICHUNG_PREFECTURAL_HALL": "14:16",
+                "TAICHUNG_STATION_MINZU": "14:19",
+                "TAICHUNG_TRANSFER_CENTER": "14:23"
               }
             },
             {
               "days": [
-                "FRI"
+                "FRI",
+                "SAT",
+                "SUN"
               ],
               "times": {
-                "HSINCHU_BUS_STATION": "17:00",
-                "NTHU_NORTH_GATE": "17:15",
-                "SHUINAN_TRANSFER": "18:31",
-                "LIMING_QIAODA_3RD": "18:37",
-                "XITUN_POLICE": "18:40",
-                "CHAOMA_TAIWAN_BLVD": "18:48",
-                "TAICHUNG_CITY_HALL_MRT": "18:56",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "19:01",
-                "MINQUAN_INTERSECTION": "19:06",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "19:08",
-                "TAICHUNG_PREFECTURAL_HALL": "19:11",
-                "TAICHUNG_STATION_MINZU": "19:13",
-                "TAICHUNG_TRANSFER_CENTER": "19:15"
+                "HSINCHU_BUS_STATION": "15:30",
+                "NTHU_NORTH_GATE": "15:44",
+                "SHUINAN_TRANSFER": "16:50",
+                "LIMING_QIAODA_3RD": "16:56",
+                "XITUN_POLICE": "16:59",
+                "CHAOMA_TAIWAN_BLVD": "17:06",
+                "TAICHUNG_CITY_HALL_MRT": "17:15",
+                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "17:20",
+                "MINQUAN_INTERSECTION": "17:25",
+                "TAICHUNG_EDUCATION_UNIVERSITY": "17:27",
+                "TAICHUNG_PREFECTURAL_HALL": "17:30",
+                "TAICHUNG_STATION_MINZU": "17:33",
+                "TAICHUNG_TRANSFER_CENTER": "17:36"
               }
             },
             {
               "days": [
-                "FRI"
+                "FRI",
+                "SAT",
+                "SUN"
               ],
               "times": {
-                "HSINCHU_BUS_STATION": "17:40",
-                "NTHU_NORTH_GATE": "17:55",
-                "SHUINAN_TRANSFER": "19:11",
-                "LIMING_QIAODA_3RD": "19:16",
-                "XITUN_POLICE": "19:18",
-                "CHAOMA_TAIWAN_BLVD": "19:25",
-                "TAICHUNG_CITY_HALL_MRT": "19:32",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "19:37",
-                "MINQUAN_INTERSECTION": "19:42",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "19:44",
-                "TAICHUNG_PREFECTURAL_HALL": "19:47",
-                "TAICHUNG_STATION_MINZU": "19:49",
-                "TAICHUNG_TRANSFER_CENTER": "19:51"
+                "HSINCHU_BUS_STATION": "17:30",
+                "NTHU_NORTH_GATE": "17:45",
+                "SHUINAN_TRANSFER": "19:01",
+                "LIMING_QIAODA_3RD": "19:06",
+                "XITUN_POLICE": "19:08",
+                "CHAOMA_TAIWAN_BLVD": "19:15",
+                "TAICHUNG_CITY_HALL_MRT": "19:22",
+                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "19:27",
+                "MINQUAN_INTERSECTION": "19:32",
+                "TAICHUNG_EDUCATION_UNIVERSITY": "19:34",
+                "TAICHUNG_PREFECTURAL_HALL": "19:37",
+                "TAICHUNG_STATION_MINZU": "19:39",
+                "TAICHUNG_TRANSFER_CENTER": "19:41"
               }
             },
             {
@@ -18929,167 +18714,6 @@
                 "TAICHUNG_STATION_MINZU": "18:08",
                 "TAICHUNG_TRANSFER_CENTER": "18:13"
               }
-            },
-            {
-              "days": [
-                "SAT",
-                "SUN"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "12:25",
-                "NTHU_NORTH_GATE": "12:37",
-                "SHUINAN_TRANSFER": "13:41",
-                "LIMING_QIAODA_3RD": "13:46",
-                "XITUN_POLICE": "13:48",
-                "CHAOMA_TAIWAN_BLVD": "13:54",
-                "TAICHUNG_CITY_HALL_MRT": "14:01",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "14:06",
-                "MINQUAN_INTERSECTION": "14:11",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "14:13",
-                "TAICHUNG_PREFECTURAL_HALL": "14:16",
-                "TAICHUNG_STATION_MINZU": "14:19",
-                "TAICHUNG_TRANSFER_CENTER": "14:23"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "10:10",
-                "NTHU_NORTH_GATE": "10:21",
-                "SHUINAN_TRANSFER": "11:26",
-                "LIMING_QIAODA_3RD": "11:31",
-                "XITUN_POLICE": "11:33",
-                "CHAOMA_TAIWAN_BLVD": "11:40",
-                "TAICHUNG_CITY_HALL_MRT": "11:46",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "11:51",
-                "MINQUAN_INTERSECTION": "11:55",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "11:57",
-                "TAICHUNG_PREFECTURAL_HALL": "12:00",
-                "TAICHUNG_STATION_MINZU": "12:03",
-                "TAICHUNG_TRANSFER_CENTER": "12:06"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "11:20",
-                "NTHU_NORTH_GATE": "11:33",
-                "SHUINAN_TRANSFER": "12:36",
-                "LIMING_QIAODA_3RD": "12:41",
-                "XITUN_POLICE": "12:43",
-                "CHAOMA_TAIWAN_BLVD": "12:50",
-                "TAICHUNG_CITY_HALL_MRT": "12:57",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "13:02",
-                "MINQUAN_INTERSECTION": "13:06",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "13:08",
-                "TAICHUNG_PREFECTURAL_HALL": "13:11",
-                "TAICHUNG_STATION_MINZU": "13:14",
-                "TAICHUNG_TRANSFER_CENTER": "13:18"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "15:30",
-                "NTHU_NORTH_GATE": "15:44",
-                "SHUINAN_TRANSFER": "16:50",
-                "LIMING_QIAODA_3RD": "16:56",
-                "XITUN_POLICE": "16:59",
-                "CHAOMA_TAIWAN_BLVD": "17:06",
-                "TAICHUNG_CITY_HALL_MRT": "17:15",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "17:20",
-                "MINQUAN_INTERSECTION": "17:25",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "17:27",
-                "TAICHUNG_PREFECTURAL_HALL": "17:30",
-                "TAICHUNG_STATION_MINZU": "17:33",
-                "TAICHUNG_TRANSFER_CENTER": "17:36"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "17:30",
-                "NTHU_NORTH_GATE": "17:45",
-                "SHUINAN_TRANSFER": "19:01",
-                "LIMING_QIAODA_3RD": "19:06",
-                "XITUN_POLICE": "19:08",
-                "CHAOMA_TAIWAN_BLVD": "19:15",
-                "TAICHUNG_CITY_HALL_MRT": "19:22",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "19:27",
-                "MINQUAN_INTERSECTION": "19:32",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "19:34",
-                "TAICHUNG_PREFECTURAL_HALL": "19:37",
-                "TAICHUNG_STATION_MINZU": "19:39",
-                "TAICHUNG_TRANSFER_CENTER": "19:41"
-              }
-            },
-            {
-              "days": [
-                "SUN"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "15:10",
-                "NTHU_NORTH_GATE": "15:24",
-                "SHUINAN_TRANSFER": "16:30",
-                "LIMING_QIAODA_3RD": "16:36",
-                "XITUN_POLICE": "16:39",
-                "CHAOMA_TAIWAN_BLVD": "16:46",
-                "TAICHUNG_CITY_HALL_MRT": "16:53",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "16:58",
-                "MINQUAN_INTERSECTION": "17:03",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "17:05",
-                "TAICHUNG_PREFECTURAL_HALL": "17:08",
-                "TAICHUNG_STATION_MINZU": "17:11",
-                "TAICHUNG_TRANSFER_CENTER": "17:14"
-              }
-            },
-            {
-              "days": [
-                "SUN"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "17:05",
-                "NTHU_NORTH_GATE": "17:20",
-                "SHUINAN_TRANSFER": "18:36",
-                "LIMING_QIAODA_3RD": "18:42",
-                "XITUN_POLICE": "18:45",
-                "CHAOMA_TAIWAN_BLVD": "18:53",
-                "TAICHUNG_CITY_HALL_MRT": "19:01",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "19:06",
-                "MINQUAN_INTERSECTION": "19:11",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "19:13",
-                "TAICHUNG_PREFECTURAL_HALL": "19:16",
-                "TAICHUNG_STATION_MINZU": "19:18",
-                "TAICHUNG_TRANSFER_CENTER": "19:20"
-              }
-            },
-            {
-              "days": [
-                "SUN"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "17:35",
-                "NTHU_NORTH_GATE": "17:50",
-                "SHUINAN_TRANSFER": "19:06",
-                "LIMING_QIAODA_3RD": "19:11",
-                "XITUN_POLICE": "19:13",
-                "CHAOMA_TAIWAN_BLVD": "19:20",
-                "TAICHUNG_CITY_HALL_MRT": "19:27",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "19:32",
-                "MINQUAN_INTERSECTION": "19:37",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "19:39",
-                "TAICHUNG_PREFECTURAL_HALL": "19:42",
-                "TAICHUNG_STATION_MINZU": "19:44",
-                "TAICHUNG_TRANSFER_CENTER": "19:46"
-              }
             }
           ]
         },
@@ -19119,6 +18743,116 @@
                 "SUN"
               ],
               "times": {
+                "HSINCHU_BUS_STATION": "08:50",
+                "NTHU_NORTH_GATE": "09:03",
+                "SHUINAN_TRANSFER": "10:03",
+                "LIMING_QIAODA_3RD": "10:09",
+                "XITUN_POLICE": "10:11",
+                "CHAOMA_TAIWAN_BLVD": "10:17",
+                "TAICHUNG_CITY_HALL_MRT": "10:22",
+                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "10:26",
+                "MINQUAN_INTERSECTION": "10:30",
+                "TAICHUNG_EDUCATION_UNIVERSITY": "10:32",
+                "TAICHUNG_PREFECTURAL_HALL": "10:35",
+                "TAICHUNG_STATION_MINZU": "10:37",
+                "TAICHUNG_TRANSFER_CENTER": "10:39"
+              }
+            },
+            {
+              "days": [
+                "FRI",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HSINCHU_BUS_STATION": "09:25",
+                "NTHU_NORTH_GATE": "09:36",
+                "SHUINAN_TRANSFER": "10:36",
+                "LIMING_QIAODA_3RD": "10:42",
+                "XITUN_POLICE": "10:44",
+                "CHAOMA_TAIWAN_BLVD": "10:50",
+                "TAICHUNG_CITY_HALL_MRT": "10:55",
+                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "10:59",
+                "MINQUAN_INTERSECTION": "11:03",
+                "TAICHUNG_EDUCATION_UNIVERSITY": "11:05",
+                "TAICHUNG_PREFECTURAL_HALL": "11:08",
+                "TAICHUNG_STATION_MINZU": "11:10",
+                "TAICHUNG_TRANSFER_CENTER": "11:12"
+              }
+            },
+            {
+              "days": [
+                "FRI",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HSINCHU_BUS_STATION": "09:50",
+                "NTHU_NORTH_GATE": "10:01",
+                "SHUINAN_TRANSFER": "11:06",
+                "LIMING_QIAODA_3RD": "11:11",
+                "XITUN_POLICE": "11:13",
+                "CHAOMA_TAIWAN_BLVD": "11:20",
+                "TAICHUNG_CITY_HALL_MRT": "11:26",
+                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "11:31",
+                "MINQUAN_INTERSECTION": "11:35",
+                "TAICHUNG_EDUCATION_UNIVERSITY": "11:37",
+                "TAICHUNG_PREFECTURAL_HALL": "11:40",
+                "TAICHUNG_STATION_MINZU": "11:42",
+                "TAICHUNG_TRANSFER_CENTER": "11:44"
+              }
+            },
+            {
+              "days": [
+                "FRI",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HSINCHU_BUS_STATION": "10:50",
+                "NTHU_NORTH_GATE": "11:01",
+                "SHUINAN_TRANSFER": "12:04",
+                "LIMING_QIAODA_3RD": "12:09",
+                "XITUN_POLICE": "12:11",
+                "CHAOMA_TAIWAN_BLVD": "12:18",
+                "TAICHUNG_CITY_HALL_MRT": "12:25",
+                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "12:30",
+                "MINQUAN_INTERSECTION": "12:34",
+                "TAICHUNG_EDUCATION_UNIVERSITY": "12:36",
+                "TAICHUNG_PREFECTURAL_HALL": "12:39",
+                "TAICHUNG_STATION_MINZU": "12:42",
+                "TAICHUNG_TRANSFER_CENTER": "12:45"
+              }
+            },
+            {
+              "days": [
+                "FRI",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HSINCHU_BUS_STATION": "11:50",
+                "NTHU_NORTH_GATE": "12:03",
+                "SHUINAN_TRANSFER": "13:07",
+                "LIMING_QIAODA_3RD": "13:12",
+                "XITUN_POLICE": "13:14",
+                "CHAOMA_TAIWAN_BLVD": "13:20",
+                "TAICHUNG_CITY_HALL_MRT": "13:27",
+                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "13:32",
+                "MINQUAN_INTERSECTION": "13:36",
+                "TAICHUNG_EDUCATION_UNIVERSITY": "13:38",
+                "TAICHUNG_PREFECTURAL_HALL": "13:41",
+                "TAICHUNG_STATION_MINZU": "13:44",
+                "TAICHUNG_TRANSFER_CENTER": "13:48"
+              }
+            },
+            {
+              "days": [
+                "FRI",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
                 "HSINCHU_BUS_STATION": "13:30",
                 "NTHU_NORTH_GATE": "13:42",
                 "SHUINAN_TRANSFER": "14:44",
@@ -19137,7 +18871,8 @@
             {
               "days": [
                 "FRI",
-                "SAT"
+                "SAT",
+                "SUN"
               ],
               "times": {
                 "HSINCHU_BUS_STATION": "14:30",
@@ -19158,248 +18893,155 @@
             {
               "days": [
                 "FRI",
+                "SAT",
                 "SUN"
               ],
               "times": {
-                "HSINCHU_BUS_STATION": "09:40",
-                "NTHU_NORTH_GATE": "09:51",
-                "SHUINAN_TRANSFER": "10:51",
-                "LIMING_QIAODA_3RD": "10:57",
-                "XITUN_POLICE": "10:59",
-                "CHAOMA_TAIWAN_BLVD": "11:05",
-                "TAICHUNG_CITY_HALL_MRT": "11:11",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "11:16",
-                "MINQUAN_INTERSECTION": "11:20",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "11:22",
-                "TAICHUNG_PREFECTURAL_HALL": "11:25",
-                "TAICHUNG_STATION_MINZU": "11:27",
-                "TAICHUNG_TRANSFER_CENTER": "11:29"
+                "HSINCHU_BUS_STATION": "16:10",
+                "NTHU_NORTH_GATE": "16:25",
+                "SHUINAN_TRANSFER": "17:34",
+                "LIMING_QIAODA_3RD": "17:40",
+                "XITUN_POLICE": "17:44",
+                "CHAOMA_TAIWAN_BLVD": "17:52",
+                "TAICHUNG_CITY_HALL_MRT": "18:01",
+                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "18:06",
+                "MINQUAN_INTERSECTION": "18:11",
+                "TAICHUNG_EDUCATION_UNIVERSITY": "18:13",
+                "TAICHUNG_PREFECTURAL_HALL": "18:16",
+                "TAICHUNG_STATION_MINZU": "18:18",
+                "TAICHUNG_TRANSFER_CENTER": "18:23"
               }
             },
             {
               "days": [
                 "FRI",
+                "SAT",
                 "SUN"
               ],
               "times": {
-                "HSINCHU_BUS_STATION": "10:20",
-                "NTHU_NORTH_GATE": "10:31",
-                "SHUINAN_TRANSFER": "11:36",
-                "LIMING_QIAODA_3RD": "11:41",
-                "XITUN_POLICE": "11:43",
-                "CHAOMA_TAIWAN_BLVD": "11:50",
-                "TAICHUNG_CITY_HALL_MRT": "11:56",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "12:01",
-                "MINQUAN_INTERSECTION": "12:05",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "12:07",
-                "TAICHUNG_PREFECTURAL_HALL": "12:10",
-                "TAICHUNG_STATION_MINZU": "12:13",
-                "TAICHUNG_TRANSFER_CENTER": "12:16"
+                "HSINCHU_BUS_STATION": "16:50",
+                "NTHU_NORTH_GATE": "17:05",
+                "SHUINAN_TRANSFER": "18:21",
+                "LIMING_QIAODA_3RD": "18:27",
+                "XITUN_POLICE": "18:30",
+                "CHAOMA_TAIWAN_BLVD": "18:38",
+                "TAICHUNG_CITY_HALL_MRT": "18:46",
+                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "18:51",
+                "MINQUAN_INTERSECTION": "18:56",
+                "TAICHUNG_EDUCATION_UNIVERSITY": "18:58",
+                "TAICHUNG_PREFECTURAL_HALL": "19:01",
+                "TAICHUNG_STATION_MINZU": "19:03",
+                "TAICHUNG_TRANSFER_CENTER": "19:05"
               }
             },
             {
               "days": [
                 "FRI",
+                "SAT",
                 "SUN"
               ],
               "times": {
-                "HSINCHU_BUS_STATION": "11:00",
-                "NTHU_NORTH_GATE": "11:13",
-                "SHUINAN_TRANSFER": "12:16",
-                "LIMING_QIAODA_3RD": "12:21",
-                "XITUN_POLICE": "12:23",
-                "CHAOMA_TAIWAN_BLVD": "12:30",
-                "TAICHUNG_CITY_HALL_MRT": "12:37",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "12:42",
-                "MINQUAN_INTERSECTION": "12:46",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "12:48",
-                "TAICHUNG_PREFECTURAL_HALL": "12:51",
-                "TAICHUNG_STATION_MINZU": "12:54",
-                "TAICHUNG_TRANSFER_CENTER": "12:57"
+                "HSINCHU_BUS_STATION": "18:10",
+                "NTHU_NORTH_GATE": "18:22",
+                "SHUINAN_TRANSFER": "19:30",
+                "LIMING_QIAODA_3RD": "19:35",
+                "XITUN_POLICE": "19:37",
+                "CHAOMA_TAIWAN_BLVD": "19:44",
+                "TAICHUNG_CITY_HALL_MRT": "19:51",
+                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "19:56",
+                "MINQUAN_INTERSECTION": "20:01",
+                "TAICHUNG_EDUCATION_UNIVERSITY": "20:03",
+                "TAICHUNG_PREFECTURAL_HALL": "20:06",
+                "TAICHUNG_STATION_MINZU": "20:08",
+                "TAICHUNG_TRANSFER_CENTER": "20:10"
               }
             },
             {
               "days": [
                 "FRI",
+                "SAT",
                 "SUN"
               ],
               "times": {
-                "HSINCHU_BUS_STATION": "15:30",
-                "NTHU_NORTH_GATE": "15:44",
-                "SHUINAN_TRANSFER": "16:50",
-                "LIMING_QIAODA_3RD": "16:56",
-                "XITUN_POLICE": "16:59",
-                "CHAOMA_TAIWAN_BLVD": "17:06",
-                "TAICHUNG_CITY_HALL_MRT": "17:15",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "17:20",
-                "MINQUAN_INTERSECTION": "17:25",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "17:27",
-                "TAICHUNG_PREFECTURAL_HALL": "17:30",
-                "TAICHUNG_STATION_MINZU": "17:33",
-                "TAICHUNG_TRANSFER_CENTER": "17:36"
+                "HSINCHU_BUS_STATION": "18:50",
+                "NTHU_NORTH_GATE": "19:02",
+                "SHUINAN_TRANSFER": "20:03",
+                "LIMING_QIAODA_3RD": "20:08",
+                "XITUN_POLICE": "20:10",
+                "CHAOMA_TAIWAN_BLVD": "20:17",
+                "TAICHUNG_CITY_HALL_MRT": "20:23",
+                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "20:28",
+                "MINQUAN_INTERSECTION": "20:33",
+                "TAICHUNG_EDUCATION_UNIVERSITY": "20:35",
+                "TAICHUNG_PREFECTURAL_HALL": "20:38",
+                "TAICHUNG_STATION_MINZU": "20:40",
+                "TAICHUNG_TRANSFER_CENTER": "20:42"
               }
             },
             {
               "days": [
                 "FRI",
+                "SAT",
                 "SUN"
               ],
               "times": {
-                "HSINCHU_BUS_STATION": "16:00",
-                "NTHU_NORTH_GATE": "16:15",
-                "SHUINAN_TRANSFER": "17:24",
-                "LIMING_QIAODA_3RD": "17:30",
-                "XITUN_POLICE": "17:34",
-                "CHAOMA_TAIWAN_BLVD": "17:42",
-                "TAICHUNG_CITY_HALL_MRT": "17:51",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "17:56",
-                "MINQUAN_INTERSECTION": "18:01",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "18:03",
-                "TAICHUNG_PREFECTURAL_HALL": "18:06",
-                "TAICHUNG_STATION_MINZU": "18:08",
-                "TAICHUNG_TRANSFER_CENTER": "18:13"
+                "HSINCHU_BUS_STATION": "19:30",
+                "NTHU_NORTH_GATE": "19:42",
+                "SHUINAN_TRANSFER": "20:43",
+                "LIMING_QIAODA_3RD": "20:48",
+                "XITUN_POLICE": "20:50",
+                "CHAOMA_TAIWAN_BLVD": "20:57",
+                "TAICHUNG_CITY_HALL_MRT": "21:03",
+                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "21:08",
+                "MINQUAN_INTERSECTION": "21:12",
+                "TAICHUNG_EDUCATION_UNIVERSITY": "21:14",
+                "TAICHUNG_PREFECTURAL_HALL": "21:17",
+                "TAICHUNG_STATION_MINZU": "21:19",
+                "TAICHUNG_TRANSFER_CENTER": "21:21"
               }
             },
             {
               "days": [
                 "FRI",
+                "SAT",
                 "SUN"
               ],
               "times": {
-                "HSINCHU_BUS_STATION": "16:30",
-                "NTHU_NORTH_GATE": "16:45",
-                "SHUINAN_TRANSFER": "17:54",
-                "LIMING_QIAODA_3RD": "18:00",
-                "XITUN_POLICE": "18:03",
-                "CHAOMA_TAIWAN_BLVD": "18:11",
-                "TAICHUNG_CITY_HALL_MRT": "18:19",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "18:24",
-                "MINQUAN_INTERSECTION": "18:29",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "18:31",
-                "TAICHUNG_PREFECTURAL_HALL": "18:34",
-                "TAICHUNG_STATION_MINZU": "18:36",
-                "TAICHUNG_TRANSFER_CENTER": "18:41"
+                "HSINCHU_BUS_STATION": "20:10",
+                "NTHU_NORTH_GATE": "20:22",
+                "SHUINAN_TRANSFER": "21:21",
+                "LIMING_QIAODA_3RD": "21:26",
+                "XITUN_POLICE": "21:28",
+                "CHAOMA_TAIWAN_BLVD": "21:34",
+                "TAICHUNG_CITY_HALL_MRT": "21:39",
+                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "21:44",
+                "MINQUAN_INTERSECTION": "21:48",
+                "TAICHUNG_EDUCATION_UNIVERSITY": "21:50",
+                "TAICHUNG_PREFECTURAL_HALL": "21:53",
+                "TAICHUNG_STATION_MINZU": "21:55",
+                "TAICHUNG_TRANSFER_CENTER": "21:57"
               }
             },
             {
               "days": [
                 "FRI",
+                "SAT",
                 "SUN"
               ],
               "times": {
-                "HSINCHU_BUS_STATION": "21:00",
-                "NTHU_NORTH_GATE": "21:13",
-                "SHUINAN_TRANSFER": "22:14",
-                "LIMING_QIAODA_3RD": "22:18",
-                "XITUN_POLICE": "22:20",
-                "CHAOMA_TAIWAN_BLVD": "22:26",
-                "TAICHUNG_CITY_HALL_MRT": "22:30",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "22:35",
-                "MINQUAN_INTERSECTION": "22:39",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "22:41",
-                "TAICHUNG_PREFECTURAL_HALL": "22:44",
-                "TAICHUNG_STATION_MINZU": "22:46",
-                "TAICHUNG_TRANSFER_CENTER": "22:47"
-              }
-            },
-            {
-              "days": [
-                "FRI"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "12:30",
-                "NTHU_NORTH_GATE": "12:42",
-                "SHUINAN_TRANSFER": "13:46",
-                "LIMING_QIAODA_3RD": "13:51",
-                "XITUN_POLICE": "13:53",
-                "CHAOMA_TAIWAN_BLVD": "13:59",
-                "TAICHUNG_CITY_HALL_MRT": "14:06",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "14:11",
-                "MINQUAN_INTERSECTION": "14:16",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "14:18",
-                "TAICHUNG_PREFECTURAL_HALL": "14:21",
-                "TAICHUNG_STATION_MINZU": "14:24",
-                "TAICHUNG_TRANSFER_CENTER": "14:28"
-              }
-            },
-            {
-              "days": [
-                "FRI"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "17:20",
-                "NTHU_NORTH_GATE": "17:35",
-                "SHUINAN_TRANSFER": "18:51",
-                "LIMING_QIAODA_3RD": "18:57",
-                "XITUN_POLICE": "19:00",
-                "CHAOMA_TAIWAN_BLVD": "19:07",
-                "TAICHUNG_CITY_HALL_MRT": "19:14",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "19:19",
-                "MINQUAN_INTERSECTION": "19:24",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "19:26",
-                "TAICHUNG_PREFECTURAL_HALL": "19:29",
-                "TAICHUNG_STATION_MINZU": "19:31",
-                "TAICHUNG_TRANSFER_CENTER": "19:33"
-              }
-            },
-            {
-              "days": [
-                "FRI"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "18:30",
-                "NTHU_NORTH_GATE": "18:42",
-                "SHUINAN_TRANSFER": "19:50",
-                "LIMING_QIAODA_3RD": "19:55",
-                "XITUN_POLICE": "19:57",
-                "CHAOMA_TAIWAN_BLVD": "20:04",
-                "TAICHUNG_CITY_HALL_MRT": "20:10",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "20:15",
-                "MINQUAN_INTERSECTION": "20:20",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "20:22",
-                "TAICHUNG_PREFECTURAL_HALL": "20:25",
-                "TAICHUNG_STATION_MINZU": "20:27",
-                "TAICHUNG_TRANSFER_CENTER": "20:29"
-              }
-            },
-            {
-              "days": [
-                "FRI"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "19:40",
-                "NTHU_NORTH_GATE": "19:52",
-                "SHUINAN_TRANSFER": "20:53",
-                "LIMING_QIAODA_3RD": "20:58",
-                "XITUN_POLICE": "21:00",
-                "CHAOMA_TAIWAN_BLVD": "21:06",
-                "TAICHUNG_CITY_HALL_MRT": "21:11",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "21:16",
-                "MINQUAN_INTERSECTION": "21:20",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "21:22",
-                "TAICHUNG_PREFECTURAL_HALL": "21:25",
-                "TAICHUNG_STATION_MINZU": "21:27",
-                "TAICHUNG_TRANSFER_CENTER": "21:29"
-              }
-            },
-            {
-              "days": [
-                "FRI"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "20:20",
-                "NTHU_NORTH_GATE": "20:32",
-                "SHUINAN_TRANSFER": "21:31",
-                "LIMING_QIAODA_3RD": "21:36",
-                "XITUN_POLICE": "21:38",
-                "CHAOMA_TAIWAN_BLVD": "21:44",
-                "TAICHUNG_CITY_HALL_MRT": "21:49",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "21:54",
-                "MINQUAN_INTERSECTION": "21:58",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "22:00",
-                "TAICHUNG_PREFECTURAL_HALL": "22:03",
-                "TAICHUNG_STATION_MINZU": "22:05",
-                "TAICHUNG_TRANSFER_CENTER": "22:06"
+                "HSINCHU_BUS_STATION": "20:50",
+                "NTHU_NORTH_GATE": "21:02",
+                "SHUINAN_TRANSFER": "22:03",
+                "LIMING_QIAODA_3RD": "22:07",
+                "XITUN_POLICE": "22:09",
+                "CHAOMA_TAIWAN_BLVD": "22:15",
+                "TAICHUNG_CITY_HALL_MRT": "22:19",
+                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "22:24",
+                "MINQUAN_INTERSECTION": "22:28",
+                "TAICHUNG_EDUCATION_UNIVERSITY": "22:30",
+                "TAICHUNG_PREFECTURAL_HALL": "22:33",
+                "TAICHUNG_STATION_MINZU": "22:35",
+                "TAICHUNG_TRANSFER_CENTER": "22:36"
               }
             },
             {
@@ -19426,6 +19068,32 @@
                 "TAICHUNG_PREFECTURAL_HALL": "09:59",
                 "TAICHUNG_STATION_MINZU": "10:01",
                 "TAICHUNG_TRANSFER_CENTER": "10:03"
+              }
+            },
+            {
+              "days": [
+                "MON",
+                "TUE",
+                "WED",
+                "THU",
+                "FRI",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
+                "HSINCHU_BUS_STATION": "10:30",
+                "NTHU_NORTH_GATE": "10:41",
+                "SHUINAN_TRANSFER": "11:46",
+                "LIMING_QIAODA_3RD": "11:51",
+                "XITUN_POLICE": "11:53",
+                "CHAOMA_TAIWAN_BLVD": "12:00",
+                "TAICHUNG_CITY_HALL_MRT": "12:07",
+                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "12:12",
+                "MINQUAN_INTERSECTION": "12:16",
+                "TAICHUNG_EDUCATION_UNIVERSITY": "12:18",
+                "TAICHUNG_PREFECTURAL_HALL": "12:21",
+                "TAICHUNG_STATION_MINZU": "12:24",
+                "TAICHUNG_TRANSFER_CENTER": "12:27"
               }
             },
             {
@@ -19491,6 +19159,32 @@
                 "SUN"
               ],
               "times": {
+                "HSINCHU_BUS_STATION": "15:00",
+                "NTHU_NORTH_GATE": "15:14",
+                "SHUINAN_TRANSFER": "16:20",
+                "LIMING_QIAODA_3RD": "16:26",
+                "XITUN_POLICE": "16:29",
+                "CHAOMA_TAIWAN_BLVD": "16:36",
+                "TAICHUNG_CITY_HALL_MRT": "16:43",
+                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "16:48",
+                "MINQUAN_INTERSECTION": "16:53",
+                "TAICHUNG_EDUCATION_UNIVERSITY": "16:55",
+                "TAICHUNG_PREFECTURAL_HALL": "16:58",
+                "TAICHUNG_STATION_MINZU": "17:01",
+                "TAICHUNG_TRANSFER_CENTER": "17:04"
+              }
+            },
+            {
+              "days": [
+                "MON",
+                "TUE",
+                "WED",
+                "THU",
+                "FRI",
+                "SAT",
+                "SUN"
+              ],
+              "times": {
                 "HSINCHU_BUS_STATION": "21:30",
                 "NTHU_NORTH_GATE": "21:43",
                 "SHUINAN_TRANSFER": "22:44",
@@ -19511,9 +19205,7 @@
                 "MON",
                 "TUE",
                 "WED",
-                "THU",
-                "FRI",
-                "SUN"
+                "THU"
               ],
               "times": {
                 "HSINCHU_BUS_STATION": "09:00",
@@ -19529,103 +19221,6 @@
                 "TAICHUNG_PREFECTURAL_HALL": "10:43",
                 "TAICHUNG_STATION_MINZU": "10:45",
                 "TAICHUNG_TRANSFER_CENTER": "10:47"
-              }
-            },
-            {
-              "days": [
-                "MON",
-                "TUE",
-                "WED",
-                "THU",
-                "FRI",
-                "SUN"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "18:00",
-                "NTHU_NORTH_GATE": "18:12",
-                "SHUINAN_TRANSFER": "19:20",
-                "LIMING_QIAODA_3RD": "19:25",
-                "XITUN_POLICE": "19:27",
-                "CHAOMA_TAIWAN_BLVD": "19:34",
-                "TAICHUNG_CITY_HALL_MRT": "19:41",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "19:46",
-                "MINQUAN_INTERSECTION": "19:51",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "19:53",
-                "TAICHUNG_PREFECTURAL_HALL": "19:56",
-                "TAICHUNG_STATION_MINZU": "19:58",
-                "TAICHUNG_TRANSFER_CENTER": "20:00"
-              }
-            },
-            {
-              "days": [
-                "MON",
-                "TUE",
-                "WED",
-                "THU",
-                "FRI"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "19:00",
-                "NTHU_NORTH_GATE": "19:12",
-                "SHUINAN_TRANSFER": "20:13",
-                "LIMING_QIAODA_3RD": "20:18",
-                "XITUN_POLICE": "20:20",
-                "CHAOMA_TAIWAN_BLVD": "20:27",
-                "TAICHUNG_CITY_HALL_MRT": "20:33",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "20:38",
-                "MINQUAN_INTERSECTION": "20:43",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "20:45",
-                "TAICHUNG_PREFECTURAL_HALL": "20:48",
-                "TAICHUNG_STATION_MINZU": "20:50",
-                "TAICHUNG_TRANSFER_CENTER": "20:52"
-              }
-            },
-            {
-              "days": [
-                "MON",
-                "TUE",
-                "WED",
-                "THU",
-                "SAT"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "10:30",
-                "NTHU_NORTH_GATE": "10:41",
-                "SHUINAN_TRANSFER": "11:46",
-                "LIMING_QIAODA_3RD": "11:51",
-                "XITUN_POLICE": "11:53",
-                "CHAOMA_TAIWAN_BLVD": "12:00",
-                "TAICHUNG_CITY_HALL_MRT": "12:07",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "12:12",
-                "MINQUAN_INTERSECTION": "12:16",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "12:18",
-                "TAICHUNG_PREFECTURAL_HALL": "12:21",
-                "TAICHUNG_STATION_MINZU": "12:24",
-                "TAICHUNG_TRANSFER_CENTER": "12:27"
-              }
-            },
-            {
-              "days": [
-                "MON",
-                "TUE",
-                "WED",
-                "THU",
-                "SAT"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "15:00",
-                "NTHU_NORTH_GATE": "15:14",
-                "SHUINAN_TRANSFER": "16:20",
-                "LIMING_QIAODA_3RD": "16:26",
-                "XITUN_POLICE": "16:29",
-                "CHAOMA_TAIWAN_BLVD": "16:36",
-                "TAICHUNG_CITY_HALL_MRT": "16:43",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "16:48",
-                "MINQUAN_INTERSECTION": "16:53",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "16:55",
-                "TAICHUNG_PREFECTURAL_HALL": "16:58",
-                "TAICHUNG_STATION_MINZU": "17:01",
-                "TAICHUNG_TRANSFER_CENTER": "17:04"
               }
             },
             {
@@ -19682,6 +19277,52 @@
                 "THU"
               ],
               "times": {
+                "HSINCHU_BUS_STATION": "18:00",
+                "NTHU_NORTH_GATE": "18:12",
+                "SHUINAN_TRANSFER": "19:20",
+                "LIMING_QIAODA_3RD": "19:25",
+                "XITUN_POLICE": "19:27",
+                "CHAOMA_TAIWAN_BLVD": "19:34",
+                "TAICHUNG_CITY_HALL_MRT": "19:41",
+                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "19:46",
+                "MINQUAN_INTERSECTION": "19:51",
+                "TAICHUNG_EDUCATION_UNIVERSITY": "19:53",
+                "TAICHUNG_PREFECTURAL_HALL": "19:56",
+                "TAICHUNG_STATION_MINZU": "19:58",
+                "TAICHUNG_TRANSFER_CENTER": "20:00"
+              }
+            },
+            {
+              "days": [
+                "MON",
+                "TUE",
+                "WED",
+                "THU"
+              ],
+              "times": {
+                "HSINCHU_BUS_STATION": "19:00",
+                "NTHU_NORTH_GATE": "19:12",
+                "SHUINAN_TRANSFER": "20:13",
+                "LIMING_QIAODA_3RD": "20:18",
+                "XITUN_POLICE": "20:20",
+                "CHAOMA_TAIWAN_BLVD": "20:27",
+                "TAICHUNG_CITY_HALL_MRT": "20:33",
+                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "20:38",
+                "MINQUAN_INTERSECTION": "20:43",
+                "TAICHUNG_EDUCATION_UNIVERSITY": "20:45",
+                "TAICHUNG_PREFECTURAL_HALL": "20:48",
+                "TAICHUNG_STATION_MINZU": "20:50",
+                "TAICHUNG_TRANSFER_CENTER": "20:52"
+              }
+            },
+            {
+              "days": [
+                "MON",
+                "TUE",
+                "WED",
+                "THU"
+              ],
+              "times": {
                 "HSINCHU_BUS_STATION": "20:00",
                 "NTHU_NORTH_GATE": "20:12",
                 "SHUINAN_TRANSFER": "21:11",
@@ -19695,426 +19336,6 @@
                 "TAICHUNG_PREFECTURAL_HALL": "21:43",
                 "TAICHUNG_STATION_MINZU": "21:45",
                 "TAICHUNG_TRANSFER_CENTER": "21:47"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "08:50",
-                "NTHU_NORTH_GATE": "09:03",
-                "SHUINAN_TRANSFER": "10:03",
-                "LIMING_QIAODA_3RD": "10:09",
-                "XITUN_POLICE": "10:11",
-                "CHAOMA_TAIWAN_BLVD": "10:17",
-                "TAICHUNG_CITY_HALL_MRT": "10:22",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "10:26",
-                "MINQUAN_INTERSECTION": "10:30",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "10:32",
-                "TAICHUNG_PREFECTURAL_HALL": "10:35",
-                "TAICHUNG_STATION_MINZU": "10:37",
-                "TAICHUNG_TRANSFER_CENTER": "10:39"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "09:25",
-                "NTHU_NORTH_GATE": "09:36",
-                "SHUINAN_TRANSFER": "10:36",
-                "LIMING_QIAODA_3RD": "10:42",
-                "XITUN_POLICE": "10:44",
-                "CHAOMA_TAIWAN_BLVD": "10:50",
-                "TAICHUNG_CITY_HALL_MRT": "10:55",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "10:59",
-                "MINQUAN_INTERSECTION": "11:03",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "11:05",
-                "TAICHUNG_PREFECTURAL_HALL": "11:08",
-                "TAICHUNG_STATION_MINZU": "11:10",
-                "TAICHUNG_TRANSFER_CENTER": "11:12"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "09:50",
-                "NTHU_NORTH_GATE": "10:01",
-                "SHUINAN_TRANSFER": "11:06",
-                "LIMING_QIAODA_3RD": "11:11",
-                "XITUN_POLICE": "11:13",
-                "CHAOMA_TAIWAN_BLVD": "11:20",
-                "TAICHUNG_CITY_HALL_MRT": "11:26",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "11:31",
-                "MINQUAN_INTERSECTION": "11:35",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "11:37",
-                "TAICHUNG_PREFECTURAL_HALL": "11:40",
-                "TAICHUNG_STATION_MINZU": "11:42",
-                "TAICHUNG_TRANSFER_CENTER": "11:44"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "10:50",
-                "NTHU_NORTH_GATE": "11:01",
-                "SHUINAN_TRANSFER": "12:04",
-                "LIMING_QIAODA_3RD": "12:09",
-                "XITUN_POLICE": "12:11",
-                "CHAOMA_TAIWAN_BLVD": "12:18",
-                "TAICHUNG_CITY_HALL_MRT": "12:25",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "12:30",
-                "MINQUAN_INTERSECTION": "12:34",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "12:36",
-                "TAICHUNG_PREFECTURAL_HALL": "12:39",
-                "TAICHUNG_STATION_MINZU": "12:42",
-                "TAICHUNG_TRANSFER_CENTER": "12:45"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "11:50",
-                "NTHU_NORTH_GATE": "12:03",
-                "SHUINAN_TRANSFER": "13:07",
-                "LIMING_QIAODA_3RD": "13:12",
-                "XITUN_POLICE": "13:14",
-                "CHAOMA_TAIWAN_BLVD": "13:20",
-                "TAICHUNG_CITY_HALL_MRT": "13:27",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "13:32",
-                "MINQUAN_INTERSECTION": "13:36",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "13:38",
-                "TAICHUNG_PREFECTURAL_HALL": "13:41",
-                "TAICHUNG_STATION_MINZU": "13:44",
-                "TAICHUNG_TRANSFER_CENTER": "13:48"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "16:10",
-                "NTHU_NORTH_GATE": "16:25",
-                "SHUINAN_TRANSFER": "17:34",
-                "LIMING_QIAODA_3RD": "17:40",
-                "XITUN_POLICE": "17:44",
-                "CHAOMA_TAIWAN_BLVD": "17:52",
-                "TAICHUNG_CITY_HALL_MRT": "18:01",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "18:06",
-                "MINQUAN_INTERSECTION": "18:11",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "18:13",
-                "TAICHUNG_PREFECTURAL_HALL": "18:16",
-                "TAICHUNG_STATION_MINZU": "18:18",
-                "TAICHUNG_TRANSFER_CENTER": "18:23"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "16:50",
-                "NTHU_NORTH_GATE": "17:05",
-                "SHUINAN_TRANSFER": "18:21",
-                "LIMING_QIAODA_3RD": "18:27",
-                "XITUN_POLICE": "18:30",
-                "CHAOMA_TAIWAN_BLVD": "18:38",
-                "TAICHUNG_CITY_HALL_MRT": "18:46",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "18:51",
-                "MINQUAN_INTERSECTION": "18:56",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "18:58",
-                "TAICHUNG_PREFECTURAL_HALL": "19:01",
-                "TAICHUNG_STATION_MINZU": "19:03",
-                "TAICHUNG_TRANSFER_CENTER": "19:05"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "18:10",
-                "NTHU_NORTH_GATE": "18:22",
-                "SHUINAN_TRANSFER": "19:30",
-                "LIMING_QIAODA_3RD": "19:35",
-                "XITUN_POLICE": "19:37",
-                "CHAOMA_TAIWAN_BLVD": "19:44",
-                "TAICHUNG_CITY_HALL_MRT": "19:51",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "19:56",
-                "MINQUAN_INTERSECTION": "20:01",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "20:03",
-                "TAICHUNG_PREFECTURAL_HALL": "20:06",
-                "TAICHUNG_STATION_MINZU": "20:08",
-                "TAICHUNG_TRANSFER_CENTER": "20:10"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "18:50",
-                "NTHU_NORTH_GATE": "19:02",
-                "SHUINAN_TRANSFER": "20:03",
-                "LIMING_QIAODA_3RD": "20:08",
-                "XITUN_POLICE": "20:10",
-                "CHAOMA_TAIWAN_BLVD": "20:17",
-                "TAICHUNG_CITY_HALL_MRT": "20:23",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "20:28",
-                "MINQUAN_INTERSECTION": "20:33",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "20:35",
-                "TAICHUNG_PREFECTURAL_HALL": "20:38",
-                "TAICHUNG_STATION_MINZU": "20:40",
-                "TAICHUNG_TRANSFER_CENTER": "20:42"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "19:30",
-                "NTHU_NORTH_GATE": "19:42",
-                "SHUINAN_TRANSFER": "20:43",
-                "LIMING_QIAODA_3RD": "20:48",
-                "XITUN_POLICE": "20:50",
-                "CHAOMA_TAIWAN_BLVD": "20:57",
-                "TAICHUNG_CITY_HALL_MRT": "21:03",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "21:08",
-                "MINQUAN_INTERSECTION": "21:12",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "21:14",
-                "TAICHUNG_PREFECTURAL_HALL": "21:17",
-                "TAICHUNG_STATION_MINZU": "21:19",
-                "TAICHUNG_TRANSFER_CENTER": "21:21"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "20:10",
-                "NTHU_NORTH_GATE": "20:22",
-                "SHUINAN_TRANSFER": "21:21",
-                "LIMING_QIAODA_3RD": "21:26",
-                "XITUN_POLICE": "21:28",
-                "CHAOMA_TAIWAN_BLVD": "21:34",
-                "TAICHUNG_CITY_HALL_MRT": "21:39",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "21:44",
-                "MINQUAN_INTERSECTION": "21:48",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "21:50",
-                "TAICHUNG_PREFECTURAL_HALL": "21:53",
-                "TAICHUNG_STATION_MINZU": "21:55",
-                "TAICHUNG_TRANSFER_CENTER": "21:57"
-              }
-            },
-            {
-              "days": [
-                "SAT"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "20:50",
-                "NTHU_NORTH_GATE": "21:02",
-                "SHUINAN_TRANSFER": "22:03",
-                "LIMING_QIAODA_3RD": "22:07",
-                "XITUN_POLICE": "22:09",
-                "CHAOMA_TAIWAN_BLVD": "22:15",
-                "TAICHUNG_CITY_HALL_MRT": "22:19",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "22:24",
-                "MINQUAN_INTERSECTION": "22:28",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "22:30",
-                "TAICHUNG_PREFECTURAL_HALL": "22:33",
-                "TAICHUNG_STATION_MINZU": "22:35",
-                "TAICHUNG_TRANSFER_CENTER": "22:36"
-              }
-            },
-            {
-              "days": [
-                "SUN"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "11:35",
-                "NTHU_NORTH_GATE": "11:48",
-                "SHUINAN_TRANSFER": "12:51",
-                "LIMING_QIAODA_3RD": "12:56",
-                "XITUN_POLICE": "12:58",
-                "CHAOMA_TAIWAN_BLVD": "13:05",
-                "TAICHUNG_CITY_HALL_MRT": "13:12",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "13:17",
-                "MINQUAN_INTERSECTION": "13:21",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "13:23",
-                "TAICHUNG_PREFECTURAL_HALL": "13:26",
-                "TAICHUNG_STATION_MINZU": "13:29",
-                "TAICHUNG_TRANSFER_CENTER": "13:33"
-              }
-            },
-            {
-              "days": [
-                "SUN"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "14:25",
-                "NTHU_NORTH_GATE": "14:37",
-                "SHUINAN_TRANSFER": "15:40",
-                "LIMING_QIAODA_3RD": "15:46",
-                "XITUN_POLICE": "15:48",
-                "CHAOMA_TAIWAN_BLVD": "15:55",
-                "TAICHUNG_CITY_HALL_MRT": "16:01",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "16:06",
-                "MINQUAN_INTERSECTION": "16:11",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "16:13",
-                "TAICHUNG_PREFECTURAL_HALL": "16:16",
-                "TAICHUNG_STATION_MINZU": "16:19",
-                "TAICHUNG_TRANSFER_CENTER": "16:21"
-              }
-            },
-            {
-              "days": [
-                "SUN"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "14:50",
-                "NTHU_NORTH_GATE": "15:02",
-                "SHUINAN_TRANSFER": "16:08",
-                "LIMING_QIAODA_3RD": "16:14",
-                "XITUN_POLICE": "16:17",
-                "CHAOMA_TAIWAN_BLVD": "16:24",
-                "TAICHUNG_CITY_HALL_MRT": "16:31",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "16:36",
-                "MINQUAN_INTERSECTION": "16:41",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "16:43",
-                "TAICHUNG_PREFECTURAL_HALL": "16:46",
-                "TAICHUNG_STATION_MINZU": "16:49",
-                "TAICHUNG_TRANSFER_CENTER": "16:51"
-              }
-            },
-            {
-              "days": [
-                "SUN"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "18:25",
-                "NTHU_NORTH_GATE": "18:37",
-                "SHUINAN_TRANSFER": "19:45",
-                "LIMING_QIAODA_3RD": "19:50",
-                "XITUN_POLICE": "19:52",
-                "CHAOMA_TAIWAN_BLVD": "19:59",
-                "TAICHUNG_CITY_HALL_MRT": "20:06",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "20:11",
-                "MINQUAN_INTERSECTION": "20:16",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "20:18",
-                "TAICHUNG_PREFECTURAL_HALL": "20:21",
-                "TAICHUNG_STATION_MINZU": "20:23",
-                "TAICHUNG_TRANSFER_CENTER": "20:25"
-              }
-            },
-            {
-              "days": [
-                "SUN"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "18:55",
-                "NTHU_NORTH_GATE": "19:07",
-                "SHUINAN_TRANSFER": "20:08",
-                "LIMING_QIAODA_3RD": "20:13",
-                "XITUN_POLICE": "20:15",
-                "CHAOMA_TAIWAN_BLVD": "20:22",
-                "TAICHUNG_CITY_HALL_MRT": "20:28",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "20:33",
-                "MINQUAN_INTERSECTION": "20:38",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "20:40",
-                "TAICHUNG_PREFECTURAL_HALL": "20:43",
-                "TAICHUNG_STATION_MINZU": "20:45",
-                "TAICHUNG_TRANSFER_CENTER": "20:47"
-              }
-            },
-            {
-              "days": [
-                "SUN"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "19:20",
-                "NTHU_NORTH_GATE": "19:32",
-                "SHUINAN_TRANSFER": "20:33",
-                "LIMING_QIAODA_3RD": "20:38",
-                "XITUN_POLICE": "20:40",
-                "CHAOMA_TAIWAN_BLVD": "20:47",
-                "TAICHUNG_CITY_HALL_MRT": "20:53",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "20:58",
-                "MINQUAN_INTERSECTION": "21:03",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "21:05",
-                "TAICHUNG_PREFECTURAL_HALL": "21:08",
-                "TAICHUNG_STATION_MINZU": "21:10",
-                "TAICHUNG_TRANSFER_CENTER": "21:12"
-              }
-            },
-            {
-              "days": [
-                "SUN"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "19:45",
-                "NTHU_NORTH_GATE": "19:57",
-                "SHUINAN_TRANSFER": "20:58",
-                "LIMING_QIAODA_3RD": "21:03",
-                "XITUN_POLICE": "21:05",
-                "CHAOMA_TAIWAN_BLVD": "21:11",
-                "TAICHUNG_CITY_HALL_MRT": "21:16",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "21:21",
-                "MINQUAN_INTERSECTION": "21:25",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "21:27",
-                "TAICHUNG_PREFECTURAL_HALL": "21:30",
-                "TAICHUNG_STATION_MINZU": "21:32",
-                "TAICHUNG_TRANSFER_CENTER": "21:34"
-              }
-            },
-            {
-              "days": [
-                "SUN"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "20:05",
-                "NTHU_NORTH_GATE": "20:17",
-                "SHUINAN_TRANSFER": "21:16",
-                "LIMING_QIAODA_3RD": "21:21",
-                "XITUN_POLICE": "21:23",
-                "CHAOMA_TAIWAN_BLVD": "21:29",
-                "TAICHUNG_CITY_HALL_MRT": "21:34",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "21:39",
-                "MINQUAN_INTERSECTION": "21:43",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "21:45",
-                "TAICHUNG_PREFECTURAL_HALL": "21:48",
-                "TAICHUNG_STATION_MINZU": "21:50",
-                "TAICHUNG_TRANSFER_CENTER": "21:52"
-              }
-            },
-            {
-              "days": [
-                "SUN"
-              ],
-              "times": {
-                "HSINCHU_BUS_STATION": "20:30",
-                "NTHU_NORTH_GATE": "20:42",
-                "SHUINAN_TRANSFER": "21:41",
-                "LIMING_QIAODA_3RD": "21:46",
-                "XITUN_POLICE": "21:48",
-                "CHAOMA_TAIWAN_BLVD": "21:54",
-                "TAICHUNG_CITY_HALL_MRT": "21:59",
-                "NATIONAL_MUSEUM_NATURAL_SCIENCE": "22:04",
-                "MINQUAN_INTERSECTION": "22:08",
-                "TAICHUNG_EDUCATION_UNIVERSITY": "22:10",
-                "TAICHUNG_PREFECTURAL_HALL": "22:13",
-                "TAICHUNG_STATION_MINZU": "22:15",
-                "TAICHUNG_TRANSFER_CENTER": "22:16"
               }
             }
           ]
