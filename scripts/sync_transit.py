@@ -210,8 +210,12 @@ MAX_CARRIED_ROUTES = 2
 # #班次驟減 //同一條路線的班次少於上一版的這個比例，先保留上一版並通知人工確認（避免把殘缺資料發出去）。
 MIN_TRIP_RATIO = 0.5
 STATUS_PATH = 'docs/v1/transit-status.json'
-# #連假版班表 //和欣在連假前後會把官方班表換成只含那幾天的版本；只對人工核對過的路線啟用
-HOLIDAY_VERSION_ROUTES = frozenset(SOUTH_ROUTES)
+# #連假版班表 //業者在連假前後會把官方班表換成只含那幾天的版本（和欣 7500／7513、亞聯 1728 都查證過）。
+# 適用所有公路客運路線；市區公車沒有這種做法，照舊擋下。
+HOLIDAY_VERSION_ROUTES = frozenset(rid for table in (ROUTES, SOUTH_ROUTES, CENTRAL_ROUTES)
+                                   for rid, entry in table.items() if entry[1] == 'InterCity')
+# 從新竹（清大）這端發車的起站，用來分辨往返兩個方向
+HSINCHU_ORIGINS = frozenset({'HOHSIN_HSINCHU', 'HSINCHU_BUS_STATION', 'NTHU_NORTH_GATE'})
 HOLIDAY_BASE_PATH = 'scripts/transit-holiday-base.json'
 HOLIDAY_ENDED_GRACE_DAYS = 2
 
@@ -990,7 +994,7 @@ def holiday_version(base, fresh, calendar, today):
         return now > 0 and now >= usual * MIN_TRIP_RATIO
 
     def headings(route):
-        return [{'directions': [d for d in route['directions'] if (d['stops'][0] == 'HOHSIN_HSINCHU') == outbound]}
+        return [{'directions': [d for d in route['directions'] if (d['stops'][0] in HSINCHU_ORIGINS) == outbound]}
                 for outbound in (True, False)]
 
     usual_ways, fresh_ways = headings(base), headings(fresh)

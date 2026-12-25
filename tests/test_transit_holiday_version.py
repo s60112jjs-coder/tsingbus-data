@@ -1,4 +1,4 @@
-"""Long-weekend timetable versions of the south routes. Synthetic data only."""
+"""Long-weekend timetable versions of intercity routes. Synthetic data only."""
 import copy
 import datetime as dt
 import importlib.util
@@ -34,6 +34,17 @@ def raw_with(days, minutes=0, routes=SOUTH):
                     for key in ('DepartureTime', 'ArrivalTime'):
                         if key in stop:
                             stop[key] = shift(stop[key], minutes)
+    return raw
+
+
+def two_way(raw, uid):
+    """The shared fixture lists both branches the same way round; turn the second one into the way back."""
+    for rows, key in ((raw[uid]['stops'], 'Stops'), (raw[uid]['schedules'], 'Timetables')):
+        lists = [rows[1][key]] if key == 'Stops' else [t['StopTimes'] for t in rows[1][key]]
+        for stops in lists:
+            names = [(s['StopUID'], s['StopName']) for s in stops]
+            for stop, (stop_uid, name) in zip(stops, reversed(names)):
+                stop.update(StopUID=stop_uid, StopName=name)
     return raw
 
 
@@ -177,13 +188,82 @@ class HolidayVersionTests(unittest.TestCase):
                 self.assertEqual(route_of(result, '7500'), route_of(usual, '7500'))
                 self.assertNotIn('7500', base)
 
-    def test_routes_outside_the_reviewed_operator_are_still_held(self):
-        raw = raw_with([1] * 7)
+    def raw_1728(self, trips):
+        """1728 with explicit (weekday flags, clock) trips from both ends."""
+        raw = two_way(raw_with([1] * 7), 'THB1728')
         for schedule in raw['THB1728']['schedules']:
+            first = schedule['Timetables'][0]
+            start = m.minute(first['StopTimes'][0]['DepartureTime'])
+            schedule['Timetables'] = []
+            for days, clock in trips:
+                trip = copy.deepcopy(first)
+                trip.pop('SpecialDays', None)
+                trip['ServiceDay'] = dict(zip(m.DAY_KEYS, days))
+                for stop in trip['StopTimes']:
+                    for key in ('DepartureTime', 'ArrivalTime'):
+                        if key in stop:
+                            stop[key] = shift(stop[key], m.minute(clock) - start)
+                schedule['Timetables'].append(trip)
+        return raw
+
+    def test_1728_long_weekend_matches_the_official_dates(self):
+        # Official 1728 on 2026-12-25: [46, 46, 46, 46, 50, 34, 40] -> [0, 0, 0, 50, 34, 34, 40].
+        # Thursday runs the Friday trips and the holiday Friday runs the Saturday ones, not the Sunday ones.
+        weekday, friday, saturday, sunday = ('05:30', '16:40', '18:50'), ('05:30', '16:20', '18:30'), \
+            ('06:00', '07:00'), ('06:00', '07:30', '14:40')
+
+        def version(week):
+            return self.raw_1728([([int(n == i) for n in range(7)], clock)
+                                  for i, clocks in enumerate(week) for clock in clocks])
+
+        usual_raw = version([weekday] * 4 + [friday, saturday, sunday])
+        special_raw = version([(), (), (), friday, saturday, saturday, sunday])
+        usual = m.build(usual_raw, CALENDAR, '2026-12-24', origin_frequency_ready=True)
+        result, held, base = self.resilient(special_raw, '2026-12-25', usual)
+        self.assertEqual(held, {})
+        self.assertEqual((base['1728']['startDate'], base['1728']['endDate']), ('2026-12-24', '2026-12-27'))
+        # 2026-12-18, 19 and 20 are an ordinary Friday, Saturday and Sunday.
+        for date, like in (('2026-12-24', '2026-12-18'), ('2026-12-25', '2026-12-19'),
+                           ('2026-12-26', '2026-12-19'), ('2026-12-27', '2026-12-20')):
+            self.assertTrue(app_times(usual, '1728', like))
+            self.assertEqual(app_times(result, '1728', date), app_times(usual, '1728', like), date)
+        for date in ('2026-12-28', '2026-12-29', '2026-12-30', '2026-12-31', '2027-01-04', '2027-01-08', '2027-01-10'):
+            self.assertEqual(app_times(result, '1728', date), app_times(usual, '1728', date), date)
+        # The ordinary version returns on 12/28; the New Year one starts on 12/31.
+        result, held, base = self.resilient(usual_raw, '2026-12-28', result, base)
+        self.assertEqual((held, base), ({}, {}))
+        self.assertEqual(route_of(result, '1728'), route_of(usual, '1728'))
+        result, held, base = self.resilient(special_raw, '2026-12-31', result, base)
+        self.assertEqual(held, {})
+        self.assertEqual((base['1728']['startDate'], base['1728']['endDate']), ('2026-12-31', '2027-01-03'))
+        self.assertEqual(app_times(result, '1728', '2027-01-01'), app_times(usual, '1728', '2026-12-19'))
+        # Still missing weekdays after the long weekend: a real cut, held as before.
+        _, held, _ = self.resilient(special_raw, '2027-01-04', result, base)
+        self.assertEqual(held, {'1728': 'SERVICE_DAY_LOST'})
+
+    def test_every_intercity_stop_time_route_accepts_a_long_weekend(self):
+        for rid in ('1728', '1822', '1866', '5608', '9010'):
+            with self.subTest(rid):
+                raw = raw_with([1] * 7)
+                if rid in m.ROUTES:
+                    two_way(raw, 'THB' + rid)
+                usual = m.build(raw, CALENDAR, '2026-12-22', origin_frequency_ready=True)
+                for schedule in raw['THB' + rid]['schedules']:
+                    for trip in schedule['Timetables']:
+                        trip['ServiceDay'] = dict(zip(m.DAY_KEYS, LONG_WEEKEND))
+                result, held, base = self.resilient(raw, '2026-12-23', usual)
+                self.assertEqual((held, set(base)), ({}, {rid}))
+                self.assertEqual(app_times(result, rid, '2026-12-29'), app_times(usual, rid, '2026-12-29'))
+                _, held, _ = self.resilient(raw, '2026-12-16', usual)
+                self.assertEqual(held, {rid: 'SERVICE_DAY_LOST'})
+
+    def test_city_routes_are_still_held(self):
+        raw = raw_with([1] * 7)
+        for schedule in raw['HSZ0182']['schedules']:
             for trip in schedule['Timetables']:
                 trip['ServiceDay'] = dict(zip(m.DAY_KEYS, LONG_WEEKEND))
         _, held, base = self.resilient(raw, '2026-12-23', ordinary())
-        self.assertEqual((held, base), ({'1728': 'SERVICE_DAY_LOST'}, {}))
+        self.assertEqual((held, base), ({'182': 'SERVICE_DAY_LOST'}, {}))
 
     def test_full_run_saves_the_base_clears_the_status_and_can_be_reapplied(self):
         directory, root = workspace(ordinary())
