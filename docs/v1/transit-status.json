@@ -1,6 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T17:50:14+08:00",
+  "updatedAt": "2026-12-25T09:31:35+08:00",
   "feed": null,
-  "routes": {}
+  "routes": {
+    "1728": {
+      "state": "STALE_DATA",
+      "reason": "SERVICE_DAY_LOST",
+      "since": "2026-12-25T09:31:35+08:00",
+      "dataAsOf": "2026-12-24T09:40:03+08:00",
+      "noteZh": "官方班表某些星期突然一班都沒有，正在人工確認；顯示的是最後一次驗證成功的班表。",
+      "noteEn": "Official data suddenly has no trips on some weekdays and is under review; showing the last verified timetable."
+    }
+  }
 }
