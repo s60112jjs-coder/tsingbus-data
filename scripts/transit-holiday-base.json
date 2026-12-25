@@ -1,6 +1,1467 @@
 {
   "schemaVersion": 1,
   "routes": {
+    "1728": {
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-27",
+      "route": {
+        "id": "1728",
+        "number": "1728",
+        "zh": "1728",
+        "en": "1728",
+        "operatorZh": "亞聯客運",
+        "operatorEn": "Yalan Bus Co., Ltd.",
+        "directions": [
+          {
+            "id": "1728_0_44_DIRECT_TIMES",
+            "stops": [
+              "RENAI_DUNHUA",
+              "NTU",
+              "GONGGUAN",
+              "JINGMEI",
+              "DAPINGLIN",
+              "XIAOBITAN",
+              "NTHU_NORTH_GATE",
+              "HSINCHU_BUS_STATION"
+            ],
+            "timeKind": "STOP_TIME",
+            "trips": [
+              {
+                "days": [
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "18:00",
+                  "NTU": "18:13",
+                  "GONGGUAN": "18:15",
+                  "JINGMEI": "18:22",
+                  "DAPINGLIN": "18:26",
+                  "XIAOBITAN": "18:38",
+                  "NTHU_NORTH_GATE": "19:59",
+                  "HSINCHU_BUS_STATION": "20:08"
+                }
+              },
+              {
+                "days": [
+                  "FRI",
+                  "SAT"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "19:00",
+                  "NTU": "19:11",
+                  "GONGGUAN": "19:13",
+                  "JINGMEI": "19:21",
+                  "DAPINGLIN": "19:24",
+                  "XIAOBITAN": "19:34",
+                  "NTHU_NORTH_GATE": "20:51",
+                  "HSINCHU_BUS_STATION": "21:00"
+                }
+              },
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "15:40",
+                  "NTU": "15:49",
+                  "GONGGUAN": "15:51",
+                  "JINGMEI": "15:57",
+                  "DAPINGLIN": "16:01",
+                  "XIAOBITAN": "16:10",
+                  "NTHU_NORTH_GATE": "17:38",
+                  "HSINCHU_BUS_STATION": "17:47"
+                }
+              },
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "16:20",
+                  "NTU": "16:29",
+                  "GONGGUAN": "16:31",
+                  "JINGMEI": "16:38",
+                  "DAPINGLIN": "16:42",
+                  "XIAOBITAN": "16:51",
+                  "NTHU_NORTH_GATE": "18:17",
+                  "HSINCHU_BUS_STATION": "18:27"
+                }
+              },
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "16:45",
+                  "NTU": "16:54",
+                  "GONGGUAN": "16:56",
+                  "JINGMEI": "17:03",
+                  "DAPINGLIN": "17:06",
+                  "XIAOBITAN": "17:17",
+                  "NTHU_NORTH_GATE": "18:44",
+                  "HSINCHU_BUS_STATION": "18:54"
+                }
+              },
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "17:35",
+                  "NTU": "17:47",
+                  "GONGGUAN": "17:49",
+                  "JINGMEI": "17:56",
+                  "DAPINGLIN": "17:59",
+                  "XIAOBITAN": "18:10",
+                  "NTHU_NORTH_GATE": "19:31",
+                  "HSINCHU_BUS_STATION": "19:40"
+                }
+              },
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "18:30",
+                  "NTU": "18:43",
+                  "GONGGUAN": "18:45",
+                  "JINGMEI": "18:52",
+                  "DAPINGLIN": "18:56",
+                  "XIAOBITAN": "19:08",
+                  "NTHU_NORTH_GATE": "20:25",
+                  "HSINCHU_BUS_STATION": "20:34"
+                }
+              },
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "19:30",
+                  "NTU": "19:41",
+                  "GONGGUAN": "19:43",
+                  "JINGMEI": "19:51",
+                  "DAPINGLIN": "19:54",
+                  "XIAOBITAN": "20:03",
+                  "NTHU_NORTH_GATE": "21:17",
+                  "HSINCHU_BUS_STATION": "21:24"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "09:00",
+                  "NTU": "09:09",
+                  "GONGGUAN": "09:11",
+                  "JINGMEI": "09:17",
+                  "DAPINGLIN": "09:21",
+                  "XIAOBITAN": "09:30",
+                  "NTHU_NORTH_GATE": "10:57",
+                  "HSINCHU_BUS_STATION": "11:05"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "10:00",
+                  "NTU": "10:09",
+                  "GONGGUAN": "10:10",
+                  "JINGMEI": "10:16",
+                  "DAPINGLIN": "10:19",
+                  "XIAOBITAN": "10:27",
+                  "NTHU_NORTH_GATE": "11:47",
+                  "HSINCHU_BUS_STATION": "11:56"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "11:00",
+                  "NTU": "11:09",
+                  "GONGGUAN": "11:10",
+                  "JINGMEI": "11:16",
+                  "DAPINGLIN": "11:19",
+                  "XIAOBITAN": "11:28",
+                  "NTHU_NORTH_GATE": "12:44",
+                  "HSINCHU_BUS_STATION": "12:55"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "12:00",
+                  "NTU": "12:10",
+                  "GONGGUAN": "12:12",
+                  "JINGMEI": "12:19",
+                  "DAPINGLIN": "12:23",
+                  "XIAOBITAN": "12:32",
+                  "NTHU_NORTH_GATE": "13:47",
+                  "HSINCHU_BUS_STATION": "13:55"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "13:00",
+                  "NTU": "13:09",
+                  "GONGGUAN": "13:11",
+                  "JINGMEI": "13:17",
+                  "DAPINGLIN": "13:21",
+                  "XIAOBITAN": "13:30",
+                  "NTHU_NORTH_GATE": "14:49",
+                  "HSINCHU_BUS_STATION": "14:57"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "14:00",
+                  "NTU": "14:09",
+                  "GONGGUAN": "14:11",
+                  "JINGMEI": "14:17",
+                  "DAPINGLIN": "14:20",
+                  "XIAOBITAN": "14:28",
+                  "NTHU_NORTH_GATE": "15:44",
+                  "HSINCHU_BUS_STATION": "15:53"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "20:00",
+                  "NTU": "20:10",
+                  "GONGGUAN": "20:12",
+                  "JINGMEI": "20:19",
+                  "DAPINGLIN": "20:22",
+                  "XIAOBITAN": "20:30",
+                  "NTHU_NORTH_GATE": "21:42",
+                  "HSINCHU_BUS_STATION": "21:49"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "22:00",
+                  "NTU": "22:09",
+                  "GONGGUAN": "22:11",
+                  "JINGMEI": "22:18",
+                  "DAPINGLIN": "22:22",
+                  "XIAOBITAN": "22:30",
+                  "NTHU_NORTH_GATE": "23:36",
+                  "HSINCHU_BUS_STATION": "23:42"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "08:00",
+                  "NTU": "08:09",
+                  "GONGGUAN": "08:11",
+                  "JINGMEI": "08:18",
+                  "DAPINGLIN": "08:21",
+                  "XIAOBITAN": "08:30",
+                  "NTHU_NORTH_GATE": "10:01",
+                  "HSINCHU_BUS_STATION": "10:09"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "15:00",
+                  "NTU": "15:09",
+                  "GONGGUAN": "15:11",
+                  "JINGMEI": "15:17",
+                  "DAPINGLIN": "15:21",
+                  "XIAOBITAN": "15:30",
+                  "NTHU_NORTH_GATE": "16:51",
+                  "HSINCHU_BUS_STATION": "17:01"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "21:00",
+                  "NTU": "21:10",
+                  "GONGGUAN": "21:12",
+                  "JINGMEI": "21:20",
+                  "DAPINGLIN": "21:23",
+                  "XIAOBITAN": "21:31",
+                  "NTHU_NORTH_GATE": "22:40",
+                  "HSINCHU_BUS_STATION": "22:47"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "05:30",
+                  "NTU": "05:39",
+                  "GONGGUAN": "05:41",
+                  "JINGMEI": "05:47",
+                  "DAPINGLIN": "05:49",
+                  "XIAOBITAN": "05:55",
+                  "NTHU_NORTH_GATE": "07:17",
+                  "HSINCHU_BUS_STATION": "07:27"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "05:50",
+                  "NTU": "05:59",
+                  "GONGGUAN": "06:01",
+                  "JINGMEI": "06:07",
+                  "DAPINGLIN": "06:09",
+                  "XIAOBITAN": "06:15",
+                  "NTHU_NORTH_GATE": "07:41",
+                  "HSINCHU_BUS_STATION": "07:51"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "06:15",
+                  "NTU": "06:23",
+                  "GONGGUAN": "06:25",
+                  "JINGMEI": "06:31",
+                  "DAPINGLIN": "06:33",
+                  "XIAOBITAN": "06:39",
+                  "NTHU_NORTH_GATE": "08:10",
+                  "HSINCHU_BUS_STATION": "08:19"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "06:40",
+                  "NTU": "06:48",
+                  "GONGGUAN": "06:50",
+                  "JINGMEI": "06:56",
+                  "DAPINGLIN": "06:58",
+                  "XIAOBITAN": "07:04",
+                  "NTHU_NORTH_GATE": "08:44",
+                  "HSINCHU_BUS_STATION": "08:53"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "07:10",
+                  "NTU": "07:18",
+                  "GONGGUAN": "07:19",
+                  "JINGMEI": "07:26",
+                  "DAPINGLIN": "07:29",
+                  "XIAOBITAN": "07:37",
+                  "NTHU_NORTH_GATE": "09:09",
+                  "HSINCHU_BUS_STATION": "09:19"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "17:10",
+                  "NTU": "17:22",
+                  "GONGGUAN": "17:24",
+                  "JINGMEI": "17:31",
+                  "DAPINGLIN": "17:34",
+                  "XIAOBITAN": "17:45",
+                  "NTHU_NORTH_GATE": "19:10",
+                  "HSINCHU_BUS_STATION": "19:19"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "16:00",
+                  "NTU": "16:09",
+                  "GONGGUAN": "16:11",
+                  "JINGMEI": "16:18",
+                  "DAPINGLIN": "16:22",
+                  "XIAOBITAN": "16:31",
+                  "NTHU_NORTH_GATE": "17:58",
+                  "HSINCHU_BUS_STATION": "18:07"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "SUN"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "16:40",
+                  "NTU": "16:49",
+                  "GONGGUAN": "16:51",
+                  "JINGMEI": "16:58",
+                  "DAPINGLIN": "17:02",
+                  "XIAOBITAN": "17:13",
+                  "NTHU_NORTH_GATE": "18:40",
+                  "HSINCHU_BUS_STATION": "18:50"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "SUN"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "19:20",
+                  "NTU": "19:31",
+                  "GONGGUAN": "19:33",
+                  "JINGMEI": "19:41",
+                  "DAPINGLIN": "19:44",
+                  "XIAOBITAN": "19:54",
+                  "NTHU_NORTH_GATE": "21:10",
+                  "HSINCHU_BUS_STATION": "21:17"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "17:40",
+                  "NTU": "17:52",
+                  "GONGGUAN": "17:54",
+                  "JINGMEI": "18:01",
+                  "DAPINGLIN": "18:05",
+                  "XIAOBITAN": "18:17",
+                  "NTHU_NORTH_GATE": "19:39",
+                  "HSINCHU_BUS_STATION": "19:48"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "18:10",
+                  "NTU": "18:23",
+                  "GONGGUAN": "18:25",
+                  "JINGMEI": "18:32",
+                  "DAPINGLIN": "18:36",
+                  "XIAOBITAN": "18:48",
+                  "NTHU_NORTH_GATE": "20:09",
+                  "HSINCHU_BUS_STATION": "20:18"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "18:50",
+                  "NTU": "19:03",
+                  "GONGGUAN": "19:05",
+                  "JINGMEI": "19:13",
+                  "DAPINGLIN": "19:16",
+                  "XIAOBITAN": "19:26",
+                  "NTHU_NORTH_GATE": "20:43",
+                  "HSINCHU_BUS_STATION": "20:52"
+                }
+              },
+              {
+                "days": [
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "06:00",
+                  "NTU": "06:08",
+                  "GONGGUAN": "06:10",
+                  "JINGMEI": "06:16",
+                  "DAPINGLIN": "06:18",
+                  "XIAOBITAN": "06:24",
+                  "NTHU_NORTH_GATE": "07:54",
+                  "HSINCHU_BUS_STATION": "08:04"
+                }
+              },
+              {
+                "days": [
+                  "SAT"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "07:00",
+                  "NTU": "07:08",
+                  "GONGGUAN": "07:09",
+                  "JINGMEI": "07:16",
+                  "DAPINGLIN": "07:19",
+                  "XIAOBITAN": "07:27",
+                  "NTHU_NORTH_GATE": "09:00",
+                  "HSINCHU_BUS_STATION": "09:10"
+                }
+              },
+              {
+                "days": [
+                  "SAT"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "17:00",
+                  "NTU": "17:12",
+                  "GONGGUAN": "17:14",
+                  "JINGMEI": "17:21",
+                  "DAPINGLIN": "17:24",
+                  "XIAOBITAN": "17:35",
+                  "NTHU_NORTH_GATE": "19:02",
+                  "HSINCHU_BUS_STATION": "19:11"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "07:30",
+                  "NTU": "07:38",
+                  "GONGGUAN": "07:39",
+                  "JINGMEI": "07:46",
+                  "DAPINGLIN": "07:49",
+                  "XIAOBITAN": "07:57",
+                  "NTHU_NORTH_GATE": "09:26",
+                  "HSINCHU_BUS_STATION": "09:36"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "14:40",
+                  "NTU": "14:49",
+                  "GONGGUAN": "14:51",
+                  "JINGMEI": "14:57",
+                  "DAPINGLIN": "15:00",
+                  "XIAOBITAN": "15:09",
+                  "NTHU_NORTH_GATE": "16:28",
+                  "HSINCHU_BUS_STATION": "16:38"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "15:20",
+                  "NTU": "15:29",
+                  "GONGGUAN": "15:31",
+                  "JINGMEI": "15:37",
+                  "DAPINGLIN": "15:41",
+                  "XIAOBITAN": "15:50",
+                  "NTHU_NORTH_GATE": "17:13",
+                  "HSINCHU_BUS_STATION": "17:22"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "17:20",
+                  "NTU": "17:32",
+                  "GONGGUAN": "17:34",
+                  "JINGMEI": "17:41",
+                  "DAPINGLIN": "17:44",
+                  "XIAOBITAN": "17:55",
+                  "NTHU_NORTH_GATE": "19:20",
+                  "HSINCHU_BUS_STATION": "19:29"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "18:40",
+                  "NTU": "18:53",
+                  "GONGGUAN": "18:55",
+                  "JINGMEI": "19:02",
+                  "DAPINGLIN": "19:05",
+                  "XIAOBITAN": "19:15",
+                  "NTHU_NORTH_GATE": "20:32",
+                  "HSINCHU_BUS_STATION": "20:41"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "20:40",
+                  "NTU": "20:50",
+                  "GONGGUAN": "20:52",
+                  "JINGMEI": "20:59",
+                  "DAPINGLIN": "21:02",
+                  "XIAOBITAN": "21:10",
+                  "NTHU_NORTH_GATE": "22:20",
+                  "HSINCHU_BUS_STATION": "22:27"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "RENAI_DUNHUA": "21:20",
+                  "NTU": "21:30",
+                  "GONGGUAN": "21:32",
+                  "JINGMEI": "21:40",
+                  "DAPINGLIN": "21:43",
+                  "XIAOBITAN": "21:51",
+                  "NTHU_NORTH_GATE": "23:00",
+                  "HSINCHU_BUS_STATION": "23:06"
+                }
+              }
+            ]
+          },
+          {
+            "id": "1728_1_44_DIRECT_TIMES",
+            "stops": [
+              "HSINCHU_BUS_STATION",
+              "NTHU_NORTH_GATE",
+              "XIAOBITAN",
+              "DAPINGLIN",
+              "JINGMEI",
+              "GONGGUAN",
+              "NTU",
+              "RENAI_DUNHUA"
+            ],
+            "timeKind": "STOP_TIME",
+            "trips": [
+              {
+                "days": [
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "17:00",
+                  "NTHU_NORTH_GATE": "17:10",
+                  "XIAOBITAN": "18:47",
+                  "DAPINGLIN": "18:58",
+                  "JINGMEI": "19:01",
+                  "GONGGUAN": "19:08",
+                  "NTU": "19:11",
+                  "RENAI_DUNHUA": "19:20"
+                }
+              },
+              {
+                "days": [
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "19:00",
+                  "NTHU_NORTH_GATE": "19:10",
+                  "XIAOBITAN": "20:32",
+                  "DAPINGLIN": "20:40",
+                  "JINGMEI": "20:42",
+                  "GONGGUAN": "20:49",
+                  "NTU": "20:52",
+                  "RENAI_DUNHUA": "21:01"
+                }
+              },
+              {
+                "days": [
+                  "FRI",
+                  "SAT"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "18:00",
+                  "NTHU_NORTH_GATE": "18:09",
+                  "XIAOBITAN": "19:37",
+                  "DAPINGLIN": "19:45",
+                  "JINGMEI": "19:48",
+                  "GONGGUAN": "19:55",
+                  "NTU": "19:58",
+                  "RENAI_DUNHUA": "20:07"
+                }
+              },
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "16:30",
+                  "NTHU_NORTH_GATE": "16:40",
+                  "XIAOBITAN": "18:16",
+                  "DAPINGLIN": "18:27",
+                  "JINGMEI": "18:30",
+                  "GONGGUAN": "18:37",
+                  "NTU": "18:40",
+                  "RENAI_DUNHUA": "18:51"
+                }
+              },
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "17:30",
+                  "NTHU_NORTH_GATE": "17:40",
+                  "XIAOBITAN": "19:17",
+                  "DAPINGLIN": "19:25",
+                  "JINGMEI": "19:28",
+                  "GONGGUAN": "19:35",
+                  "NTU": "19:38",
+                  "RENAI_DUNHUA": "19:47"
+                }
+              },
+              {
+                "days": [
+                  "FRI"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "19:30",
+                  "NTHU_NORTH_GATE": "19:40",
+                  "XIAOBITAN": "21:01",
+                  "DAPINGLIN": "21:09",
+                  "JINGMEI": "21:12",
+                  "GONGGUAN": "21:19",
+                  "NTU": "21:22",
+                  "RENAI_DUNHUA": "21:30"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "06:00",
+                  "NTHU_NORTH_GATE": "06:08",
+                  "XIAOBITAN": "07:15",
+                  "DAPINGLIN": "07:25",
+                  "JINGMEI": "07:28",
+                  "GONGGUAN": "07:35",
+                  "NTU": "07:38",
+                  "RENAI_DUNHUA": "07:48"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "09:00",
+                  "NTHU_NORTH_GATE": "09:09",
+                  "XIAOBITAN": "10:34",
+                  "DAPINGLIN": "10:42",
+                  "JINGMEI": "10:45",
+                  "GONGGUAN": "10:52",
+                  "NTU": "10:56",
+                  "RENAI_DUNHUA": "11:06"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "10:00",
+                  "NTHU_NORTH_GATE": "10:08",
+                  "XIAOBITAN": "11:29",
+                  "DAPINGLIN": "11:38",
+                  "JINGMEI": "11:41",
+                  "GONGGUAN": "11:48",
+                  "NTU": "11:52",
+                  "RENAI_DUNHUA": "12:03"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "11:00",
+                  "NTHU_NORTH_GATE": "11:09",
+                  "XIAOBITAN": "12:25",
+                  "DAPINGLIN": "12:33",
+                  "JINGMEI": "12:35",
+                  "GONGGUAN": "12:42",
+                  "NTU": "12:46",
+                  "RENAI_DUNHUA": "12:57"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "12:00",
+                  "NTHU_NORTH_GATE": "12:09",
+                  "XIAOBITAN": "13:26",
+                  "DAPINGLIN": "13:34",
+                  "JINGMEI": "13:37",
+                  "GONGGUAN": "13:44",
+                  "NTU": "13:47",
+                  "RENAI_DUNHUA": "13:57"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "14:00",
+                  "NTHU_NORTH_GATE": "14:09",
+                  "XIAOBITAN": "15:28",
+                  "DAPINGLIN": "15:36",
+                  "JINGMEI": "15:39",
+                  "GONGGUAN": "15:46",
+                  "NTU": "15:49",
+                  "RENAI_DUNHUA": "15:59"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "15:00",
+                  "NTHU_NORTH_GATE": "15:08",
+                  "XIAOBITAN": "16:30",
+                  "DAPINGLIN": "16:39",
+                  "JINGMEI": "16:41",
+                  "GONGGUAN": "16:48",
+                  "NTU": "16:51",
+                  "RENAI_DUNHUA": "17:02"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "21:00",
+                  "NTHU_NORTH_GATE": "21:10",
+                  "XIAOBITAN": "22:28",
+                  "DAPINGLIN": "22:35",
+                  "JINGMEI": "22:38",
+                  "GONGGUAN": "22:45",
+                  "NTU": "22:48",
+                  "RENAI_DUNHUA": "22:55"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT",
+                  "SUN"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "22:00",
+                  "NTHU_NORTH_GATE": "22:08",
+                  "XIAOBITAN": "23:26",
+                  "DAPINGLIN": "23:33",
+                  "JINGMEI": "23:35",
+                  "GONGGUAN": "23:41",
+                  "NTU": "23:44",
+                  "RENAI_DUNHUA": "23:51"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "07:00",
+                  "NTHU_NORTH_GATE": "07:09",
+                  "XIAOBITAN": "08:34",
+                  "DAPINGLIN": "08:44",
+                  "JINGMEI": "08:47",
+                  "GONGGUAN": "08:54",
+                  "NTU": "08:57",
+                  "RENAI_DUNHUA": "09:07"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "08:00",
+                  "NTHU_NORTH_GATE": "08:12",
+                  "XIAOBITAN": "09:44",
+                  "DAPINGLIN": "09:53",
+                  "JINGMEI": "09:56",
+                  "GONGGUAN": "10:03",
+                  "NTU": "10:07",
+                  "RENAI_DUNHUA": "10:16"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "13:00",
+                  "NTHU_NORTH_GATE": "13:09",
+                  "XIAOBITAN": "14:27",
+                  "DAPINGLIN": "14:35",
+                  "JINGMEI": "14:37",
+                  "GONGGUAN": "14:44",
+                  "NTU": "14:47",
+                  "RENAI_DUNHUA": "14:57"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "16:00",
+                  "NTHU_NORTH_GATE": "16:10",
+                  "XIAOBITAN": "17:46",
+                  "DAPINGLIN": "17:57",
+                  "JINGMEI": "18:00",
+                  "GONGGUAN": "18:07",
+                  "NTU": "18:10",
+                  "RENAI_DUNHUA": "18:21"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI",
+                  "SAT"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "20:00",
+                  "NTHU_NORTH_GATE": "20:09",
+                  "XIAOBITAN": "21:30",
+                  "DAPINGLIN": "21:38",
+                  "JINGMEI": "21:41",
+                  "GONGGUAN": "21:48",
+                  "NTU": "21:51",
+                  "RENAI_DUNHUA": "21:59"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "05:15",
+                  "NTHU_NORTH_GATE": "05:23",
+                  "XIAOBITAN": "06:25",
+                  "DAPINGLIN": "06:32",
+                  "JINGMEI": "06:34",
+                  "GONGGUAN": "06:41",
+                  "NTU": "06:44",
+                  "RENAI_DUNHUA": "06:50"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "05:40",
+                  "NTHU_NORTH_GATE": "05:48",
+                  "XIAOBITAN": "06:55",
+                  "DAPINGLIN": "07:02",
+                  "JINGMEI": "07:05",
+                  "GONGGUAN": "07:12",
+                  "NTU": "07:15",
+                  "RENAI_DUNHUA": "07:25"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "06:20",
+                  "NTHU_NORTH_GATE": "06:28",
+                  "XIAOBITAN": "07:44",
+                  "DAPINGLIN": "07:54",
+                  "JINGMEI": "07:57",
+                  "GONGGUAN": "08:04",
+                  "NTU": "08:07",
+                  "RENAI_DUNHUA": "08:17"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "06:40",
+                  "NTHU_NORTH_GATE": "06:48",
+                  "XIAOBITAN": "08:05",
+                  "DAPINGLIN": "08:15",
+                  "JINGMEI": "08:18",
+                  "GONGGUAN": "08:25",
+                  "NTU": "08:28",
+                  "RENAI_DUNHUA": "08:38"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU",
+                  "FRI"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "18:30",
+                  "NTHU_NORTH_GATE": "18:39",
+                  "XIAOBITAN": "20:07",
+                  "DAPINGLIN": "20:15",
+                  "JINGMEI": "20:17",
+                  "GONGGUAN": "20:24",
+                  "NTU": "20:27",
+                  "RENAI_DUNHUA": "20:36"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "16:40",
+                  "NTHU_NORTH_GATE": "16:50",
+                  "XIAOBITAN": "18:26",
+                  "DAPINGLIN": "18:37",
+                  "JINGMEI": "18:40",
+                  "GONGGUAN": "18:47",
+                  "NTU": "18:50",
+                  "RENAI_DUNHUA": "19:01"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "17:20",
+                  "NTHU_NORTH_GATE": "17:30",
+                  "XIAOBITAN": "19:07",
+                  "DAPINGLIN": "19:15",
+                  "JINGMEI": "19:18",
+                  "GONGGUAN": "19:25",
+                  "NTU": "19:28",
+                  "RENAI_DUNHUA": "19:37"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "17:50",
+                  "NTHU_NORTH_GATE": "18:00",
+                  "XIAOBITAN": "19:33",
+                  "DAPINGLIN": "19:41",
+                  "JINGMEI": "19:44",
+                  "GONGGUAN": "19:51",
+                  "NTU": "19:54",
+                  "RENAI_DUNHUA": "20:03"
+                }
+              },
+              {
+                "days": [
+                  "MON",
+                  "TUE",
+                  "WED",
+                  "THU"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "19:20",
+                  "NTHU_NORTH_GATE": "19:30",
+                  "XIAOBITAN": "20:51",
+                  "DAPINGLIN": "20:59",
+                  "JINGMEI": "21:01",
+                  "GONGGUAN": "21:08",
+                  "NTU": "21:11",
+                  "RENAI_DUNHUA": "21:19"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "07:30",
+                  "NTHU_NORTH_GATE": "07:39",
+                  "XIAOBITAN": "09:00",
+                  "DAPINGLIN": "09:09",
+                  "JINGMEI": "09:12",
+                  "GONGGUAN": "09:19",
+                  "NTU": "09:22",
+                  "RENAI_DUNHUA": "09:31"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "12:40",
+                  "NTHU_NORTH_GATE": "12:49",
+                  "XIAOBITAN": "14:07",
+                  "DAPINGLIN": "14:15",
+                  "JINGMEI": "14:17",
+                  "GONGGUAN": "14:24",
+                  "NTU": "14:27",
+                  "RENAI_DUNHUA": "14:37"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "13:10",
+                  "NTHU_NORTH_GATE": "13:19",
+                  "XIAOBITAN": "14:38",
+                  "DAPINGLIN": "14:46",
+                  "JINGMEI": "14:48",
+                  "GONGGUAN": "14:55",
+                  "NTU": "14:58",
+                  "RENAI_DUNHUA": "15:08"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "15:40",
+                  "NTHU_NORTH_GATE": "15:48",
+                  "XIAOBITAN": "17:17",
+                  "DAPINGLIN": "17:28",
+                  "JINGMEI": "17:31",
+                  "GONGGUAN": "17:38",
+                  "NTU": "17:41",
+                  "RENAI_DUNHUA": "17:50"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "16:20",
+                  "NTHU_NORTH_GATE": "16:30",
+                  "XIAOBITAN": "18:06",
+                  "DAPINGLIN": "18:17",
+                  "JINGMEI": "18:20",
+                  "GONGGUAN": "18:27",
+                  "NTU": "18:30",
+                  "RENAI_DUNHUA": "18:41"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "17:40",
+                  "NTHU_NORTH_GATE": "17:50",
+                  "XIAOBITAN": "19:24",
+                  "DAPINGLIN": "19:32",
+                  "JINGMEI": "19:35",
+                  "GONGGUAN": "19:42",
+                  "NTU": "19:45",
+                  "RENAI_DUNHUA": "19:54"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "18:20",
+                  "NTHU_NORTH_GATE": "18:29",
+                  "XIAOBITAN": "19:57",
+                  "DAPINGLIN": "20:05",
+                  "JINGMEI": "20:07",
+                  "GONGGUAN": "20:14",
+                  "NTU": "20:17",
+                  "RENAI_DUNHUA": "20:26"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "19:40",
+                  "NTHU_NORTH_GATE": "19:50",
+                  "XIAOBITAN": "21:11",
+                  "DAPINGLIN": "21:19",
+                  "JINGMEI": "21:22",
+                  "GONGGUAN": "21:29",
+                  "NTU": "21:32",
+                  "RENAI_DUNHUA": "21:40"
+                }
+              },
+              {
+                "days": [
+                  "SUN"
+                ],
+                "times": {
+                  "HSINCHU_BUS_STATION": "20:20",
+                  "NTHU_NORTH_GATE": "20:29",
+                  "XIAOBITAN": "21:48",
+                  "DAPINGLIN": "21:56",
+                  "JINGMEI": "21:59",
+                  "GONGGUAN": "22:06",
+                  "NTU": "22:09",
+                  "RENAI_DUNHUA": "22:16"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "dataAsOf": "2026-12-24T09:40:03+08:00"
+    },
     "7500": {
       "startDate": "2026-12-23",
       "endDate": "2026-12-27",
