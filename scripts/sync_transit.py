@@ -1046,6 +1046,17 @@ def holiday_version(base, fresh, calendar, today):
     return route, start, end
 
 
+def ended_long_weekend(entry, fresh, calendar, today):
+    """True when official data merely still serves the long-weekend version that just ended.
+
+    It must be the same version on the same dates, no more than the grace days ago.
+    """
+    if not entry or not 0 < (dt.date.fromisoformat(today) - dt.date.fromisoformat(entry['endDate'])).days <= HOLIDAY_ENDED_GRACE_DAYS:
+        return False
+    overlay = holiday_version(entry['route'], fresh, calendar, entry['endDate'])
+    return bool(overlay) and [d.isoformat() for d in overlay[1:]] == [entry['startDate'], entry['endDate']]
+
+
 def merge_carried(result, previous, carried):
     """Insert last verified route objects; keep stops/groups consistent for the App."""
     if not carried:
@@ -1132,7 +1143,7 @@ def build_resilient(raw, calendar, today, previous, origin_frequency_ready=False
         raise InvalidData('Unreviewed Taichung destination without verified baseline: '
                           + ', '.join(sorted(review - prev_routes.keys())))
     held.update({rid: 'UNREVIEWED_STOP' for rid in review})
-    holiday = {}
+    holiday, lagging = {}, set()
     for route in candidate['routes']:
         old = prev_routes.get(route['id'])
         if old and route['id'] in HOLIDAY_VERSION_ROUTES and route['id'] not in accept_drops:
@@ -1150,8 +1161,15 @@ def build_resilient(raw, calendar, today, previous, origin_frequency_ready=False
                 held[route['id']] = 'SERVICE_DAY_LOST'
                 print(f'Route {route["id"]} trips per weekday {DAYS}: '
                       f'{list(before.values())} -> {list(after.values())}')
-    if len(held) > MAX_CARRIED_ROUTES:
-        raise SourceIncomplete(f'Too many routes held at once: {", ".join(sorted(held))}')
+                if (route['id'] in HOLIDAY_VERSION_ROUTES
+                        and ended_long_weekend(holiday_base.get(route['id']), route, calendar, today)):
+                    lagging.add(route['id'])
+                    print(f'Route {route["id"]} still has the long-weekend timetable that ended; back to the ordinary week.')
+    # #連假剛結束不計入上限 //多家業者同時晚一點換回平日版是預期中的事（2026-12-28 有三條），
+    # 平日班表已另存且驗證過；其餘原因仍照上限整份擋下。
+    counted = held.keys() - lagging
+    if len(counted) > MAX_CARRIED_ROUTES:
+        raise SourceIncomplete(f'Too many routes held at once: {", ".join(sorted(counted))}')
     source = previous
     if holiday or holiday_base:
         known = {s['id'] for s in previous['stops']}

@@ -257,6 +257,42 @@ class HolidayVersionTests(unittest.TestCase):
                 _, held, _ = self.resilient(raw, '2026-12-16', usual)
                 self.assertEqual(held, {rid: 'SERVICE_DAY_LOST'})
 
+    def test_three_routes_leaving_the_long_weekend_together_do_not_block_the_sync(self):
+        # 2026-12-28 00:35: 1728, 7500 and 7513 were all still served with the version that ended on 12/27.
+        three = ('1728', *SOUTH)
+
+        def data(days, minutes=0):
+            return two_way(raw_with(days, minutes, three), 'THB1728')
+
+        def fixture(days, minutes=0):
+            return m.build(data(days, minutes), CALENDAR, '2026-12-22', origin_frequency_ready=True)
+
+        usual = fixture([1] * 7)
+        during, held, base = self.resilient(data(LONG_WEEKEND, 7), '2026-12-23', usual)
+        self.assertEqual((held, set(base)), ({}, set(three)))
+        for today in ('2026-12-28', '2026-12-29'):
+            result, held, kept = self.resilient(data(LONG_WEEKEND, 7), today, during, copy.deepcopy(base))
+            self.assertEqual(held, dict.fromkeys(three, 'SERVICE_DAY_LOST'))
+            self.assertEqual(kept, base)
+            for rid in three:
+                self.assertEqual(route_of(result, rid), route_of(usual, rid))
+        # The lagging routes leave the limit for unrelated trouble untouched.
+        missing = data(LONG_WEEKEND, 7)
+        del missing['HSZ0182']
+        _, held, _ = self.resilient(missing, '2026-12-28', during, copy.deepcopy(base))
+        self.assertEqual(held.pop('182'), 'SOURCE_MISSING')
+        self.assertEqual(set(held), set(three))
+        # Too late, other dates, or no long weekend on record: still an abnormal source, rejected as a whole.
+        cases = {
+            'after the grace days': (data(LONG_WEEKEND, 7), '2026-12-30', base, ['2026-12-25']),
+            'different weekdays': (data([0, 0, 0, 1, 1, 1, 1], 7), '2026-12-28', base, CALENDAR['holidays']),
+            'nothing on record': (data(LONG_WEEKEND, 7), '2026-12-28', {}, CALENDAR['holidays']),
+        }
+        for name, (raw, today, state, holidays) in cases.items():
+            with self.subTest(name), self.assertRaisesRegex(m.SourceIncomplete, 'Too many routes held at once'):
+                m.build_resilient(raw, dict(CALENDAR, holidays=holidays), today, during if state else usual, True,
+                                  holiday_base=copy.deepcopy(state))
+
     def test_city_routes_are_still_held(self):
         raw = raw_with([1] * 7)
         for schedule in raw['HSZ0182']['schedules']:
