@@ -11,6 +11,7 @@ on:
       - 'scripts/campus_autoupdate.py'
       - 'scripts/campus_issues.py'
       - 'tests/test_campus_autoupdate.py'
+      - 'campus-reviewed.json'
 
 permissions:
   contents: write

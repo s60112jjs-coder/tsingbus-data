@@ -1,0 +1,18 @@
+{
+  "_comment": "Official NTHU shuttle notices already transcribed by hand into campus.json / nanda.json. digest is the notice version (scripts/campus_autoupdate.py digest(), copied from state.json after review). A later edit changes the digest and the notice is flagged for review again.",
+  "reviewed": {
+    "321247": {
+      "digest": "f920549b4580db3e",
+      "title": "115/12/28(一)~116/2/12(五)寒假期間校園公車時刻表",
+      "appliedIn": "docs/v1/campus.json 2026-12-28..2027-02-12",
+      "reviewedAt": "2026-12-29",
+      "note": "2026-12-28 edit only corrected the title year (115/2/12 -> 116/2/12); timetable image and PDF unchanged."
+    },
+    "321252": {
+      "digest": "396c9fafaf9a25e1",
+      "title": "115/12/28(一)~116/2/12(五)寒假期間南大校區區間車時刻表",
+      "appliedIn": "docs/v1/nanda.json 2026-12-28..2027-02-12",
+      "reviewedAt": "2026-12-18"
+    }
+  }
+}

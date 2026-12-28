@@ -64,6 +64,36 @@ class CampusUpdaterTests(unittest.TestCase):
         self.assertEqual(processed[0]['status'], 'manual_review')
         self.assertIn('PDF', reviews[0]['reason'])
 
+    def _shuttle_data(self):
+        period = {'validFrom': '2026-10-05', 'validTo': '2026-11-08',
+                  'weekdayDepartures': [], 'saturdayDepartures': [], 'weekendDepartures': []}
+        return ({'system': 'CAMPUS', 'timetables': [period.copy()]},
+                {'system': 'NANDA_SHUTTLE', 'timetables': [period.copy()]})
+
+    def test_reviewed_notice_version_not_reflagged(self):
+        from campus_autoupdate import digest
+        campus, nanda = self._shuttle_data()
+        notice = {'id': '99', 'title': '11/9~11/30校園公車時刻表', 'body': '請見附件',
+                  'pdfs': ['table.pdf'], 'url': 'https://affairs.site.nthu.edu.tw/'}
+        reviewed = {'reviewed': {'99': {'digest': digest(notice)}}}
+        added, reviews, processed = process([notice], {'seen': {}}, campus, nanda,
+                                            {'overrides': []}, self.today, reviewed)
+        self.assertFalse(added)
+        self.assertFalse([r for r in reviews if r['id'] == '99'])
+        self.assertEqual(processed[0]['status'], 'reviewed')
+
+    def test_edited_reviewed_notice_flagged_again(self):
+        from campus_autoupdate import digest
+        campus, nanda = self._shuttle_data()
+        notice = {'id': '99', 'title': '11/9~11/30校園公車時刻表', 'body': '請見附件',
+                  'pdfs': ['table.pdf'], 'url': 'https://affairs.site.nthu.edu.tw/'}
+        reviewed = {'reviewed': {'99': {'digest': digest(notice)}}}
+        changed = dict(notice, pdfs=['table-v2.pdf'])
+        added, reviews, processed = process([changed], {'seen': {}}, campus, nanda,
+                                            {'overrides': []}, self.today, reviewed)
+        self.assertEqual(processed[0]['status'], 'manual_review')
+        self.assertTrue([r for r in reviews if r['id'] == '99'])
+
 
 if __name__ == '__main__':
     unittest.main()

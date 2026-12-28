@@ -147,7 +147,12 @@ def digest(item):
     return hashlib.sha256((item['title'] + item['body'] + '|'.join(item['pdfs'])).encode('utf-8')).hexdigest()[:16]
 
 
-def process(items, state, campus, nanda, overrides, today):
+def reviewed_digest(reviewed, item_id):
+    entry = (reviewed or {}).get('reviewed', {}).get(item_id)
+    return entry.get('digest') if isinstance(entry, dict) else None
+
+
+def process(items, state, campus, nanda, overrides, today, reviewed=None):
     validate_timetables(campus, 'CAMPUS')
     validate_timetables(nanda, 'NANDA_SHUTTLE')
     validate_overrides(overrides)
@@ -160,6 +165,12 @@ def process(items, state, campus, nanda, overrides, today):
         title = item['title']
         if classify(title)[1] != '需更新資料':
             state['seen'][item['id']] = {'title': title, 'digest': stamp}
+            continue
+        if reviewed_digest(reviewed, item['id']) == stamp:
+            # A maintainer already transcribed this exact notice version by hand.
+            # Any later edit (title, body or attachments) changes the digest and is reviewed again.
+            state['seen'][item['id']] = {'title': title, 'digest': stamp}
+            processed.append({'id': item['id'], 'digest': stamp, 'status': 'reviewed'})
             continue
         try:
             if '時刻表' in title:
@@ -188,6 +199,8 @@ def main():
     nanda = read_json(ROOT / 'docs/v1/nanda.json')
     overrides = read_json(ROOT / 'docs/v1/overrides.json')
     state = read_json(ROOT / 'state.json')
+    reviewed_path = ROOT / 'campus-reviewed.json'
+    reviewed = read_json(reviewed_path) if reviewed_path.exists() else {}
     if not state.get('seen'):
         raise SystemExit('Cannot scan with an unseeded notice state')
     items = fetch_list()
@@ -199,7 +212,7 @@ def main():
             raise SystemExit('Official notice detail unavailable; no changes')
         item['body'], item['pdfs'] = body, pdfs
         time.sleep(1)
-    added, reviews, processed = process(items, state, campus, nanda, overrides, today)
+    added, reviews, processed = process(items, state, campus, nanda, overrides, today, reviewed)
     if added:
         (ROOT / 'docs/v1/overrides.json').write_text(json.dumps(overrides, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
         path = ROOT / 'docs/v1/manifest.json'
