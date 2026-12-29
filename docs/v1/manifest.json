@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-29T20:38:40+08:00",
+  "updatedAt": "2026-12-29T10:30:00+08:00",
   "files": {
     "campus": {
       "path": "campus.json",
-      "updatedAt": "2026-12-18T11:05:36+08:00"
+      "updatedAt": "2026-12-29T10:30:00+08:00"
     },
     "nanda": {
       "path": "nanda.json",
-      "updatedAt": "2026-12-18T11:05:36+08:00"
+      "updatedAt": "2026-12-29T10:30:00+08:00"
     },
     "overrides": {
       "path": "overrides.json",

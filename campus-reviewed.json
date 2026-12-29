@@ -1,18 +1,19 @@
 {
-  "_comment": "Official NTHU shuttle notices already transcribed by hand into campus.json / nanda.json. digest is the notice version (scripts/campus_autoupdate.py digest(), copied from state.json after review). A later edit changes the digest and the notice is flagged for review again.",
+  "_comment": "Official NTHU shuttle notices already transcribed by hand into campus.json / nanda.json. digest is the hand-checked notice version (scripts/campus_autoupdate.py digest(), as recorded in state.json). The bot also remembers that version's content with its validity range blanked out; a later edit that only changes the stated start/end date is matched against the transcribed period (and the end date moved automatically when the days gained or lost have no service). Any other edit to the title, text or attachment names is flagged for review again.",
   "reviewed": {
     "321247": {
-      "digest": "f920549b4580db3e",
-      "title": "115/12/28(一)~116/2/12(五)寒假期間校園公車時刻表",
-      "appliedIn": "docs/v1/campus.json 2026-12-28..2027-02-12",
+      "digest": "27d5d5252636ff86",
+      "title": "115/12/28(一)~116/2/13(六)寒假期間校園公車時刻表",
+      "appliedIn": "docs/v1/campus.json 2026-12-28..2027-02-13",
       "reviewedAt": "2026-12-29",
-      "note": "2026-12-28 edit only corrected the title year (115/2/12 -> 116/2/12); timetable image and PDF unchanged."
+      "note": "2026-12-29 edit moved the stated end from 2/12 to 2/13 (Saturday, no campus service) in the title, PDF name and image; all 10 weekday trips unchanged."
     },
     "321252": {
-      "digest": "396c9fafaf9a25e1",
-      "title": "115/12/28(一)~116/2/12(五)寒假期間南大校區區間車時刻表",
-      "appliedIn": "docs/v1/nanda.json 2026-12-28..2027-02-12",
-      "reviewedAt": "2026-12-18"
+      "digest": "93e946ba558f607d",
+      "title": "115/12/28(一)~116/2/14(日)寒假期間南大校區區間車時刻表",
+      "appliedIn": "docs/v1/nanda.json 2026-12-28..2027-02-14",
+      "reviewedAt": "2026-12-29",
+      "note": "2026-12-29 edit moved the stated end from 2/12 to 2/14 (weekend, no Nanda service) in the title, PDF name and image; all 16 weekday trips unchanged."
     }
   }
 }

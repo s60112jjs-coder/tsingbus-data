@@ -152,27 +152,169 @@ def reviewed_digest(reviewed, item_id):
     return entry.get('digest') if isinstance(entry, dict) else None
 
 
-def process(items, state, campus, nanda, overrides, today, reviewed=None):
+# A timetable notice's validity range, e.g. 115/12/28(一)~116/2/13(六), 2026.12.28 ~ 2027.02.13
+# or the compact ROC form in attachment names, 1151228~1160213.
+RANGE = re.compile(
+    r'(?P<y1>\d{2,4})\s*[/.]\s*(?P<m1>\d{1,2})\s*[/.]\s*(?P<d1>\d{1,2})\s*(?:[（(](?P<w1>[一二三四五六日天])[）)])?'
+    r'\s*(?:~|～|至|－|—|–|-)\s*'
+    r'(?P<y2>\d{2,4})\s*[/.]\s*(?P<m2>\d{1,2})\s*[/.]\s*(?P<d2>\d{1,2})\s*(?:[（(](?P<w2>[一二三四五六日天])[）)])?'
+)
+COMPACT_RANGE = re.compile(
+    r'(?<!\d)(?P<y1>1\d{2})(?P<m1>[01]\d)(?P<d1>[0-3]\d)\s*(?:~|～|－|—|–|-)\s*'
+    r'(?P<y2>1\d{2})(?P<m2>[01]\d)(?P<d2>[0-3]\d)(?!\d)'
+)
+
+
+def _normalise(text):
+    return COMPACT_RANGE.sub('<RANGE>', RANGE.sub('<RANGE>', text))
+
+
+def content_digest(item):
+    """Digest of a notice with its validity range blanked out.
+
+    Two versions with the same content digest differ only in the stated start/end dates
+    (or a typo in them); any other edit to the title, text or attachment names changes it.
+    """
+    parts = [_normalise(item['title']), _normalise(item['body'])] + [_normalise(p) for p in item['pdfs']]
+    return hashlib.sha256('\x1f'.join(parts).encode('utf-8')).hexdigest()[:16]
+
+
+def _year(value):
+    year = int(value)
+    return year + 1911 if year < 1911 else year
+
+
+def _endpoint(year, month, day, weekday, alternatives):
+    years = [year, year - 1, year + 1] if alternatives else [year]
+    found = []
+    for y in years:
+        try:
+            date = dt.date(y, month, day)
+        except ValueError:
+            continue
+        if weekday and WEEK[date.weekday()] != weekday.replace('天', '日'):
+            continue
+        found.append(date)
+    return found
+
+
+def stated_ranges(item):
+    """Every validity range a notice states, as (start, end) dates; UnsafeNotice if unclear."""
+    ranges = set()
+    texts = [item['title'], item['body']] + list(item['pdfs'])
+    for text in texts:
+        for pattern in (RANGE, COMPACT_RANGE):
+            for m in pattern.finditer(text):
+                g = m.groupdict()
+                # A weekday printed next to a date settles a mistyped year (115/2/12(五) is 2027-02-12).
+                starts = _endpoint(_year(g['y1']), int(g['m1']), int(g['d1']), g.get('w1'), bool(g.get('w1')))
+                ends = _endpoint(_year(g['y2']), int(g['m2']), int(g['d2']), g.get('w2'), bool(g.get('w2')))
+                pairs = {(a, b) for a in starts for b in ends if 0 <= (b - a).days <= 200}
+                if len(pairs) != 1:
+                    raise UnsafeNotice('公告的適用期間無法唯一判讀')
+                ranges |= pairs
+    return ranges
+
+
+def _period_for(item_id, systems):
+    marker = f'406-1165-{item_id},'
+    for system, data in systems:
+        for index, period in enumerate(data['timetables']):
+            if marker in period.get('sourceNote', ''):
+                return system, data, index
+    return None
+
+
+def _runs_on(system, period, date, overrides):
+    if any(o['date'] == date.isoformat() and o['system'] in ('ALL', system) and o['suspended'] is True
+           for o in overrides['overrides']):
+        return False
+    weekday = date.weekday()
+    if weekday < 5:
+        return bool(period.get('weekdayDepartures'))
+    if system == 'CAMPUS':
+        return weekday == 5 and bool(period.get('saturdayDepartures'))
+    return bool(period.get('weekendDepartures'))
+
+
+def _fmt(date):
+    return f'{date.year}/{date.month}/{date.day}'
+
+
+def reconcile_range(item, systems, overrides):
+    """Match a reviewed timetable notice whose only edit is its stated validity range.
+
+    Returns 'reviewed' when the stated range already equals the transcribed period, or
+    'range-adjusted' after moving the period's end to the newly stated end when every day
+    gained or lost is one on which that timetable runs no trips. Anything else (a changed
+    start, a range that adds or drops service days, a clash with the next period, an
+    unreadable range) raises UnsafeNotice so a person checks it.
+    """
+    found = _period_for(item['id'], systems)
+    if not found:
+        raise UnsafeNotice('找不到這則公告對應的已轉錄班表期間')
+    system, data, index = found
+    period = data['timetables'][index]
+    ranges = stated_ranges(item)
+    if len(ranges) != 1:
+        raise UnsafeNotice('公告各處寫的適用期間不一致或未寫明')
+    start, end = ranges.pop()
+    old_start = dt.date.fromisoformat(period['validFrom'])
+    old_end = dt.date.fromisoformat(period['validTo'])
+    if (start, end) == (old_start, old_end):
+        return 'reviewed'
+    if start != old_start:
+        raise UnsafeNotice(f'公告的生效日改為 {start}，與已轉錄的 {old_start} 不同')
+    later = data['timetables'][index + 1] if index + 1 < len(data['timetables']) else None
+    if later and dt.date.fromisoformat(later['validFrom']) != end + dt.timedelta(days=1):
+        raise UnsafeNotice(f'公告的結束日改為 {end}，會與下一期班表的起始日衝突')
+    lo, hi = min(old_end, end), max(old_end, end)
+    changed = [lo + dt.timedelta(days=i) for i in range(1, (hi - lo).days + 1)]
+    serviced = [d for d in changed if _runs_on(system, period, d, overrides)]
+    if serviced:
+        raise UnsafeNotice(f'公告的結束日改為 {end}，增減的日期中有行駛日 {serviced[0]}')
+    period['validTo'] = end.isoformat()
+    note = period.get('sourceNote', '')
+    period['sourceNote'] = note.replace(f'{_fmt(old_start)}~{_fmt(old_end)}', f'{_fmt(start)}~{_fmt(end)}')
+    return 'range-adjusted'
+
+
+def process(items, state, campus, nanda, overrides, today, reviewed=None, adjusted=None):
     validate_timetables(campus, 'CAMPUS')
     validate_timetables(nanda, 'NANDA_SHUTTLE')
     validate_overrides(overrides)
+    systems = (('CAMPUS', campus), ('NANDA_SHUTTLE', nanda))
+    adjusted = adjusted if adjusted is not None else set()
     added, reviews, processed = [], [], []
     for item in items:
         stamp = digest(item)
+        content = content_digest(item)
         previous = state.setdefault('seen', {}).get(item['id'])
+        registry_digest = reviewed_digest(reviewed, item['id'])
         if previous and previous.get('digest') == stamp:
+            if registry_digest == stamp:
+                # Remember what the hand-checked version said, minus its dates.
+                previous['reviewedContent'] = content
             continue
         title = item['title']
         if classify(title)[1] != '需更新資料':
             state['seen'][item['id']] = {'title': title, 'digest': stamp}
             continue
-        if reviewed_digest(reviewed, item['id']) == stamp:
+        known_content = (previous or {}).get('reviewedContent')
+        if registry_digest == stamp:
             # A maintainer already transcribed this exact notice version by hand.
-            # Any later edit (title, body or attachments) changes the digest and is reviewed again.
-            state['seen'][item['id']] = {'title': title, 'digest': stamp}
+            state['seen'][item['id']] = {'title': title, 'digest': stamp, 'reviewedContent': content}
             processed.append({'id': item['id'], 'digest': stamp, 'status': 'reviewed'})
             continue
         try:
+            if known_content and known_content == content:
+                # Same hand-checked notice; only its stated start/end dates were edited.
+                status = reconcile_range(item, systems, overrides)
+                if status == 'range-adjusted':
+                    adjusted.add(_period_for(item['id'], systems)[0])
+                state['seen'][item['id']] = {'title': title, 'digest': stamp, 'reviewedContent': content}
+                processed.append({'id': item['id'], 'digest': stamp, 'status': status})
+                continue
             if '時刻表' in title:
                 raise UnsafeNotice('時刻表附件可能是圖片或PDF，尚無可信的完整班次機器解析結果')
             dates = suspension_dates(title, item['body'], today)
@@ -181,10 +323,13 @@ def process(items, state, campus, nanda, overrides, today, reviewed=None):
         except UnsafeNotice as err:
             reviews.append({'id': item['id'], 'digest': stamp, 'title': title, 'url': item['url'], 'reason': str(err)})
             status = 'manual_review'
-        state['seen'][item['id']] = {'title': title, 'digest': stamp}
+        entry = {'title': title, 'digest': stamp}
+        if known_content:
+            entry['reviewedContent'] = known_content
+        state['seen'][item['id']] = entry
         processed.append({'id': item['id'], 'digest': stamp, 'status': status})
     validate_overrides(overrides)
-    for system, data in (('CAMPUS', campus), ('NANDA_SHUTTLE', nanda)):
+    for system, data in systems:
         end = validate_timetables(data, system)
         if (end - today).days <= 7:
             reviews.append({'id': 'coverage-' + system, 'digest': end.isoformat(),
@@ -212,12 +357,21 @@ def main():
             raise SystemExit('Official notice detail unavailable; no changes')
         item['body'], item['pdfs'] = body, pdfs
         time.sleep(1)
-    added, reviews, processed = process(items, state, campus, nanda, overrides, today, reviewed)
+    adjusted = set()
+    added, reviews, processed = process(items, state, campus, nanda, overrides, today, reviewed, adjusted)
+    now = dt.datetime.now(ZoneInfo('Asia/Taipei')).isoformat(timespec='seconds')
+    manifest_path = ROOT / 'docs/v1/manifest.json'
+    for system, name, data in (('CAMPUS', 'campus', campus), ('NANDA_SHUTTLE', 'nanda', nanda)):
+        if system in adjusted:
+            (ROOT / f'docs/v1/{name}.json').write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+            manifest = read_json(manifest_path)
+            manifest['updatedAt'] = now
+            manifest['files'][name]['updatedAt'] = now
+            manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     if added:
         (ROOT / 'docs/v1/overrides.json').write_text(json.dumps(overrides, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
         path = ROOT / 'docs/v1/manifest.json'
         manifest = read_json(path)
-        now = dt.datetime.now(ZoneInfo('Asia/Taipei')).isoformat(timespec='seconds')
         manifest['updatedAt'] = now
         manifest['files']['overrides']['updatedAt'] = now
         path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
