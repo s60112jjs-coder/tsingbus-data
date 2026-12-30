@@ -1,29 +1,91 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T09:01:28+08:00",
-  "lastCheckedAt": "2026-12-30T10:43:52+08:00",
-  "validUntil": "2026-12-31T16:43:52+08:00",
+  "updatedAt": "2026-12-30T19:55:43+08:00",
+  "lastCheckedAt": "2026-12-30T19:55:43+08:00",
+  "validUntil": "2027-01-01T01:55:43+08:00",
   "sources": [
     {
       "id": "TDX_BUS_ALERT_INTERCITY",
       "url": "https://tdx.transportdata.tw/api/basic/v2/Bus/Alert/InterCity",
       "state": "OK",
-      "lastSuccessAt": "2026-12-30T10:43:52+08:00"
+      "lastSuccessAt": "2026-12-30T19:55:43+08:00"
     },
     {
       "id": "TDX_BUS_ALERT_HSINCHU",
       "url": "https://tdx.transportdata.tw/api/basic/v2/Bus/Alert/City/Hsinchu",
       "state": "OK",
-      "lastSuccessAt": "2026-12-30T10:43:52+08:00"
+      "lastSuccessAt": "2026-12-30T19:55:43+08:00"
     },
     {
       "id": "DGPA_CLOSURES",
       "url": "https://www.dgpa.gov.tw/typh/daily/nds.html",
       "state": "OK",
-      "lastSuccessAt": "2026-12-30T10:43:52+08:00"
+      "lastSuccessAt": "2026-12-30T19:55:43+08:00"
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "id": "TDX_BUS_ALERT_HSINCHU:38272",
+      "sourceId": "TDX_BUS_ALERT_HSINCHU",
+      "alertId": "38272",
+      "title": "【國光客運】因應「116年度新竹市元旦升旗典禮」活動交通管制，本公司新竹市市區公車改道暨站位異動。",
+      "description": "因應「116年度新竹市元旦升旗典禮」活動交通管制，本公司新竹市市區公車改道暨站位異動。",
+      "department": "新竹市政府交通處",
+      "status": 2,
+      "cause": 254,
+      "effect": 254,
+      "url": "https://www.kingbus.com.tw/page.html?seq=41478",
+      "publishTime": "2026-12-30T14:16:37+08:00",
+      "startTime": "2026-12-30T13:20:00+08:00",
+      "endTime": "2027-01-01T10:00:00+08:00",
+      "expiresAt": "2027-01-01T10:00:00+08:00",
+      "firstSeenAt": "2026-12-30T19:55:43+08:00",
+      "sourceUpdateTime": "2026-12-30T14:16:37+08:00",
+      "routes": {
+        "182": {
+          "state": "SERVICE_ALERT",
+          "directions": [
+            0
+          ]
+        },
+        "PIONEER": {
+          "state": "SERVICE_ALERT",
+          "directions": [
+            0
+          ]
+        }
+      }
+    }
+  ],
   "closureHints": [],
-  "routes": {}
+  "routes": {
+    "182": [
+      {
+        "state": "SERVICE_ALERT",
+        "startTime": "2026-12-30T13:20:00+08:00",
+        "endTime": "2027-01-01T10:00:00+08:00",
+        "expiresAt": "2027-01-01T10:00:00+08:00",
+        "alertIds": [
+          "TDX_BUS_ALERT_HSINCHU:38272"
+        ],
+        "directions": [
+          0
+        ]
+      }
+    ],
+    "PIONEER": [
+      {
+        "state": "SERVICE_ALERT",
+        "startTime": "2026-12-30T13:20:00+08:00",
+        "endTime": "2027-01-01T10:00:00+08:00",
+        "expiresAt": "2027-01-01T10:00:00+08:00",
+        "alertIds": [
+          "TDX_BUS_ALERT_HSINCHU:38272"
+        ],
+        "directions": [
+          0
+        ]
+      }
+    ]
+  }
 }
